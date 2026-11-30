@@ -91,7 +91,7 @@ The dataset has a discount ratio rather than a separate nominal selling-price fi
 
 This is a retrospective assumed schedule, not an independently archived issue-time plan. That limitation is retained rather than creating a second price-information experiment.
 
-For interfaces needing numeric static inputs, seven hierarchy fields receive original-sales group means computed strictly before January 1, 2024, with a corresponding early global fallback. Hourly means divide daily means by 24. Native category/grouping interfaces are used where available. Normalizers can remove constant channel levels; supplied static channels do not establish effective level conditioning.
+For interfaces needing numeric static inputs, seven hierarchy fields receive original-sales group means computed strictly before January 1, 2024, with a corresponding early global fallback. Hourly means divide daily means by 24. Native category/grouping interfaces are used where available. The t0-gamma and t0-beta recipes explicitly drop constant covariates, removing these numeric static mean channels. Other native normalizers can remove constant channel levels; supplied static channels do not establish effective level conditioning. CIProto additionally receives actual prefix-known hierarchy categories for its native cohort groups.
 
 Input permissions are shared; feature matrices follow each method's native interface. Foundation inputs contain sales and covariate sequences, without additional engineered lag or rolling-statistic columns; numeric static means are supplied as constant channels. LightGBM uses explicit sales lags/rolling means, repeats the latest released past-only covariates across its forecast horizon, and uses the completed discount plan in historical feature frames. Foundation histories retain archived discount values with missingness flags. These implementation differences belong to the declared native recipes.
 
@@ -213,7 +213,7 @@ Only completed v2 tasks enter these tables. Native small checks, partial origins
 
 <!-- BEGIN MEASURED RESULTS -->
 
-Snapshot 2026-11-27T09:23:24.901395+00:00: **36 of 38** complete v2 participant/task results.
+Snapshot 2026-11-30T03:07:36.178026+00:00: **37 of 38** complete v2 participant/task results.
 
 ### Hourly H24
 
@@ -227,6 +227,7 @@ Snapshot 2026-11-27T09:23:24.901395+00:00: **36 of 38** complete v2 participant/
 | Sporacast v2 | 0.716696 | 0.041193 |
 | TimesFM 3 | 0.718592 | 0.043021 |
 | Chronos-2 | 0.731632 | 0.042860 |
+| AutoMFLES | 0.734388 | 0.055066 |
 | DWABI · all admitted foundation members | 0.735202 | 0.042159 |
 | t0-gamma | 0.736956 | 0.042360 |
 | t0-beta | 0.737560 | 0.042739 |
@@ -237,7 +238,7 @@ Snapshot 2026-11-27T09:23:24.901395+00:00: **36 of 38** complete v2 participant/
 | AutoNBEATSx | 0.782799 | 0.052359 |
 | AutoNHITS | 0.785052 | 0.052331 |
 
-Unscored participants for this task are AutoMFLES, Sporacast v2 · CIProto + t0-gamma features.
+Unscored participants for this task are Sporacast v2 · CIProto + t0-gamma features.
 
 ### Daily H7
 
