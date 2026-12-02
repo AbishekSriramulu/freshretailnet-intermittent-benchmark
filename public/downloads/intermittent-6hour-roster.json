@@ -31,15 +31,15 @@
     "family": "non-foundation",
     "method": "auto-nbeatsx",
     "name": "AutoNBEATSx",
-    "ranked": false,
-    "status": "unscored"
+    "ranked": true,
+    "status": "complete-verified"
   },
   {
     "family": "non-foundation",
     "method": "auto-nhits",
     "name": "AutoNHITS",
-    "ranked": false,
-    "status": "unscored"
+    "ranked": true,
+    "status": "complete-verified"
   },
   {
     "family": "non-foundation",
