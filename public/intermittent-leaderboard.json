@@ -171762,7 +171762,7 @@
         }
       ],
       "required": 824047,
-      "name": "Sporacast v2 \u00b7 CIProto + t0-gamma features",
+      "name": "Sporacast with zero-shot forecast features",
       "scores": {
         "rmsse": 0.6673652029868854,
         "crps9": 0.33398592037380737,
@@ -172873,7 +172873,32 @@
       },
       "protocol": "frn-intermittent-v2",
       "protocol_sha256": "091726d636d6cec59242a9c7ff67709bb5aeb0d371a77061e4fb0d4385daf9d5",
-      "campaign": "intermittent-six-month-v4"
+      "campaign": "intermittent-six-month-v4",
+      "sporacast": {
+        "repository": "https://github.com/AbishekSriramulu/sporacast",
+        "current_version": "0.3.0",
+        "current_release": "https://github.com/AbishekSriramulu/sporacast/releases/tag/v0.3.0",
+        "current_source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
+        "current_wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
+        "historical_archive": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/tree/0538eee0740319dd647ac4ebe1d42fb192adba63/reproduction/sporacast/2026-11-21",
+        "documentation": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/blob/main/reproduction/sporacast/README.md",
+        "frozen_sources": [
+          {
+            "name": "CIProto",
+            "repository": "ContinuousIntelligence/ci-proto",
+            "revision": "ee3031351a151e3f6febf8c62b53e6ea1008bef6"
+          },
+          {
+            "name": "t0-gamma",
+            "repository": "theforecastingcompany/t0-gamma",
+            "revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d"
+          }
+        ],
+        "evaluated_version": "0.2.0.dev0",
+        "evaluated_source_commit": "1f321d023bc755dd5affd5149616b1033942fe7d",
+        "evaluated_wheel_sha256": "69b295e52156646fc3e9da7102ef1decf3126fe19850409c6e24a4d8bf33e2b7",
+        "current_release_replayed": false
+      }
     },
     {
       "id": "intermittent-v2__sporacast-v2-planned__daily-7",
@@ -173025,7 +173050,7 @@
         }
       ],
       "required": 824047,
-      "name": "Sporacast v2",
+      "name": "Sporacast",
       "scores": {
         "rmsse": 0.6731561720540671,
         "crps9": 0.3371925253821307,
@@ -173466,7 +173491,32 @@
       },
       "protocol": "frn-intermittent-v2",
       "protocol_sha256": "091726d636d6cec59242a9c7ff67709bb5aeb0d371a77061e4fb0d4385daf9d5",
-      "campaign": "intermittent-six-month-v4"
+      "campaign": "intermittent-six-month-v4",
+      "sporacast": {
+        "repository": "https://github.com/AbishekSriramulu/sporacast",
+        "current_version": "0.3.0",
+        "current_release": "https://github.com/AbishekSriramulu/sporacast/releases/tag/v0.3.0",
+        "current_source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
+        "current_wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
+        "historical_archive": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/tree/0538eee0740319dd647ac4ebe1d42fb192adba63/reproduction/sporacast/2026-11-21",
+        "documentation": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/blob/main/reproduction/sporacast/README.md",
+        "frozen_sources": [
+          {
+            "name": "CIProto",
+            "repository": "ContinuousIntelligence/ci-proto",
+            "revision": "ee3031351a151e3f6febf8c62b53e6ea1008bef6"
+          },
+          {
+            "name": "t0-gamma",
+            "repository": "theforecastingcompany/t0-gamma",
+            "revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d"
+          }
+        ],
+        "evaluated_version": "0.2.0.dev0",
+        "evaluated_source_commit": "1f321d023bc755dd5affd5149616b1033942fe7d",
+        "evaluated_wheel_sha256": "69b295e52156646fc3e9da7102ef1decf3126fe19850409c6e24a4d8bf33e2b7",
+        "current_release_replayed": false
+      }
     },
     {
       "id": "intermittent-v2__sporacast-v2-planned__hourly-24",
@@ -174398,7 +174448,7 @@
         }
       ],
       "required": 19783176,
-      "name": "Sporacast v2",
+      "name": "Sporacast",
       "scores": {
         "rmsse": 0.7166956665739568,
         "crps9": 0.04119250293776794,
@@ -174839,7 +174889,32 @@
       },
       "protocol": "frn-intermittent-v2",
       "protocol_sha256": "091726d636d6cec59242a9c7ff67709bb5aeb0d371a77061e4fb0d4385daf9d5",
-      "campaign": "intermittent-six-month-v4"
+      "campaign": "intermittent-six-month-v4",
+      "sporacast": {
+        "repository": "https://github.com/AbishekSriramulu/sporacast",
+        "current_version": "0.3.0",
+        "current_release": "https://github.com/AbishekSriramulu/sporacast/releases/tag/v0.3.0",
+        "current_source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
+        "current_wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
+        "historical_archive": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/tree/0538eee0740319dd647ac4ebe1d42fb192adba63/reproduction/sporacast/2026-11-21",
+        "documentation": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/blob/main/reproduction/sporacast/README.md",
+        "frozen_sources": [
+          {
+            "name": "CIProto",
+            "repository": "ContinuousIntelligence/ci-proto",
+            "revision": "ee3031351a151e3f6febf8c62b53e6ea1008bef6"
+          },
+          {
+            "name": "t0-gamma",
+            "repository": "theforecastingcompany/t0-gamma",
+            "revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d"
+          }
+        ],
+        "evaluated_version": "0.2.0.dev0",
+        "evaluated_source_commit": "1f321d023bc755dd5affd5149616b1033942fe7d",
+        "evaluated_wheel_sha256": "69b295e52156646fc3e9da7102ef1decf3126fe19850409c6e24a4d8bf33e2b7",
+        "current_release_replayed": false
+      }
     },
     {
       "id": "intermittent-v2__t0-beta__daily-7",
@@ -187441,7 +187516,7 @@
   "pending": [
     {
       "method": "sporacast-v2-ci-gamma-features",
-      "name": "Sporacast v2 \u00b7 CIProto + t0-gamma features",
+      "name": "Sporacast with zero-shot forecast features",
       "task": "hourly-24",
       "family": "foundation-assisted"
     }

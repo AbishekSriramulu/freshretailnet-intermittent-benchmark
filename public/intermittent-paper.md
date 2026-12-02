@@ -170,7 +170,7 @@ Hourly zeros include overnight structure. Calling them intermittent recorded sal
 | Crossformer | Authors' fixed width128/FF256/heads4/layers2/segment6, 1,000 updates, historical multivariate channels and point-only sales output |
 | AutoMLForecast LightGBM direct/recursive/Rectify | MLForecast 1.1.0 and LightGBM 4.6.0; shared two-trial pre-test selection, native point plus nine quantile objectives |
 | AutoMFLES | StatsForecast 2.1.1; two candidates, OLS exogenous fitting, fixed native conformal quantiles and frozen per-parent selection |
-| Sporacast v2 | Supplied 0.2.0.dev0 native algorithm, pre-test selection and frozen-policy parameter updates |
+| Sporacast | Historical 0.2.0.dev0 native algorithm, pre-test selection and frozen-policy parameter updates; current normal release disclosed separately |
 | DWABI | Released 0.1.2 WalkForwardBlend, all eight admitted original foundation members and chronological native joint-pinball updates |
 
 No AutoCrossformer exists in the pinned Nixtla release. Crossformer is therefore the fixed authors' method, with no future-exogenous argument. AutoNBEATSx replaces univariate N-BEATS for the requested covariate comparison.
@@ -195,7 +195,7 @@ Use native joint-pinball selection and weights, weighted=True, lookback=None and
 
 At a shared midnight, availability precedes issuance through explicit two-phase integer clocks. Only fully mature earlier forecast windows can enter the decision. Original finite outcomes are used with per-parent lead weights; unknown outcomes never become zero and scale eligibility does not redefine the native truth. Save member hashes, weights, decisions and mature-window clocks at every origin.
 
-### 7.2 Requested Sporacast forecast-feature extension
+### 7.2 Sporacast with zero-shot forecast features
 
 The user subsequently requested one additional fitted participant using CIProto and t0-gamma zero-shot forecasts as predictors. The original Sporacast comparator is retained. This extension is disclosed as post-results design work; it does not alter the frozen original participant manifest or the eight-member DWABI roster. Source-level contract checks and full-cohort two-issue warm/cold qualifications passed for both resolutions. The daily extension has now completed all 26 test origins; the hourly extension remains unfinished. A completed extension enters the results only after the common lineage and saved-case checks and the separate verification of its complete source bank and native feature-key audit.
 
@@ -206,6 +206,24 @@ For the native Sporacast row indexed by historical tick t and one-based lead h, 
 Two availability clocks matter. A foundation forecast is immediately usable at s, without observing its future actual. A supervised row can enter a fit only once its actual target interval has ended by that fit's cutoff. Historical training features must therefore be generated at their own logical issues from their own available prefixes, including hourly intraday issues. Computing them later in wall-clock time does not authorize later information. Forecasting at a validation or test issue uses the newly issued foundation outputs immediately.
 
 The extension reuses the supplied stride-one windows, native sample coordinates, weights, row budgets, validation and parameter-update schedule. Feature planning enumerates the union actually needed by those stages. Foundation inference uses a fixed full cohort per issue, rather than a cohort selected by later training labels. Exact keyed banks preserve source, checkpoint, inputs, decile identity and native runtime provenance; missing keys cannot become zeros, nearest-origin values or reduced scoring support. Actual-sales labels remain separate from these banks. End-to-end cost includes historical foundation generation, verification, storage and Sporacast fitting, rather than treating lookup latency as complete computation.
+
+### 7.3 Package identity and historical reproducibility
+
+Both Sporacast rows are configurations of [one public package](https://github.com/AbishekSriramulu/sporacast). The feature row retains participant ID `sporacast-v2-ci-gamma-features`. Its two frozen sources are CIProto (`ContinuousIntelligence/ci-proto`, revision `ee3031351a151e3f6febf8c62b53e6ea1008bef6`) and t0-gamma (`theforecastingcompany/t0-gamma`, revision `fef67abad3eed4f227c7b536a6e8ee4e9ab1080d`). Each provides a point and nine deciles for the same series, issue and lead; recorded sales remain the supervised target.
+
+The three completed historical Sporacast results use version **0.2.0.dev0**, commit `1f321d023bc755dd5affd5149616b1033942fe7d`, wheel SHA-256 `69b295e52156646fc3e9da7102ef1decf3126fe19850409c6e24a4d8bf33e2b7`. An exact 39-module audit binds the wheel, source snapshot and evaluated run specifications. The [immutable benchmark archive](https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/tree/0538eee0740319dd647ac4ebe1d42fb192adba63/reproduction/sporacast/2026-11-21) preserves the original wheel, source ZIP, licenses and hashes. This source audit does not constitute a prediction replay.
+
+The ordinary stable release **0.3.0**, commit `9bc4eb7a8bb399e586d88d16c3b43cfedad866d9`, owns optional feature integration through `zero_shot_forecasters` and a general `direct_row_budget`. Both input configurations install the same published wheel, SHA-256 `ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4`. Installed-package checks passed 163 tests and a small real-bank fit/predict/save/load contract check in a runtime without PyArrow. Complete benchmark replays are pending. Historical accuracy scores are therefore not attributed to 0.3.0. [The separate benchmark adapter record](https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/blob/main/reproduction/sporacast/README.md) distinguishes historical integration, data preparation, providers and package-owned forecasting.
+
+### 7.4 Six-hour extension with a shared 24-hour horizon
+
+A separate extension, `frn-intermittent-6hour-v1`, forecasts four consecutive recorded-sales totals over the next 24 hours at the same 182 midnight issues as the hourly task. Blocks are 00:00–06:00, 06:00–12:00, 12:00–18:00 and 18:00–24:00 in the existing source timestamp convention. We call this **6-hour**, without asserting actual staffing shifts. Each block requires all six hourly observations; a missing constituent makes its target unknown. Recorded zero and stockout sales remain observations.
+
+The protocol was frozen before model scoring (SHA-256 `4a44214fd4528e90fc8450fae0411dd668057638ae991aa5b5312af435d568e9`). Its preparation audit retains all 4,538 common parents and 838 stores, with 3,297,196 required and 3,294,680 observed targets. At each origin the seasonal training scale uses lag 28, matching the block one week earlier, within the preceding 365 days; at least 14 valid pairs and a positive scale are required. Mean-case RMSSE and finite-decile CRPS follow the existing aggregation rules.
+
+Daily planned discount and holiday/calendar information retain their daily meaning at all four blocks. Historical daily realized weather/activity retain their last-released-day meaning and availability rather than being fabricated as six-hour measurements. Stock annotations summarize the six constituent hours. Numeric static sales-mean encodings are converted from daily to six-hour target units by dividing by four. All covariates obey the same issue-time availability rules before transformation.
+
+The same applicable 19-method roster is planned, including both Sporacast input configurations from one ordinary package wheel. Models must issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. No six-hour model score is claimed in this version, and the public task selector remains unchanged until comparable results pass verification. This post-results extension does not replace or combine the existing daily/hourly rankings.
 
 ## 8. Measured revised-protocol results
 
@@ -224,7 +242,7 @@ Snapshot 2026-11-30T03:07:36.178026+00:00: **37 of 38** complete v2 participant/
 | AutoMLForecast LightGBM · Rectify | 0.684015 | 0.041140 |
 | Crossformer | 0.685289 | — (point only) |
 | AutoTFT | 0.709868 | 0.041905 |
-| Sporacast v2 | 0.716696 | 0.041193 |
+| Sporacast | 0.716696 | 0.041193 |
 | TimesFM 3 | 0.718592 | 0.043021 |
 | Chronos-2 | 0.731632 | 0.042860 |
 | AutoMFLES | 0.734388 | 0.055066 |
@@ -238,15 +256,15 @@ Snapshot 2026-11-30T03:07:36.178026+00:00: **37 of 38** complete v2 participant/
 | AutoNBEATSx | 0.782799 | 0.052359 |
 | AutoNHITS | 0.785052 | 0.052331 |
 
-Unscored participants for this task are Sporacast v2 · CIProto + t0-gamma features.
+Unscored participants for this task are Sporacast with zero-shot forecast features.
 
 ### Daily H7
 
 | Method | RMSSE | CRPS-9 |
 |---|---:|---:|
-| Sporacast v2 · CIProto + t0-gamma features | 0.667365 | 0.333986 |
+| Sporacast with zero-shot forecast features | 0.667365 | 0.333986 |
 | AutoMLForecast LightGBM · recursive | 0.669059 | 0.343087 |
-| Sporacast v2 | 0.673156 | 0.337193 |
+| Sporacast | 0.673156 | 0.337193 |
 | AutoMLForecast LightGBM · Rectify | 0.673921 | 0.343745 |
 | AutoMLForecast LightGBM · direct | 0.678162 | 0.340604 |
 | AutoTFT | 0.681592 | 0.345150 |
@@ -299,7 +317,7 @@ PYTHONPATH=src environments/chronos-copy/bin/python -B scripts/intermittent_v2_r
 
 Use the separate pinned additions environment for t0/Timestral/DWABI, the isolated `intermittent-ci-fused-20261125` environment for native CIProto issuance, and the designated neural, tree/Sporacast and statistical environments for fitted participants. CIProto selects its prepared native GPU backend by default. These examples assume a fresh reproduction workspace with the pinned environments and references prepared. Preserve sealed historical runs and their source bundles; changed-source invocations cannot overwrite their namespaces. Numerical threads are bounded; only one GPU process owns admission. The handover identifies current processes and restart gates. No duplicate worker or mutation of an active numerical source is allowed.
 
-The local React/TypeScript site exposes task, training intermittency, zero proportion, two sortable metrics, coverage and method provenance. There are no training/validation score tables, feature regimes or pilot rankings. Publication, external submissions, email and model redistribution remain deferred. TimesFM weight restrictions and other per-model licences are retained; no release package bundles restricted weights.
+The local React/TypeScript site exposes task, training intermittency, zero proportion, two sortable metrics, coverage and method provenance. There are no training/validation score tables, feature regimes or pilot rankings. Validated leaderboard and report snapshots are public. External submissions, email and model redistribution remain deferred. TimesFM weight restrictions and other per-model licences are retained; no release package bundles restricted weights.
 
 ## 11. Limitations
 
