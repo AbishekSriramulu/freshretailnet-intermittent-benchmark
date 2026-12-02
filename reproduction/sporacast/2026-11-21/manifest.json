@@ -1,0 +1,56 @@
+{
+  "historical_reproduction_only": true,
+  "package": "sporacast",
+  "evaluated_version": "0.2.0.dev0",
+  "source_revision": "1f321d023bc755dd5affd5149616b1033942fe7d",
+  "original_reference_tag": "freshretailnet-0.2.0.dev0",
+  "evaluated_module_manifest_sha256": "379d6068b49b908c57db7cb6fdc4e9edbe75c58a1ffc24579a9a4fb5d0f979b6",
+  "python_modules": 39,
+  "license": "Apache-2.0",
+  "files": {
+    "sporacast-0.2.0.dev0-py3-none-any.whl": "69b295e52156646fc3e9da7102ef1decf3126fe19850409c6e24a4d8bf33e2b7",
+    "source-1f321d023bc755dd5affd5149616b1033942fe7d.zip": "a76c828cf4b899743fd08bb8ca36ab2d041e9d76646dc64f81a28a18147b2696",
+    "LICENSE": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+    "NOTICE": "eb1d8471382ae38d133c18356bb5b4a425417d3327b6c8890c81b05c8ecec4ca"
+  },
+  "module_inventory_sha256": "a32cadeeacb9aab1f6ad07614da63aaa4a4929fbd7c576836174be647b03f4f2",
+  "source_equivalence": "All39Python modules match tagged source,wheel and installed source pins in the three complete evaluated run specifications.",
+  "evaluated_runs": [
+    {
+      "method": "sporacast-v2-planned",
+      "task": "daily-7",
+      "result": "runs/intermittent-v2__sporacast-v2-planned__daily-7/result.json",
+      "result_sha256": "fd144c553c534324ad1578082757d0554d7eb6f3c370374abc8222b5bfdb3bc7",
+      "specification": "runs/intermittent-v2__sporacast-v2-planned__daily-7/specification.json",
+      "specification_sha256": "b54d20bf73e3f756dcfc1fd1811196f69cf2255a68d5f5635d38095eca3d4d40",
+      "matched_modules": 39,
+      "package_version": "0.2.0.dev0",
+      "evaluated_manifest_sha256": "379d6068b49b908c57db7cb6fdc4e9edbe75c58a1ffc24579a9a4fb5d0f979b6"
+    },
+    {
+      "method": "sporacast-v2-planned",
+      "task": "hourly-24",
+      "result": "runs/intermittent-v2__sporacast-v2-planned__hourly-24/result.json",
+      "result_sha256": "658b308e86e0cffb18e06139476184a008bd9073eadcc16a636664a4ffabc8e2",
+      "specification": "runs/intermittent-v2__sporacast-v2-planned__hourly-24/specification.json",
+      "specification_sha256": "6a108b55a565a2bad4dc6440c981fd2f65cca1051cb0c8c2ca42a22230d76355",
+      "matched_modules": 39,
+      "package_version": "0.2.0.dev0",
+      "evaluated_manifest_sha256": "379d6068b49b908c57db7cb6fdc4e9edbe75c58a1ffc24579a9a4fb5d0f979b6"
+    },
+    {
+      "method": "sporacast-v2-ci-gamma-features",
+      "task": "daily-7",
+      "result": "runs/intermittent-v2__sporacast-v2-ci-gamma-features__daily-7/result.json",
+      "result_sha256": "3ba689c59e5b7f83b2b36444344b0697f4f4c5f568a8eda31c8988dcc6d8e419",
+      "specification": "runs/intermittent-v2__sporacast-v2-ci-gamma-features__daily-7/specification.json",
+      "specification_sha256": "f7de3b3906460a9768649ff8476ada9effefa1b71b21e0a4f8a032b321cba987",
+      "matched_modules": 39,
+      "package_version": "0.2.0.dev0",
+      "evaluated_manifest_sha256": "379d6068b49b908c57db7cb6fdc4e9edbe75c58a1ffc24579a9a4fb5d0f979b6"
+    }
+  ],
+  "audit_sha256": "97452423811511bc9be07548be8fb51fddb71f9681fed469fa62f253f2c1b299",
+  "normal_install": "python -m pip install sporacast",
+  "new_releases_do_not_inherit_historical_scores": true
+}
