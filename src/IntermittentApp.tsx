@@ -69,6 +69,7 @@ const componentLabels:Record<string,string>={
  pretest_selection_seconds:'Pre-test selection',
  fit_and_issuance_seconds:'Per-origin fit and issuance',
  native_fit_seconds:'Native fit',
+ native_fit_update_seconds:'Native fit and updates',
  native_update_seconds:'Native updates',
  prediction_seconds:'Prediction',
 };
@@ -82,7 +83,7 @@ function SporacastEvidence({row}: {row: Row}) {
   {evidence.evaluated_version && (evidence.current_release_replayed
    ? <p>This complete score was measured with the ordinary release {evidence.evaluated_version}, using public fit/update/predict. Wheel SHA256 <code>{evidence.evaluated_wheel_sha256}</code>.</p>
    : <p>This score was evaluated with {evidence.evaluated_version}. <a href={evidence.historical_archive}>Exact historical wheel and source archive</a>. Wheel SHA256 <code>{evidence.evaluated_wheel_sha256}</code>. It has not been reproduced with the current release; the historical score is preserved.</p>)}
-  {row.historical_results?.map(previous=><p key={previous.receipt_sha256}>Retained earlier result: RMSSE {previous.scores.rmsse?.toFixed(6)??'—'}, CRPS-9 {previous.scores.crps9?.toFixed(6)??'—'}. Receipt <code>{previous.receipt}</code>; SHA256 <code>{previous.receipt_sha256}</code>.</p>)}
+  {row.historical_results?.map(previous=><p key={previous.receipt_sha256}>Retained earlier overall result: RMSSE {previous.scores.rmsse?.toFixed(6)??'—'}, CRPS-9 {previous.scores.crps9?.toFixed(6)??'—'}. Receipt <code>{previous.receipt}</code>; SHA256 <code>{previous.receipt_sha256}</code>.</p>)}
   {row.method==='sporacast-v2-ci-gamma-features' && <p>Frozen CIProto and t0-gamma each supply a point and nine deciles for the same series, issue and lead: 20 predictors. Sporacast fits recorded sales. Historical training windows use forecasts issued from their own available prefixes; predictions are usable immediately at issue.</p>}
  </div>;
 }
