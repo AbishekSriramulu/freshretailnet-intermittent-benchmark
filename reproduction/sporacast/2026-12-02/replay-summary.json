@@ -1,0 +1,81 @@
+{
+  "format": "sporacast-daily-replay-summary-v1",
+  "status": "verified",
+  "version": "0.3.0",
+  "source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
+  "wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
+  "wheel_url": "https://files.pythonhosted.org/packages/7d/0b/aa03e9904b2b8642641f99a2df1c46ca9b0445e066ef275761fcac2e6584/sporacast-0.3.0-py3-none-any.whl",
+  "protocol": "frn-intermittent-v2",
+  "test_start": "2025-01-20",
+  "test_end": "2025-07-20",
+  "origins": 26,
+  "parents": 4538,
+  "input_policy": "Sales, future calendar/holiday and assumed known discount, historical realized covariates, frozen hierarchy means; feature configuration adds20 exact-issue point/decile predictors",
+  "frozen_sources": [
+    {
+      "model": "CIProto",
+      "revision": "ee3031351a151e3f6febf8c62b53e6ea1008bef6"
+    },
+    {
+      "model": "t0-gamma",
+      "revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d"
+    }
+  ],
+  "same_program_manifest_sha256": "90c7cc207abc3031d45cba7b885cb304e9aa275b930dd3c2f79ad77143a14f2a",
+  "configurations": [
+    {
+      "method": "sporacast-v2-planned",
+      "task": "daily-7",
+      "result_sha256": "84d3854439c3508d45798ef21f72df6252caa0652f94e880b3a6873467c951ab",
+      "scores": {
+        "crps9": 0.33719252538213074,
+        "origins": 26,
+        "rmsse": 0.6731561720540671,
+        "scoreable": 823276,
+        "series": 4538
+      },
+      "required_forecasts": 824047,
+      "verification": {
+        "path": "reports/sporacast-release-0.3.0/adapter-001/daily-base-independent.json",
+        "sha256": "441769588d8f4d8f0f635e56b9357ea72c01e3e9dd04d0076d09f0005e8c780e"
+      },
+      "historical_comparison": {
+        "path": "reports/sporacast-release-0.3.0/adapter-001/daily-base-historical-parity.json",
+        "sha256": "0957e7fedc7837eae18277b11d4abf2e9c1460d19ae759fe72bd958206dbd9aa",
+        "old_result_sha256": "fd144c553c534324ad1578082757d0554d7eb6f3c370374abc8222b5bfdb3bc7",
+        "exact_forecast_parity": true,
+        "values": 8240470,
+        "differing_values": 0
+      }
+    },
+    {
+      "method": "sporacast-v2-ci-gamma-features",
+      "task": "daily-7",
+      "result_sha256": "6e70fa257188457793c900464ff43f4937ad82b4db2ca82209fffaa346e71a8e",
+      "scores": {
+        "crps9": 0.33398592037380737,
+        "origins": 26,
+        "rmsse": 0.6673652029868854,
+        "scoreable": 823276,
+        "series": 4538
+      },
+      "required_forecasts": 824047,
+      "verification": {
+        "path": "reports/sporacast-release-0.3.0/adapter-001/daily-features-independent.json",
+        "sha256": "39bbc7be3164d102f1c88005064c5dac0b2c4ae7761eedfa6a7a71a9f2d84b9b"
+      },
+      "historical_comparison": {
+        "path": "reports/sporacast-release-0.3.0/adapter-001/daily-features-historical-parity.json",
+        "sha256": "b28e4aa3b0ae614cd464cd2bcc2acc1ef0a0a7b0fe1b6183f13b4806e5e708fa",
+        "old_result_sha256": "3ba689c59e5b7f83b2b36444344b0697f4f4c5f568a8eda31c8988dcc6d8e419",
+        "exact_forecast_parity": true,
+        "values": 8240470,
+        "differing_values": 0
+      }
+    }
+  ],
+  "ordinary_public_api": true,
+  "package_internals_patched": false,
+  "historical_artifacts_preserved": true,
+  "hourly_and_six_hour_replay_complete": false
+}

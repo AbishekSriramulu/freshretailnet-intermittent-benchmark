@@ -15,7 +15,8 @@ type Row={id:string;name:string;method:string;task:string;family:string;scores:S
  point_type:string;probability_type:string|null;context_days:number;native_context_days?:number|null;training_days?:number|null;pretraining:unknown;consumed_inputs:unknown;
  unsupported_requested_inputs?:string[];receipt:string;receipt_sha256:string;code_license:string;weights_license:string;
  runtime?:Runtime;kernel_provenance?:{level:string;engine:string|null;native_kernel_pins:Record<string,string>};
- sporacast?:{repository:string;current_version:string;current_release:string;documentation:string;historical_archive:string;evaluated_version:string|null;evaluated_wheel_sha256:string|null};
+ sporacast?:{repository:string;current_version:string;current_release:string;documentation:string;historical_archive:string;evaluated_version:string|null;evaluated_wheel_sha256:string|null;current_release_replayed?:boolean};
+ historical_results?:{receipt:string;receipt_sha256:string;scores:Scores}[];
  raw_native_output_evidence?:string;dwabi_decisions?:{path:string;sha256:string;candidate_pool:string[];origins:Decision[]}};
 type Results={protocol:string;generated_utc:string;expected_per_task:number;rows:Row[];test_start:string;test_end:string;
  target_support:Record<string,Record<string,{series:number;origins:number;required:number;scoreable:number}>>;
@@ -78,7 +79,10 @@ function SporacastEvidence({row}: {row: Row}) {
  return <div>
   <p><a href={evidence.repository}>Sporacast repository</a> · <a href={evidence.current_release}>Current ordinary release {evidence.current_version}</a> · <a href={evidence.documentation}>Benchmark adapter and artifact record</a>.</p>
   <p>Base and forecast-feature inputs use the same package. Normal install: <code>pip install sporacast=={evidence.current_version}</code>.</p>
-  {evidence.evaluated_version && <p>This score was evaluated with {evidence.evaluated_version}. <a href={evidence.historical_archive}>Exact historical wheel and source archive</a>. Wheel SHA256 <code>{evidence.evaluated_wheel_sha256}</code>. It has not been reproduced with the current release; the historical score is preserved.</p>}
+  {evidence.evaluated_version && (evidence.current_release_replayed
+   ? <p>This complete score was measured with the ordinary release {evidence.evaluated_version}, using public fit/update/predict. Wheel SHA256 <code>{evidence.evaluated_wheel_sha256}</code>.</p>
+   : <p>This score was evaluated with {evidence.evaluated_version}. <a href={evidence.historical_archive}>Exact historical wheel and source archive</a>. Wheel SHA256 <code>{evidence.evaluated_wheel_sha256}</code>. It has not been reproduced with the current release; the historical score is preserved.</p>)}
+  {row.historical_results?.map(previous=><p key={previous.receipt_sha256}>Retained earlier result: RMSSE {previous.scores.rmsse?.toFixed(6)??'—'}, CRPS-9 {previous.scores.crps9?.toFixed(6)??'—'}. Receipt <code>{previous.receipt}</code>; SHA256 <code>{previous.receipt_sha256}</code>.</p>)}
   {row.method==='sporacast-v2-ci-gamma-features' && <p>Frozen CIProto and t0-gamma each supply a point and nine deciles for the same series, issue and lead: 20 predictors. Sporacast fits recorded sales. Historical training windows use forecasts issued from their own available prefixes; predictions are usable immediately at issue.</p>}
  </div>;
 }

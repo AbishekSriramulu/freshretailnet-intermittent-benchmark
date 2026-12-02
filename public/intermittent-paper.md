@@ -213,7 +213,7 @@ Both Sporacast rows are configurations of [one public package](https://github.co
 
 The three completed historical Sporacast results use version **0.2.0.dev0**, commit `1f321d023bc755dd5affd5149616b1033942fe7d`, wheel SHA-256 `69b295e52156646fc3e9da7102ef1decf3126fe19850409c6e24a4d8bf33e2b7`. An exact 39-module audit binds the wheel, source snapshot and evaluated run specifications. The [immutable benchmark archive](https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/tree/0538eee0740319dd647ac4ebe1d42fb192adba63/reproduction/sporacast/2026-11-21) preserves the original wheel, source ZIP, licenses and hashes. This source audit does not constitute a prediction replay.
 
-The ordinary stable release **0.3.0**, commit `9bc4eb7a8bb399e586d88d16c3b43cfedad866d9`, owns optional feature integration through `zero_shot_forecasters` and a general `direct_row_budget`. Both input configurations install the same published wheel, SHA-256 `ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4`. Installed-package checks passed 163 tests and a small real-bank fit/predict/save/load contract check in a runtime without PyArrow. Complete benchmark replays are pending. Historical accuracy scores are therefore not attributed to 0.3.0. [The separate benchmark adapter record](https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/blob/main/reproduction/sporacast/README.md) distinguishes historical integration, data preparation, providers and package-owned forecasting.
+The ordinary stable release **0.3.0**, commit `9bc4eb7a8bb399e586d88d16c3b43cfedad866d9`, owns optional feature integration through `zero_shot_forecasters` and a general `direct_row_budget`. Both input configurations install the same published wheel, SHA-256 `ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4`. Installed-package checks passed 163 tests and a small real-bank fit/predict/save/load contract check in a runtime without PyArrow. Both full daily configurations have now been replayed through public fit/update/predict from this wheel, with independently checked scores. Each covers all 26 origins and 824,047 required forecast rows, including 771 rows with unknown labels. All 8,240,470 point and decile values in each configuration exactly reproduce its historical forecast vector. The current daily rows therefore identify the measured 0.3.0 artifact and retain the earlier result records. Hourly release replay and the separate six-hour campaign remain unfinished. [The benchmark adapter record and replay evidence](https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/blob/main/reproduction/sporacast/README.md) distinguish historical integration, data preparation, caller providers and package-owned forecasting.
 
 ### 7.4 Six-hour extension with a shared 24-hour horizon
 
@@ -231,7 +231,7 @@ Only completed v2 tasks enter these tables. Native small checks, partial origins
 
 <!-- BEGIN MEASURED RESULTS -->
 
-Snapshot 2026-11-30T03:07:36.178026+00:00: **37 of 38** complete v2 participant/task results.
+Snapshot 2026-12-02T13:33:57.025157+00:00: **37 of 38** complete v2 participant/task results.
 
 ### Hourly H24
 
