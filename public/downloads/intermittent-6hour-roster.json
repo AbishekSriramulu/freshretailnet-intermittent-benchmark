@@ -1,0 +1,135 @@
+[
+  {
+    "family": "foundation",
+    "method": "chronos2",
+    "name": "Chronos-2",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "foundation",
+    "method": "tirex2",
+    "name": "TiRex 2",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "foundation",
+    "method": "timesfm3",
+    "name": "TimesFM 3",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "foundation",
+    "method": "toto2-multivariate",
+    "name": "Toto 2 \u00b7 historical covariates",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "non-foundation",
+    "method": "auto-nbeatsx",
+    "name": "AutoNBEATSx",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "non-foundation",
+    "method": "auto-nhits",
+    "name": "AutoNHITS",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "non-foundation",
+    "method": "auto-tft",
+    "name": "AutoTFT",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "non-foundation",
+    "method": "crossformer",
+    "name": "Crossformer",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "non-foundation",
+    "method": "auto-lgbm-direct",
+    "name": "AutoMLForecast LightGBM \u00b7 direct",
+    "ranked": true,
+    "status": "complete-verified"
+  },
+  {
+    "family": "non-foundation",
+    "method": "auto-lgbm-recursive",
+    "name": "AutoMLForecast LightGBM \u00b7 recursive",
+    "ranked": true,
+    "status": "complete-verified"
+  },
+  {
+    "family": "non-foundation",
+    "method": "auto-lgbm-rectify",
+    "name": "AutoMLForecast LightGBM \u00b7 Rectify",
+    "ranked": true,
+    "status": "complete-verified"
+  },
+  {
+    "family": "non-foundation",
+    "method": "automfles",
+    "name": "AutoMFLES",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "foundation",
+    "method": "t0-gamma",
+    "name": "t0-gamma",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "foundation",
+    "method": "t0-beta",
+    "name": "t0-beta",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "foundation",
+    "method": "timestral-209m",
+    "name": "Timestral-209M",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "foundation",
+    "method": "ciproto",
+    "name": "CIProto",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "ensemble",
+    "method": "dwabi",
+    "name": "DWABI \u00b7 all admitted foundation members",
+    "ranked": false,
+    "status": "unscored"
+  },
+  {
+    "family": "non-foundation",
+    "method": "sporacast-v2-planned",
+    "name": "Sporacast",
+    "ranked": true,
+    "status": "complete-verified"
+  },
+  {
+    "family": "non-foundation",
+    "method": "sporacast-v2-ci-gamma-features",
+    "name": "Sporacast with zero-shot forecast features",
+    "ranked": false,
+    "status": "unscored"
+  }
+]

@@ -36,3 +36,7 @@ From 0.3.0 onward the package owns feature integration through `Sporacast(..., z
 The daily historical bank is complete (534 issues and 6,269,277 requested keys per source); its consumer completed all 26 test origins. Hourly historical generation is ongoing. Six-hour totals are a separate frozen extension and have no published model scores yet. Hourly marginal quantiles cannot be summed to create six-hour quantiles.
 
 Uses ci-proto, released by Continuous Intelligence. Continuous Intelligence does not endorse or approve this product or service. Pretraining overlap remains unverified where source inventories are incomplete.
+
+## Six-hour extension
+
+The base configuration has completed all 182 six-hour issues from the same published 0.3.0 wheel, with 3,297,196 required forecasts and 3,294,680 observed targets. Independent verification gives RMSSE 0.6341345593065204 and CRPS-9 0.1439517365429881. It forecasts four consecutive six-hour totals directly for the next 24 hours. The forecast-feature configuration remains unscored until its complete six-hour source archive and native consumer proof are available. [Six-hour base verification](https://abisheksriramulu.github.io/freshretailnet-intermittent-benchmark/downloads/intermittent-6hour-sporacast-v2-planned-verification.json) records the evaluated package and result identities.

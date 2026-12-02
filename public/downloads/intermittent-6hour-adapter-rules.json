@@ -1,0 +1,76 @@
+{
+  "version": "frn-intermittent-6hour-adapter-rules-v1",
+  "protocol": "frn-intermittent-6hour-v1",
+  "protocol_sha256": "4a44214fd4528e90fc8450fae0411dd668057638ae991aa5b5312af435d568e9",
+  "status": "frozen before any six-hour FreshRetailNet model fit or score",
+  "interpretation": "The source protocol pretest_selection block specifies Sporacast V1/V2. Other native Auto methods retain their existing hourly calendar cutoffs, with explicit six-hour geometry; it is not a second tuning campaign.",
+  "geometry": {"frequency": "6h", "horizon": 4, "context_ticks": 28, "training_days": 365, "training_ticks": 1460},
+  "sporacast": {
+    "version": "0.3.0",
+    "wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
+    "v1_issues": ["2025-01-04", "2025-01-05", "2025-01-06", "2025-01-07", "2025-01-08", "2025-01-09"],
+    "v2_issues": ["2025-01-10", "2025-01-11", "2025-01-12", "2025-01-13", "2025-01-14", "2025-01-15", "2025-01-16", "2025-01-17", "2025-01-18"],
+    "direct_row_budget": 128000,
+    "updates": "native per-issue parameter refit with pretest recipe/correction frozen",
+    "configurations": ["base", "caller-supplied frozen CIProto and t0-gamma providers"],
+    "public_api_only": true
+  },
+  "auto_neural": {
+    "methods": ["auto-nbeatsx", "auto-nhits", "auto-tft"],
+    "validation_start": "2025-01-13",
+    "validation_end": "2025-01-19",
+    "validation_ticks": 28,
+    "native_trials": 2,
+    "sampler": "optuna.samplers.RandomSampler(seed=0)",
+    "optimizer_steps": 1000,
+    "step_size": 4,
+    "batch_size": 32,
+    "windows_batch_size": 32,
+    "refit_with_val": false,
+    "refit_schedule": "weekly Mondays, frozen selected actual parameters"
+  },
+  "auto_mlforecast": {
+    "methods": ["auto-lgbm-direct", "auto-lgbm-recursive", "auto-lgbm-rectify"],
+    "selection_cutoff": "2025-01-06",
+    "selection_issues": ["2025-01-04", "2025-01-05"],
+    "selection_search_days": 12,
+    "native_trials": 2,
+    "sampler": "optuna.samplers.TPESampler(seed=0)",
+    "rectify_issues": ["2025-01-15", "2025-01-16", "2025-01-17", "2025-01-18"],
+    "direct_rows_per_lead": 32000,
+    "recursive_row_cap": 128000,
+    "refit_schedule": "weekly Mondays, frozen selected parameters and pretest Rectify correction"
+  },
+  "auto_mfles": {
+    "selection_cutoff": "2025-01-18",
+    "selection_issues": ["2025-01-16", "2025-01-17"],
+    "max_rounds_candidates": [8, 16],
+    "seasons": [4, 28],
+    "changepoints": false,
+    "native_conformal_windows": 2,
+    "native_conformal_horizon": 4,
+    "native_conformal_method": "conformal_distribution",
+    "refit_schedule": "each issue, per-parent native choice frozen before test"
+  },
+  "crossformer": {
+    "in_len": 28, "out_len": 4, "data_dim": 31, "seg_len": 6,
+    "win_size": 4, "factor": 10, "d_model": 128, "d_ff": 256,
+    "n_heads": 4, "e_layers": 2, "dropout": 0, "baseline": false,
+    "optimizer_steps": 1000, "optimizer": "Adam", "learning_rate": 0.001,
+    "batch_size": 32, "step_size": 4,
+    "padding": "retain authors' native 28-to-30 and 4-to-6 padding and first-four output slicing",
+    "refit_schedule": "weekly Mondays", "probability": "point-only"
+  },
+  "foundation_models": {
+    "mode": "released zero-shot recipes, no tuning or parameter updates",
+    "context_ticks": 28, "horizon": 4,
+    "ciproto": "released mamba3 TTA; bfloat16 execution with float32 parameters; complete cohort identity; isolated emitted-kernel evidence",
+    "toto2": "historical target and all covariate channels; sales channel scored; future-exogenous interface unsupported",
+    "quantiles": "native deciles for six-hour totals; declared sorting/nonnegative projection only"
+  },
+  "dwabi": {"members": "the same eight admitted standalone foundation participants", "maturity": "four six-hour outcomes complete at next midnight", "minimum_mature_windows": 3, "additional_ensembles": false},
+  "source_geometry_check": "824299 required parent-origins have at least one observed six-hour target in the preceding28ticks; data-only check e7d1f63f4c72e2776324fd2048a33585600e0a701784d561440b96c1882633fe",
+  "output_boundary": "adapters return point plus q10..q90; storage maps once to canonical q1..q9; point-only methods supply no quantiles",
+  "diagnostics": "reduced optimizer steps, smaller cohorts or native_check budgets are qualification-only and cannot be registered or ranked",
+  "no_extra_feature_ablations_or_hpo": true
+}
