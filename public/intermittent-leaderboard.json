@@ -37,11 +37,11 @@
         },
         "roster": {
           "path": "./downloads/intermittent-6hour-roster.json",
-          "sha256": "0aa60eb2fa57eb79a30db26e40596d174b7cd186e274b5ed51ebcd9d26241d93"
+          "sha256": "0b938c5844b0e4fd1e44e48b618ecef4d16ac0bab0386488dd0a8b6fb33a2b17"
         },
         "scores": {
           "path": "./downloads/intermittent-6hour-scores.csv",
-          "sha256": "f77104ddab1f487b755af47e13513d9a3129f6607238d275b4abfe7ae0690a14"
+          "sha256": "0f71811fba50a6510a40e2fc5241e00c11f1b1986dc7e5c7f324cd98115c59ef"
         }
       },
       "expected_per_task": 19,
@@ -270,13 +270,6 @@
         },
         {
           "family": "non-foundation",
-          "method": "crossformer",
-          "name": "Crossformer",
-          "ranked": false,
-          "status": "unscored"
-        },
-        {
-          "family": "non-foundation",
           "method": "automfles",
           "name": "AutoMFLES",
           "ranked": false,
@@ -389,8 +382,8 @@
           "family": "non-foundation",
           "method": "crossformer",
           "name": "Crossformer",
-          "ranked": false,
-          "status": "unscored"
+          "ranked": true,
+          "status": "complete-verified"
         },
         {
           "family": "non-foundation",
@@ -481,7 +474,7 @@
       "selector_available": true,
       "source_clock": "source local date/hour; timezone-naive; no workstation timezone conversion",
       "task": "6hour-4",
-      "verified_results": 6
+      "verified_results": 7
     }
   },
   "foundation_admission": [
@@ -607,7 +600,7 @@
       "name": "CIProto"
     }
   ],
-  "generated_utc": "2026-12-02T22:34:56.201507+00:00",
+  "generated_utc": "2026-12-02T23:24:07.372140+00:00",
   "participant_extension": {
     "disclosure": "Requested after some benchmark results were visible. CIProto and t0-gamma provide zero-shot point and decile predictors at each issue. Sporacast fits its native heads to actual sales. Pretraining overlap is unverified.",
     "path": "protocols/intermittent-sporacast-feature-extension-v1.json",
@@ -196747,6 +196740,1294 @@
       "verification_sha256": "b6b0342edeb9c99280ccd6a96db607ab403259fd27c35c0f4cf2b94c16e8dddc",
       "verification_status": "verified",
       "weights_license": "Locally fitted inference weights. No third-party pretrained weights or redistribution grant."
+    },
+    {
+      "backend": "cpu",
+      "by_origin": [
+        {
+          "origin": "2025-01-20 00:00:00",
+          "rmsse": 0.5279145878800315
+        },
+        {
+          "origin": "2025-01-21 00:00:00",
+          "rmsse": 0.5044151531836085
+        },
+        {
+          "origin": "2025-01-22 00:00:00",
+          "rmsse": 0.4968191808653799
+        },
+        {
+          "origin": "2025-01-23 00:00:00",
+          "rmsse": 0.4826693323121265
+        },
+        {
+          "origin": "2025-01-24 00:00:00",
+          "rmsse": 0.49342495415385834
+        },
+        {
+          "origin": "2025-01-25 00:00:00",
+          "rmsse": 0.520289887837015
+        },
+        {
+          "origin": "2025-01-26 00:00:00",
+          "rmsse": 0.551789521693779
+        },
+        {
+          "origin": "2025-01-27 00:00:00",
+          "rmsse": 0.5663669010886705
+        },
+        {
+          "origin": "2025-01-28 00:00:00",
+          "rmsse": 0.5781143172891422
+        },
+        {
+          "origin": "2025-01-29 00:00:00",
+          "rmsse": 0.5179135397991025
+        },
+        {
+          "origin": "2025-01-30 00:00:00",
+          "rmsse": 0.4353543709723488
+        },
+        {
+          "origin": "2025-01-31 00:00:00",
+          "rmsse": 0.433168977291801
+        },
+        {
+          "origin": "2025-02-01 00:00:00",
+          "rmsse": 0.5208711458168345
+        },
+        {
+          "origin": "2025-02-02 00:00:00",
+          "rmsse": 0.5332051081109412
+        },
+        {
+          "origin": "2025-02-03 00:00:00",
+          "rmsse": 0.6076227859876406
+        },
+        {
+          "origin": "2025-02-04 00:00:00",
+          "rmsse": 0.6909028827693001
+        },
+        {
+          "origin": "2025-02-05 00:00:00",
+          "rmsse": 0.6139706918906229
+        },
+        {
+          "origin": "2025-02-06 00:00:00",
+          "rmsse": 0.5905717584984913
+        },
+        {
+          "origin": "2025-02-07 00:00:00",
+          "rmsse": 0.6633085487850744
+        },
+        {
+          "origin": "2025-02-08 00:00:00",
+          "rmsse": 0.6648934858498255
+        },
+        {
+          "origin": "2025-02-09 00:00:00",
+          "rmsse": 0.7833013704375128
+        },
+        {
+          "origin": "2025-02-10 00:00:00",
+          "rmsse": 0.6277147594654847
+        },
+        {
+          "origin": "2025-02-11 00:00:00",
+          "rmsse": 0.6211885783871873
+        },
+        {
+          "origin": "2025-02-12 00:00:00",
+          "rmsse": 0.6104324479008476
+        },
+        {
+          "origin": "2025-02-13 00:00:00",
+          "rmsse": 0.5832542381275965
+        },
+        {
+          "origin": "2025-02-14 00:00:00",
+          "rmsse": 0.5960975309718305
+        },
+        {
+          "origin": "2025-02-15 00:00:00",
+          "rmsse": 0.7265127633287023
+        },
+        {
+          "origin": "2025-02-16 00:00:00",
+          "rmsse": 0.6293507146841871
+        },
+        {
+          "origin": "2025-02-17 00:00:00",
+          "rmsse": 0.5764453385294224
+        },
+        {
+          "origin": "2025-02-18 00:00:00",
+          "rmsse": 0.5635225316583373
+        },
+        {
+          "origin": "2025-02-19 00:00:00",
+          "rmsse": 0.5608162145911776
+        },
+        {
+          "origin": "2025-02-20 00:00:00",
+          "rmsse": 0.5739973265821326
+        },
+        {
+          "origin": "2025-02-21 00:00:00",
+          "rmsse": 0.569158484745556
+        },
+        {
+          "origin": "2025-02-22 00:00:00",
+          "rmsse": 0.6590317026260502
+        },
+        {
+          "origin": "2025-02-23 00:00:00",
+          "rmsse": 0.645926385353653
+        },
+        {
+          "origin": "2025-02-24 00:00:00",
+          "rmsse": 0.5830930277144974
+        },
+        {
+          "origin": "2025-02-25 00:00:00",
+          "rmsse": 0.5735169588318366
+        },
+        {
+          "origin": "2025-02-26 00:00:00",
+          "rmsse": 0.5435901863410867
+        },
+        {
+          "origin": "2025-02-27 00:00:00",
+          "rmsse": 0.5580659931416967
+        },
+        {
+          "origin": "2025-02-28 00:00:00",
+          "rmsse": 0.5463088747102206
+        },
+        {
+          "origin": "2025-03-01 00:00:00",
+          "rmsse": 0.616433902329282
+        },
+        {
+          "origin": "2025-03-02 00:00:00",
+          "rmsse": 0.6076752791394076
+        },
+        {
+          "origin": "2025-03-03 00:00:00",
+          "rmsse": 0.6292276135835619
+        },
+        {
+          "origin": "2025-03-04 00:00:00",
+          "rmsse": 0.6050835670676575
+        },
+        {
+          "origin": "2025-03-05 00:00:00",
+          "rmsse": 0.5662657967999732
+        },
+        {
+          "origin": "2025-03-06 00:00:00",
+          "rmsse": 0.5553087792216103
+        },
+        {
+          "origin": "2025-03-07 00:00:00",
+          "rmsse": 0.5596041453636018
+        },
+        {
+          "origin": "2025-03-08 00:00:00",
+          "rmsse": 0.638253124946087
+        },
+        {
+          "origin": "2025-03-09 00:00:00",
+          "rmsse": 0.6670486808482239
+        },
+        {
+          "origin": "2025-03-10 00:00:00",
+          "rmsse": 0.5542074346335726
+        },
+        {
+          "origin": "2025-03-11 00:00:00",
+          "rmsse": 0.5568424054480997
+        },
+        {
+          "origin": "2025-03-12 00:00:00",
+          "rmsse": 0.6058045789166073
+        },
+        {
+          "origin": "2025-03-13 00:00:00",
+          "rmsse": 0.5884503191233277
+        },
+        {
+          "origin": "2025-03-14 00:00:00",
+          "rmsse": 0.6021342705116539
+        },
+        {
+          "origin": "2025-03-15 00:00:00",
+          "rmsse": 0.7153937695745184
+        },
+        {
+          "origin": "2025-03-16 00:00:00",
+          "rmsse": 0.6475590630337907
+        },
+        {
+          "origin": "2025-03-17 00:00:00",
+          "rmsse": 0.7214934780497838
+        },
+        {
+          "origin": "2025-03-18 00:00:00",
+          "rmsse": 0.6888637679623489
+        },
+        {
+          "origin": "2025-03-19 00:00:00",
+          "rmsse": 0.6935398918393514
+        },
+        {
+          "origin": "2025-03-20 00:00:00",
+          "rmsse": 0.6655336883013914
+        },
+        {
+          "origin": "2025-03-21 00:00:00",
+          "rmsse": 0.6888944363495634
+        },
+        {
+          "origin": "2025-03-22 00:00:00",
+          "rmsse": 0.6927510047296318
+        },
+        {
+          "origin": "2025-03-23 00:00:00",
+          "rmsse": 0.6904317571306305
+        },
+        {
+          "origin": "2025-03-24 00:00:00",
+          "rmsse": 0.7210205081937698
+        },
+        {
+          "origin": "2025-03-25 00:00:00",
+          "rmsse": 0.6706597467966572
+        },
+        {
+          "origin": "2025-03-26 00:00:00",
+          "rmsse": 0.7008550424949578
+        },
+        {
+          "origin": "2025-03-27 00:00:00",
+          "rmsse": 0.7010330330497327
+        },
+        {
+          "origin": "2025-03-28 00:00:00",
+          "rmsse": 0.7589016004373089
+        },
+        {
+          "origin": "2025-03-29 00:00:00",
+          "rmsse": 0.7060062402432431
+        },
+        {
+          "origin": "2025-03-30 00:00:00",
+          "rmsse": 0.6804845051444977
+        },
+        {
+          "origin": "2025-03-31 00:00:00",
+          "rmsse": 0.8042935769244561
+        },
+        {
+          "origin": "2025-04-01 00:00:00",
+          "rmsse": 0.741852805322183
+        },
+        {
+          "origin": "2025-04-02 00:00:00",
+          "rmsse": 0.7329928269910437
+        },
+        {
+          "origin": "2025-04-03 00:00:00",
+          "rmsse": 0.7710515728987991
+        },
+        {
+          "origin": "2025-04-04 00:00:00",
+          "rmsse": 0.7582794460291379
+        },
+        {
+          "origin": "2025-04-05 00:00:00",
+          "rmsse": 0.7050026233026001
+        },
+        {
+          "origin": "2025-04-06 00:00:00",
+          "rmsse": 0.7788169713403649
+        },
+        {
+          "origin": "2025-04-07 00:00:00",
+          "rmsse": 0.6043448763504204
+        },
+        {
+          "origin": "2025-04-08 00:00:00",
+          "rmsse": 0.5973681122124236
+        },
+        {
+          "origin": "2025-04-09 00:00:00",
+          "rmsse": 0.5732766845569273
+        },
+        {
+          "origin": "2025-04-10 00:00:00",
+          "rmsse": 0.5690049698220304
+        },
+        {
+          "origin": "2025-04-11 00:00:00",
+          "rmsse": 0.6451842423631154
+        },
+        {
+          "origin": "2025-04-12 00:00:00",
+          "rmsse": 1.0140257487626125
+        },
+        {
+          "origin": "2025-04-13 00:00:00",
+          "rmsse": 0.7192797112465156
+        },
+        {
+          "origin": "2025-04-14 00:00:00",
+          "rmsse": 0.6299533738997343
+        },
+        {
+          "origin": "2025-04-15 00:00:00",
+          "rmsse": 0.6063041810708637
+        },
+        {
+          "origin": "2025-04-16 00:00:00",
+          "rmsse": 0.598647897398851
+        },
+        {
+          "origin": "2025-04-17 00:00:00",
+          "rmsse": 0.6047169078569257
+        },
+        {
+          "origin": "2025-04-18 00:00:00",
+          "rmsse": 0.6030638389921089
+        },
+        {
+          "origin": "2025-04-19 00:00:00",
+          "rmsse": 0.6995319947525281
+        },
+        {
+          "origin": "2025-04-20 00:00:00",
+          "rmsse": 0.6725649779475122
+        },
+        {
+          "origin": "2025-04-21 00:00:00",
+          "rmsse": 0.6119718431378068
+        },
+        {
+          "origin": "2025-04-22 00:00:00",
+          "rmsse": 0.618774621420044
+        },
+        {
+          "origin": "2025-04-23 00:00:00",
+          "rmsse": 0.5571370708517368
+        },
+        {
+          "origin": "2025-04-24 00:00:00",
+          "rmsse": 0.5597439854868371
+        },
+        {
+          "origin": "2025-04-25 00:00:00",
+          "rmsse": 0.56760311633175
+        },
+        {
+          "origin": "2025-04-26 00:00:00",
+          "rmsse": 0.6813688633920707
+        },
+        {
+          "origin": "2025-04-27 00:00:00",
+          "rmsse": 0.6111861179723846
+        },
+        {
+          "origin": "2025-04-28 00:00:00",
+          "rmsse": 0.5479612880452951
+        },
+        {
+          "origin": "2025-04-29 00:00:00",
+          "rmsse": 0.5643354150603329
+        },
+        {
+          "origin": "2025-04-30 00:00:00",
+          "rmsse": 0.5173309093700313
+        },
+        {
+          "origin": "2025-05-01 00:00:00",
+          "rmsse": 0.7093342792655233
+        },
+        {
+          "origin": "2025-05-02 00:00:00",
+          "rmsse": 0.601692983145575
+        },
+        {
+          "origin": "2025-05-03 00:00:00",
+          "rmsse": 0.8844626969411358
+        },
+        {
+          "origin": "2025-05-04 00:00:00",
+          "rmsse": 0.6898254372004855
+        },
+        {
+          "origin": "2025-05-05 00:00:00",
+          "rmsse": 1.0834525160968935
+        },
+        {
+          "origin": "2025-05-06 00:00:00",
+          "rmsse": 0.6624389340985772
+        },
+        {
+          "origin": "2025-05-07 00:00:00",
+          "rmsse": 0.591534040828262
+        },
+        {
+          "origin": "2025-05-08 00:00:00",
+          "rmsse": 0.682144641146755
+        },
+        {
+          "origin": "2025-05-09 00:00:00",
+          "rmsse": 0.6377011564713141
+        },
+        {
+          "origin": "2025-05-10 00:00:00",
+          "rmsse": 0.7565252470502801
+        },
+        {
+          "origin": "2025-05-11 00:00:00",
+          "rmsse": 0.7173025589156804
+        },
+        {
+          "origin": "2025-05-12 00:00:00",
+          "rmsse": 0.8165726798362507
+        },
+        {
+          "origin": "2025-05-13 00:00:00",
+          "rmsse": 0.6750376848444213
+        },
+        {
+          "origin": "2025-05-14 00:00:00",
+          "rmsse": 0.7031367032051924
+        },
+        {
+          "origin": "2025-05-15 00:00:00",
+          "rmsse": 0.7138608806787646
+        },
+        {
+          "origin": "2025-05-16 00:00:00",
+          "rmsse": 0.6974090815497921
+        },
+        {
+          "origin": "2025-05-17 00:00:00",
+          "rmsse": 0.7712061295375168
+        },
+        {
+          "origin": "2025-05-18 00:00:00",
+          "rmsse": 0.7913295181676434
+        },
+        {
+          "origin": "2025-05-19 00:00:00",
+          "rmsse": 0.6400310362598601
+        },
+        {
+          "origin": "2025-05-20 00:00:00",
+          "rmsse": 0.6549059129409017
+        },
+        {
+          "origin": "2025-05-21 00:00:00",
+          "rmsse": 0.6670887696520456
+        },
+        {
+          "origin": "2025-05-22 00:00:00",
+          "rmsse": 0.6222602511052902
+        },
+        {
+          "origin": "2025-05-23 00:00:00",
+          "rmsse": 0.7542269974732138
+        },
+        {
+          "origin": "2025-05-24 00:00:00",
+          "rmsse": 0.804268532954839
+        },
+        {
+          "origin": "2025-05-25 00:00:00",
+          "rmsse": 0.7769091953079823
+        },
+        {
+          "origin": "2025-05-26 00:00:00",
+          "rmsse": 0.6799355504562385
+        },
+        {
+          "origin": "2025-05-27 00:00:00",
+          "rmsse": 0.6459986639778074
+        },
+        {
+          "origin": "2025-05-28 00:00:00",
+          "rmsse": 0.6366588369666953
+        },
+        {
+          "origin": "2025-05-29 00:00:00",
+          "rmsse": 0.6012784076226791
+        },
+        {
+          "origin": "2025-05-30 00:00:00",
+          "rmsse": 0.6263460754420138
+        },
+        {
+          "origin": "2025-05-31 00:00:00",
+          "rmsse": 0.8445423104696527
+        },
+        {
+          "origin": "2025-06-01 00:00:00",
+          "rmsse": 0.9373318045350937
+        },
+        {
+          "origin": "2025-06-02 00:00:00",
+          "rmsse": 0.8551414406067543
+        },
+        {
+          "origin": "2025-06-03 00:00:00",
+          "rmsse": 0.8809811601049644
+        },
+        {
+          "origin": "2025-06-04 00:00:00",
+          "rmsse": 0.8740639351831109
+        },
+        {
+          "origin": "2025-06-05 00:00:00",
+          "rmsse": 0.8568213522705562
+        },
+        {
+          "origin": "2025-06-06 00:00:00",
+          "rmsse": 0.9122241697995866
+        },
+        {
+          "origin": "2025-06-07 00:00:00",
+          "rmsse": 0.9714671542192286
+        },
+        {
+          "origin": "2025-06-08 00:00:00",
+          "rmsse": 0.9918449636586455
+        },
+        {
+          "origin": "2025-06-09 00:00:00",
+          "rmsse": 0.9211681489046444
+        },
+        {
+          "origin": "2025-06-10 00:00:00",
+          "rmsse": 0.7927331287743005
+        },
+        {
+          "origin": "2025-06-11 00:00:00",
+          "rmsse": 0.7563931248804353
+        },
+        {
+          "origin": "2025-06-12 00:00:00",
+          "rmsse": 0.7126669742982943
+        },
+        {
+          "origin": "2025-06-13 00:00:00",
+          "rmsse": 0.737775587819274
+        },
+        {
+          "origin": "2025-06-14 00:00:00",
+          "rmsse": 0.8861010619134341
+        },
+        {
+          "origin": "2025-06-15 00:00:00",
+          "rmsse": 0.991085670044144
+        },
+        {
+          "origin": "2025-06-16 00:00:00",
+          "rmsse": 0.7306620766300361
+        },
+        {
+          "origin": "2025-06-17 00:00:00",
+          "rmsse": 0.7592419911131838
+        },
+        {
+          "origin": "2025-06-18 00:00:00",
+          "rmsse": 0.6774238573532512
+        },
+        {
+          "origin": "2025-06-19 00:00:00",
+          "rmsse": 0.6725607911621103
+        },
+        {
+          "origin": "2025-06-20 00:00:00",
+          "rmsse": 0.7333567109302902
+        },
+        {
+          "origin": "2025-06-21 00:00:00",
+          "rmsse": 1.0583271756164343
+        },
+        {
+          "origin": "2025-06-22 00:00:00",
+          "rmsse": 1.0673961563331904
+        },
+        {
+          "origin": "2025-06-23 00:00:00",
+          "rmsse": 0.7603699729139891
+        },
+        {
+          "origin": "2025-06-24 00:00:00",
+          "rmsse": 0.6922929121830302
+        },
+        {
+          "origin": "2025-06-25 00:00:00",
+          "rmsse": 0.6441983038476046
+        },
+        {
+          "origin": "2025-06-26 00:00:00",
+          "rmsse": 0.6483788175345561
+        },
+        {
+          "origin": "2025-06-27 00:00:00",
+          "rmsse": 0.6654844028796898
+        },
+        {
+          "origin": "2025-06-28 00:00:00",
+          "rmsse": 0.8735745903865653
+        },
+        {
+          "origin": "2025-06-29 00:00:00",
+          "rmsse": 0.8826164984117527
+        },
+        {
+          "origin": "2025-06-30 00:00:00",
+          "rmsse": 0.7326193477347276
+        },
+        {
+          "origin": "2025-07-01 00:00:00",
+          "rmsse": 0.7610946062598164
+        },
+        {
+          "origin": "2025-07-02 00:00:00",
+          "rmsse": 0.7514052455100257
+        },
+        {
+          "origin": "2025-07-03 00:00:00",
+          "rmsse": 0.7725073335415304
+        },
+        {
+          "origin": "2025-07-04 00:00:00",
+          "rmsse": 0.7469018385093069
+        },
+        {
+          "origin": "2025-07-05 00:00:00",
+          "rmsse": 0.9210784464162476
+        },
+        {
+          "origin": "2025-07-06 00:00:00",
+          "rmsse": 0.9214549567801991
+        },
+        {
+          "origin": "2025-07-07 00:00:00",
+          "rmsse": 0.7528319627801163
+        },
+        {
+          "origin": "2025-07-08 00:00:00",
+          "rmsse": 0.7637415240399891
+        },
+        {
+          "origin": "2025-07-09 00:00:00",
+          "rmsse": 0.7193300023996447
+        },
+        {
+          "origin": "2025-07-10 00:00:00",
+          "rmsse": 0.6994964876892359
+        },
+        {
+          "origin": "2025-07-11 00:00:00",
+          "rmsse": 0.7437047235601315
+        },
+        {
+          "origin": "2025-07-12 00:00:00",
+          "rmsse": 0.83314619057552
+        },
+        {
+          "origin": "2025-07-13 00:00:00",
+          "rmsse": 0.8186838421824615
+        },
+        {
+          "origin": "2025-07-14 00:00:00",
+          "rmsse": 0.7148763545325004
+        },
+        {
+          "origin": "2025-07-15 00:00:00",
+          "rmsse": 0.7346570182766865
+        },
+        {
+          "origin": "2025-07-16 00:00:00",
+          "rmsse": 0.6882444625704758
+        },
+        {
+          "origin": "2025-07-17 00:00:00",
+          "rmsse": 0.7020495920519614
+        },
+        {
+          "origin": "2025-07-18 00:00:00",
+          "rmsse": 0.7082895228468302
+        },
+        {
+          "origin": "2025-07-19 00:00:00",
+          "rmsse": 0.8344886638345903
+        },
+        {
+          "origin": "2025-07-20 00:00:00",
+          "rmsse": 0.8216216143324635
+        }
+      ],
+      "campaign": "intermittent-six-hour-extension-v1",
+      "code_license": "Apache-2.0 (adapter and pinned authors source)",
+      "consumed_inputs": "historical sales/availability, calendar/holidays/assumed discount, released past weather/activity/stock and pre-2024 hierarchy means",
+      "context_days": 7.0,
+      "family": "non-foundation",
+      "groups": {
+        "all-zero|0-25": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all-zero|100": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.5643845254819563,
+          "scoreable": 6416,
+          "series": 9
+        },
+        "all-zero|25-50": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all-zero|50-75": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all-zero|75-100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all-zero|all": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.5643845254819563,
+          "scoreable": 6416,
+          "series": 9
+        },
+        "all-zero|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all-zero|zero": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all|0-25": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.6095705237273916,
+          "scoreable": 982308,
+          "series": 1350
+        },
+        "all|100": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.5643845254819563,
+          "scoreable": 6416,
+          "series": 9
+        },
+        "all|25-50": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.712673270736082,
+          "scoreable": 2019208,
+          "series": 2783
+        },
+        "all|50-75": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.7685060295280907,
+          "scoreable": 241612,
+          "series": 334
+        },
+        "all|75-100": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.8338483390001016,
+          "scoreable": 44408,
+          "series": 61
+        },
+        "all|all": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.6874339007852736,
+          "scoreable": 3294680,
+          "series": 4538
+        },
+        "all|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all|zero": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.723611234485761,
+          "scoreable": 728,
+          "series": 1
+        },
+        "erratic|0-25": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.6013102940742426,
+          "scoreable": 641024,
+          "series": 881
+        },
+        "erratic|100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "erratic|25-50": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "erratic|50-75": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "erratic|75-100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "erratic|all": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.6014490523486357,
+          "scoreable": 641752,
+          "series": 882
+        },
+        "erratic|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "erratic|zero": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.723611234485761,
+          "scoreable": 728,
+          "series": 1
+        },
+        "intermittent|0-25": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.6338438617234782,
+          "scoreable": 36400,
+          "series": 50
+        },
+        "intermittent|100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "intermittent|25-50": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.7386333313483474,
+          "scoreable": 1014312,
+          "series": 1397
+        },
+        "intermittent|50-75": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.783206149139432,
+          "scoreable": 182352,
+          "series": 252
+        },
+        "intermittent|75-100": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.8245822293919615,
+          "scoreable": 37128,
+          "series": 51
+        },
+        "intermittent|all": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.7445892420380591,
+          "scoreable": 1270192,
+          "series": 1750
+        },
+        "intermittent|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "intermittent|zero": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "lumpy|0-25": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.625845514089144,
+          "scoreable": 65520,
+          "series": 90
+        },
+        "lumpy|100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "lumpy|25-50": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.6865429403345821,
+          "scoreable": 1004896,
+          "series": 1386
+        },
+        "lumpy|50-75": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.7235587748117721,
+          "scoreable": 59260,
+          "series": 82
+        },
+        "lumpy|75-100": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.8811054980016165,
+          "scoreable": 7280,
+          "series": 10
+        },
+        "lumpy|all": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.686248174187426,
+          "scoreable": 1136956,
+          "series": 1568
+        },
+        "lumpy|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "lumpy|zero": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "smooth|0-25": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.6235520121899207,
+          "scoreable": 239364,
+          "series": 329
+        },
+        "smooth|100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "smooth|25-50": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "smooth|50-75": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "smooth|75-100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "smooth|all": {
+          "crps9": null,
+          "origins": 182,
+          "rmsse": 0.6235520121899207,
+          "scoreable": 239364,
+          "series": 329
+        },
+        "smooth|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "smooth|zero": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|0-25": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|25-50": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|50-75": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|75-100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|all": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|zero": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        }
+      },
+      "id": "intermittent-6hour-v1__crossformer",
+      "kernel_provenance": {
+        "engine": "Saved native six-hour recipe",
+        "level": "Recorded native source, program, data and effective library hashes verified",
+        "native_kernel_pins": {
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy.libs/libgfortran-040039e1.so.5.0.0": "14afb3129b1a8b50bc40a3b0820c7f1152ea9bc10121aab152943f7057472886",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy.libs/libquadmath-96973f99.so.0.0.0": "934c22ded0e7d169c4d4678876c96051adf3d94545da962f60b41659b075da3b",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/core/_multiarray_tests.cpython-312-x86_64-linux-gnu.so": "0b2cbb7419ffc2f712987aabaf518a3b1d9de8406093f79dcb1d712a34ab6057",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so": "6a650810a8735cbdb988f74729973740a337645dd1585fef696e73e2dbc65beb",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/fft/_pocketfft_internal.cpython-312-x86_64-linux-gnu.so": "38d22249f351b1d50e9269c596889ffc638639ebc150c1e75fc9f55a0f331ab5",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/linalg/_umath_linalg.cpython-312-x86_64-linux-gnu.so": "8822e772d743d405983f1b9c6b34b704dd297780890dc245454f1081adf50a4c",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/random/_bounded_integers.cpython-312-x86_64-linux-gnu.so": "b39f7e2b4ccfd6904ae60fe1517f6bda8be7835b5bf69d54dec0d693c5e8b793",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/random/_common.cpython-312-x86_64-linux-gnu.so": "abd88ca8f447f22c4f51f226734d34732966bae61edd2aa25f74bfec954bee28",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/random/_generator.cpython-312-x86_64-linux-gnu.so": "5b3ef2ac8b78aa83bc869b70e30e2a70fbd3ab373c5253ed6eba9982a55fd7e2",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/random/_mt19937.cpython-312-x86_64-linux-gnu.so": "3619f7f91b9ee7197c2902c0e197e69b2e5dd45fb11cd22e572e9b0b886514a9",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/random/_pcg64.cpython-312-x86_64-linux-gnu.so": "577c1468f4fb40bb23184343e2c1b645a17d1d493641ea92c052f286dc6eb556",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/random/_philox.cpython-312-x86_64-linux-gnu.so": "2c9b1fe53ef119e3ed2acb73c802cf2996502b0fd51d4926d4047576cea57514",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/random/_sfc64.cpython-312-x86_64-linux-gnu.so": "5883302ce33afd54db6631adbf5e000297b8eb42c0ec894bbec318b5e6b14268",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/random/bit_generator.cpython-312-x86_64-linux-gnu.so": "87c5c730887943c603b16c53cf213398336ee410ef46595518093977afd5b0cb",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/random/mtrand.cpython-312-x86_64-linux-gnu.so": "8d866b4b6107401ab9546044564208e0a5899c3903da09277d1c4875d98bcf0f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/cublas/lib/libcublas.so.12": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/cublas/lib/libcublasLt.so.12": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/cuda_cupti/lib/libcupti.so.12": "fccdc5fcc7c32f8cf4b3ed9b17f7f187a185a6fa0a5bcc06e3434cbd1687c808",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/cuda_nvrtc/lib/libnvrtc-builtins.so.12.8": "eccaa824230ee7858a94a3055cb01f1cb634df05d313880d0bdcf195161fcb4e",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/cuda_nvrtc/lib/libnvrtc.so.12": "43731e24cd89e3749826304f304e8aa11fbecf1188715271b1f5018d6212b5e6",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/cuda_runtime/lib/libcudart.so.12": "c3a75b33af334a3486d197dbd1584a2985183ba4688d237a2be5f2f679329920",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/cudnn/lib/libcudnn.so.9": "3b68ea689be647bce63cb3c2d9edb589add415405a7e9f296d69ca029cae0b8b",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/cufft/lib/libcufft.so.11": "5c912146449614f9d73ebd1a5cb604242da6b819d94ba5b4a99272a0649f3761",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/cufile/lib/libcufile.so.0": "a2f4854177f666c1a8c719b486e4cb1119ebfdd858ebaa6349cb63c5549d27e8",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/curand/lib/libcurand.so.10": "f9bea038a2703b721571fd45a299a898141fd8cb264a5912635c95116f5960fe",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/cusolver/lib/libcusolver.so.11": "b64b838bf3e2f27373a59312aff73a5fb7e452300c4048db353a7f30d009a1d7",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/cusparse/lib/libcusparse.so.12": "437651d1ec5d0e5b1b4d07b8c492f153cb4825222fe2d763232a407f667d9bb2",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/cusparselt/lib/libcusparseLt.so.0": "b3d85a0311eadfd3cec86b0291c9a4b5769cba2f248a9e7e8167fbf3ffa99863",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/nccl/lib/libnccl.so.2": "1d9c10322efacde695cf640db1f29fc1586c929f1087f0e1202d2d5e70fb7168",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/nvjitlink/lib/libnvJitLink.so.12": "0369e6867d44b800437de4e146d72c65afc6c75adf677a15c2ecd8e6a7ac135f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/nvshmem/lib/libnvshmem_host.so.3": "bb1c1ad4a03eaf0456a01c671e5df3d27a7ac153e0e7eb5c0eb872df376cdef3",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/nvidia/nvtx/lib/libnvToolsExt.so.1": "c498fcbab0202886c27a0adeac44abf233ade03d30680ffa2d2abe93ab88d913",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/algos.cpython-312-x86_64-linux-gnu.so": "f7dbddc90ed3ff5b388019b9e8a89b34671a95f8be0c3d6379a0274a5fdeac6d",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/arrays.cpython-312-x86_64-linux-gnu.so": "af2e729a8f454263e05a2ce596e5a8d6a045868d0b9df4fa31f4274f7b8781d8",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/groupby.cpython-312-x86_64-linux-gnu.so": "853ac21b5790edf6f2e5bb2ad4dc4bcdcfde128e00c57481b62791078604e969",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/hashing.cpython-312-x86_64-linux-gnu.so": "d5d4d4994866c5f30124242ec08e5865b7b05d48ac7df1e5686c7d449f92f8dc",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/hashtable.cpython-312-x86_64-linux-gnu.so": "066a3b2fff06494701ead45899980b28c209469e5b194bcd75d587971abe2dd0",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/index.cpython-312-x86_64-linux-gnu.so": "9af2ac804938c99f111f3d2c7f56d0e41b80db2d5eb408e4ba26be118aefbb2f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/indexing.cpython-312-x86_64-linux-gnu.so": "c756d6f91efb65ff1a0b40291e629071f6ebec68f584fff7af1e159db160d54d",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/internals.cpython-312-x86_64-linux-gnu.so": "845b9d6b328c753de0197566e164512d56b3af484c427d2818b8b4672e8b14c4",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/interval.cpython-312-x86_64-linux-gnu.so": "b32f55e7ca178b5353ec74e367d9c2fb0311307bbacd24933dbd65f7ce8113a0",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/join.cpython-312-x86_64-linux-gnu.so": "38f8ccef6cc424566b540a9e064f8bac1074e4709adc391d1ad046324a4b8e74",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/json.cpython-312-x86_64-linux-gnu.so": "6d4809898d52aa3cb8ef5c8ce469a11f7b3ac0ad404201e60f450ed602e87243",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/lib.cpython-312-x86_64-linux-gnu.so": "a78afd7f170ea90cdd8871b708a81e5a912652e008aae92864a40c176354f0dc",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/missing.cpython-312-x86_64-linux-gnu.so": "3b4290d4e9f5c09e3300a916a2be27885e3e5db3e5cb2d8e15dc30a3104fb212",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/ops.cpython-312-x86_64-linux-gnu.so": "976e45a066b89a2ddcce0315856cfff3cda641908abae6d71d501ff0c324888f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/ops_dispatch.cpython-312-x86_64-linux-gnu.so": "c7b367d5312ca356c43a67aae5b68022a3361e6d2b88ed99df843254a0fdd7bc",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/pandas_datetime.cpython-312-x86_64-linux-gnu.so": "862331aaba59e6d59e486338d23b4f1d111c468d8719c9b20914e029505315e6",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/pandas_parser.cpython-312-x86_64-linux-gnu.so": "f43a0c5171bac5f9c21cbd9df9fb454dd901b841802763fe48d659ce3f371d8f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/parsers.cpython-312-x86_64-linux-gnu.so": "f9dc50733725c7e81bb1872424fd1ded1093b309efbc72db1e3a4408a483e9e4",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/properties.cpython-312-x86_64-linux-gnu.so": "af74234e33ff7a0a1547197da8de3ca893a9ce61ff7bebb5ec7500f1b5aef5c1",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/reshape.cpython-312-x86_64-linux-gnu.so": "eac9f6369c1848f5900ca7d478bd22ae968f31d97f3820860d7d837d98b5fd29",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/sparse.cpython-312-x86_64-linux-gnu.so": "746de22e0c74edbc6903e32191247b96e169b45152968454ca9b64b7ef5bd143",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/testing.cpython-312-x86_64-linux-gnu.so": "ea843f9f57aaab216c0b85a1fce0610b639cab8ca4c2d23a8bcea632af8b74b3",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslib.cpython-312-x86_64-linux-gnu.so": "dee53cebc61f07b1b1fcc6067cde0501d7ac44244f11b9db9f566a0cd076037c",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/base.cpython-312-x86_64-linux-gnu.so": "d516594a851036f99444daeaaa7cc6324d8ee7b7fed065d8020530644a65ecb7",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/ccalendar.cpython-312-x86_64-linux-gnu.so": "c2d84be99bdcbc31ed6a058a8fb67f7986e717da736aa7723642a8fa7a9fad90",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/conversion.cpython-312-x86_64-linux-gnu.so": "ed088aa302c67f720636e1157ad18a4c75ad72636ea50b0bf2b2d886acb03560",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/dtypes.cpython-312-x86_64-linux-gnu.so": "9ce2a1cb87e1ae40c09749750031401a0f8be4ad405b47ad26fa3d654a6f552f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/fields.cpython-312-x86_64-linux-gnu.so": "90830b093cd8c8ebfffcd96893b638f1733ed9b222d59499c3dc95d8a3e14201",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/nattype.cpython-312-x86_64-linux-gnu.so": "11fb4001cbae020908e42f7264eaf63c56820128fdb1f42a7e9f6f196477cf68",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/np_datetime.cpython-312-x86_64-linux-gnu.so": "6ade9f57f5b4d828135d6a1afdb30ff6d471a7726db616656168e4551696fe2b",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/offsets.cpython-312-x86_64-linux-gnu.so": "e0263991535e30ce3000a0da915d389250cdc6a7730f175e925981b2c280855b",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/parsing.cpython-312-x86_64-linux-gnu.so": "86732698b15e8a6149a2c1ef4f249c1cc3b506362a8a8a33ad141e6b796f4b12",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/period.cpython-312-x86_64-linux-gnu.so": "5d47d3b21b05af0d061676dfb865549ad47098334996e0891f3775b304db0e12",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/strptime.cpython-312-x86_64-linux-gnu.so": "47bc18fed9e8f53691aa30f8420d395cbff09daa31109daa0f31bd74836e9e0b",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/timedeltas.cpython-312-x86_64-linux-gnu.so": "aed9c104e8a06c23b430c8294c62aeb9f0154b077a20de3b2bb52bf8706b0471",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/timestamps.cpython-312-x86_64-linux-gnu.so": "3bd997f8cef00647286268704233fc7e4ce56f9f2c61f7a1f17afcbc66b06122",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/timezones.cpython-312-x86_64-linux-gnu.so": "d5387dba2f9372185822a8b712a0a9372cd4d3f2a7269cb041dde0662c984437",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/tzconversion.cpython-312-x86_64-linux-gnu.so": "7315f3e5334be689c972fa4981742d30ddd6d943cccaf60cd20b2f6d64bb08ab",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/tslibs/vectorized.cpython-312-x86_64-linux-gnu.so": "3157b2f24077b3ec602f865505881f4c485a2cf5e22c51a3c523da12b55f1260",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/window/aggregations.cpython-312-x86_64-linux-gnu.so": "fb6bf55cbeaf3c5e7192f97464ee07707ee78d5e64853942533a8d8af4285b36",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/window/indexers.cpython-312-x86_64-linux-gnu.so": "e2edbdb0e3bd4cea847c7be7511eefcfe1c6fe2fb7de04f35e226ae13f478f0f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pandas/_libs/writers.cpython-312-x86_64-linux-gnu.so": "e7aeb5e82631d053b09442c3fdc4fc13a36f8dbdfb56930e0631fa50150ddc9e",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_acero.cpython-312-x86_64-linux-gnu.so": "92d4821e35feec7bbeed3a80d4d39ecd4e93c075e5dc8d054643d53a16570eaa",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_azurefs.cpython-312-x86_64-linux-gnu.so": "c389ba0b4a4ef31609206549a8fde71e36bfc01ac1421b6c0550f722edff1be5",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_compute.cpython-312-x86_64-linux-gnu.so": "667f2553f26496a05d1068b98ada9f34095bb13ef597e4717a5aafec64819d85",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_csv.cpython-312-x86_64-linux-gnu.so": "5b74226c34ecf8af2221b4998dceabcc66ac34263c3f84bc8b07a5dcbfa38067",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_dataset.cpython-312-x86_64-linux-gnu.so": "5212b012ce0422dc0de8f4ebcc490e3e9d70b415ef9816db94be0c2c34aa4167",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_dataset_orc.cpython-312-x86_64-linux-gnu.so": "f221d47f7b14596a27807eda9f9d6f946294fb272e13e038fd5cf0c345ad1dc6",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_dataset_parquet.cpython-312-x86_64-linux-gnu.so": "9cbf203f69b20984421f9ceebe5e0960376a81ea2019ca7432f44d610f01eaac",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_dataset_parquet_encryption.cpython-312-x86_64-linux-gnu.so": "4f454513e2c5ca50917cfac62271812e45dafa0cc61e0c6d7a2e724730ee50a8",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_fs.cpython-312-x86_64-linux-gnu.so": "1431dc52fcb206918fbedf3c9956a1e9094aa859009bb8fb46294a9f13cc251b",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_gcsfs.cpython-312-x86_64-linux-gnu.so": "7086fbedaa20fa26e491032a804593c894c0da1c3098c44ae03d29035040cb4b",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_hdfs.cpython-312-x86_64-linux-gnu.so": "9711b9871dff2fc4b388918b61e2acf3beec7cfec0ab6b1e78045424aae65687",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_json.cpython-312-x86_64-linux-gnu.so": "b5704cca2e4060c4826167b1507f265ceb73b6b36df491237c32d00ef2665e0e",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_parquet.cpython-312-x86_64-linux-gnu.so": "aba3709f4356317ca90bdf416cf2613325b3d4c58d41537e1953fce2842c5dfd",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_parquet_encryption.cpython-312-x86_64-linux-gnu.so": "1099f72b0cbbba6ddb9f3e0fcc9fa3de359d31e3f7ff31cacd9f90a2762fe2c4",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_s3fs.cpython-312-x86_64-linux-gnu.so": "b11630f674c236ff7ba6f129a4c875e0a50af340ad249f41888d15654e6129b3",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_substrait.cpython-312-x86_64-linux-gnu.so": "d4348e2d7cf067eb178ea92ce2193675b2ccad3fbe1f5803e7c15dddf4117054",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/lib.cpython-312-x86_64-linux-gnu.so": "62bf46ed6658e9ecd315be20d291af37313d07e72a895fe10cd561cbf9680260",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/libarrow.so.2400": "7873a82e5e4ec0c613b623265bdad17b3121f338075740472c720368e49cec1c",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/libarrow_acero.so.2400": "5a0b00204e0c41509f97c2ee5b6fffe186fa4ea0ba13ffc500bed5af127e38ea",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/libarrow_compute.so.2400": "6ffcb5d313ca679ae32d7320f6d2fb7671685c8ed7b8ae01577c9e0fe8440fc9",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/libarrow_dataset.so.2400": "ebe7b63d70eef559a8dd827ae10a7326845fa7193703b4ac031730449b7c5358",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/libarrow_python.so.2400": "61dfa9934d8fbf358db55c3aa82d01e75f679fbbd1c60f02227a5c448253a2a9",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/libarrow_python_parquet_encryption.so.2400": "96a3c56f6ec50f38aec21625ede4aedc034cbd60f9f61741fdcb347a0aa86059",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/libarrow_substrait.so.2400": "cbec5d578c974d8140371be687be9155b788510bfdbf56fcd59d567f52cd8ac8",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/libparquet.so.2400": "fe1157a1c4f2857568a6e63b1b017d0a885f06662a56874088b8e05eb9538328",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so": "90fc84350d2de15ca167734eb63b20b3a1a4ea2721d498b66e3e65174c0cff9f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/lib/libc10.so": "10976d2a98e0f9807e8c1f44d930c5ec4e07af7049cd02cc48d5177f952a7dfb",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/lib/libc10_cuda.so": "644ababdead4dd25a1564e360feeb6966ac5629f48b47843484e32f2499efbae",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/lib/libgomp.so.1": "59badd7c550c340a23d217c37232a4bac6e66a99f47aa273a0a0393bc7c68ddb",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/lib/libshm.so": "363d1d82e3b12a41ec07a27a226cb8b34a165f80954df0d9c518e4cee3cc818a",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/lib/libtorch.so": "672f6cfa6f5bb39094c52e400f6ca8443bfe294f06ba793def90ddf339529f5f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so": "c960407c516ec84d7994fd2c46cf2adc282d0fe6d3d0e928e1d64cc66598e5e4",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so": "c4769210434140703db15073cc72fb7c3f4e62e5ba78fd00df74b6dd62fa5fe8",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/lib/libtorch_global_deps.so": "2eaab74d60647976a45caf4e0643d8b1b568f7202aa1cc861fdff70cea8dbf48",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/lib/libtorch_nvshmem.so": "1842201a74be7758f8f9c4bc5670bda92dcd2f460e4b926aca82456cf8fe899c",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/lib/libtorch_python.so": "04cec54f776d5850b1372045218dcccf519c1123eb3906a0a0348682e6540ce5",
+          "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1": "9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee",
+          "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35": "5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3"
+        }
+      },
+      "method": "crossformer",
+      "name": "Crossformer",
+      "native_context_days": 7.0,
+      "point_type": "Native deterministic six-hour sales-channel output; projected nonnegative",
+      "pretraining": "none; original recorded-sales prefixes only",
+      "probability_type": null,
+      "protocol": "frn-intermittent-6hour-v1",
+      "protocol_sha256": "4a44214fd4528e90fc8450fae0411dd668057638ae991aa5b5312af435d568e9",
+      "receipt": "runs/intermittent-6hour-neural-cpu__crossformer__v1/result.json",
+      "receipt_sha256": "69bbfbe48337281464cdb374968cbb75b9a564b08705055aa9751e0e730b64fe",
+      "required": 3297196,
+      "result_id": "intermittent-6hour-neural-cpu__crossformer__v1",
+      "runtime": {
+        "basis": [
+          "Original owner intervals between committed origins"
+        ],
+        "components": {},
+        "recorded_origin_seconds": 20557.686464376064,
+        "scope": "Saved owner intervals include preparation and scoring; setup and failed/replayed work are not separately attributed"
+      },
+      "scores": {
+        "crps9": null,
+        "origins": 182,
+        "rmsse": 0.6874339007852736,
+        "scoreable": 3294680,
+        "series": 4538
+      },
+      "task": "6hour-4",
+      "training_days": 365,
+      "unsupported_requested_inputs": [
+        "Authors API has no future-exogenous argument; no future calendar/discount conditioning"
+      ],
+      "verification_path": "./downloads/intermittent-6hour-crossformer-verification.json",
+      "verification_sha256": "dcd45582979483fa6fb144662d3ed6d66a3e13c6fb2ce97fc4873fab25a80ebc",
+      "verification_status": "verified",
+      "weights_license": "Locally fitted weights; Apache-2.0 source"
     }
   ],
   "target_support": {

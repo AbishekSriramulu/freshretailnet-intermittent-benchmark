@@ -52,8 +52,8 @@
     "family": "non-foundation",
     "method": "crossformer",
     "name": "Crossformer",
-    "ranked": false,
-    "status": "unscored"
+    "ranked": true,
+    "status": "complete-verified"
   },
   {
     "family": "non-foundation",
