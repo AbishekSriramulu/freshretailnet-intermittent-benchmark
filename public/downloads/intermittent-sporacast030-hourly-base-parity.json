@@ -1,0 +1,1670 @@
+{
+  "actual_forecast_values": 197831760,
+  "comparison_source_sha256": "fbe633c638b6324b1534967c8cf2758913b870777c3c802f0f6cf5446da0ee8e",
+  "differing_values": 0,
+  "exact_forecast_parity": true,
+  "maximum_absolute_difference": 0.0,
+  "method": "sporacast-v2-planned",
+  "new_result_sha256": "ab66d545b0b9e0c7ace277df19a6e83dd64b7ced85f51a5fbcb3f798e72b5b47",
+  "new_scores": {
+    "crps9": 0.04119250293776794,
+    "origins": 182,
+    "rmsse": 0.7166956665739573,
+    "scoreable": 19768080,
+    "series": 4538
+  },
+  "new_version": "0.3.0",
+  "old_result_sha256": "658b308e86e0cffb18e06139476184a008bd9073eadcc16a636664a4ffabc8e2",
+  "old_scores": {
+    "crps9": 0.04119250293776794,
+    "origins": 182,
+    "rmsse": 0.7166956665739573,
+    "scoreable": 19768080,
+    "series": 4538
+  },
+  "old_version": "0.2.0.dev0",
+  "origins": [
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "39fe7270ddc5afa8d3d4d71fc4833f8784e7814a2ef56beba45f4211bb91b6de",
+      "old_sha256": "1ab89492efda0a397196747ff5e2d6bed5fa0e4c115d528da94aaf96d6a68ce8",
+      "origin": "2025-01-20",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "94b6287c1f0ea64fd5456c89920d81cc7eba7edfa8271181db21df38ab33b2b5",
+      "old_sha256": "bf59e146d994d7e47b1e9fbb35096e55e49e5e3644dc1fc69d57e5bb0f80a7b5",
+      "origin": "2025-01-21",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "2515336f23043849135e542f020e1c4d6e94be65d8257fe838364c4dca1c7cc8",
+      "old_sha256": "fed2ae796f1c456673c513cfbf9e6df033539f0dab7f5f497efe2d44e3605386",
+      "origin": "2025-01-22",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "73b2faca254eb710e75013c4adba8fb680d6372b56b977bc1982489f58da143f",
+      "old_sha256": "7772ec76a32f105a27b7bc82508da1c0aeba90f5242839c0b12df4560134ac7e",
+      "origin": "2025-01-23",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "8141f94e27d52e596718cd832948fb7c148f71629442e44db4231e4c0e50f533",
+      "old_sha256": "a27cc7722013b19e902fc4ef8e89a298f8cd47b05ed27c7534ade16b3a50f6d9",
+      "origin": "2025-01-24",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "de2fb1735dc9d48ddc676ca9dce5f0b6a04b84762b5df03ae1735d05c1eb94bb",
+      "old_sha256": "168cfa68f6be52e3f7bdb1d749100ee4cffa12f5833c98a459def22776527077",
+      "origin": "2025-01-25",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "d824ddb356f97af6bf77a0e243a9d153ed35b426eab09a6646c3792b646374c0",
+      "old_sha256": "685ebdbfb8f75fdeb94fb6d562fea5eadfce64bde33853b706ec720ceef05876",
+      "origin": "2025-01-26",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "52bb83ab5d3dcdadcfe97fdc0385dab521a38559a83148f095a53aeee84bd43f",
+      "old_sha256": "17fda860c010c099617d8c2550aab78c549f49a6b66c9a074faa86e2105e7484",
+      "origin": "2025-01-27",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108840,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "d057997a962f7c0c1764fd50f0856101e11480b3ccbd58db1ff3756b2f20d43c",
+      "old_sha256": "67d2f6f5bc78860a5a5acc4bb589c9d8973db744b68c515b1daf36f7e662a0f4",
+      "origin": "2025-01-28",
+      "values": 1088400
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108840,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "4946b2fb314a615a771c7ba41957fc77c747b5c97c91aee720bde458b40ce94c",
+      "old_sha256": "f2ff86bacf81003c53b4cd6281e9a37b31e4283f046ce8f27ae2798d689b9337",
+      "origin": "2025-01-29",
+      "values": 1088400
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108840,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "633ea775ebc0ca11279d0a7df414dcad118ad19625010325979dc4ec01c5ad4e",
+      "old_sha256": "f3243c38095d99a969dce1d7e1898bec52b653a51a7cf891db24e1f43820d210",
+      "origin": "2025-01-30",
+      "values": 1088400
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108840,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "e0b1c65a4960392914eddbcdf05fea7579de48701f5a05839667632e8807e178",
+      "old_sha256": "92fa5e39c641c3aa370cb9d6698a4f138c0b70c8047864f5cf310980d59b381b",
+      "origin": "2025-01-31",
+      "values": 1088400
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108840,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "5218326d845d79fa305fc934a86dbe1812f33bd1819fb2d172e55199dd9fd6e7",
+      "old_sha256": "1f8ac4b178880378e341e3a75e2eb4b53e4625237a8020c217b3f26a856fdabc",
+      "origin": "2025-02-01",
+      "values": 1088400
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 107832,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "66ea9666923d621a969bf14f278e9d0ac67b5e6cb6e0eae4584d06b3378cc052",
+      "old_sha256": "d9864254579653e8f74639b9506dd1793109e94bfaf7b9cad08e8b539d16a685",
+      "origin": "2025-02-02",
+      "values": 1078320
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 107760,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "34faee897d2ccd56c089f481cfbaf9b2baa2704baea20628b2fd222c918ec49b",
+      "old_sha256": "fe32121810e9f07e0d2b93e842f86ab07c3ff075a0c69ee20a1374d2813b821f",
+      "origin": "2025-02-03",
+      "values": 1077600
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 107712,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "88ed1ed44f8a022e82e948fee5d3c7558d7e5e7a6bcf750871382f743c499f3b",
+      "old_sha256": "317b218bb626f03c67e6d0a3c0e788c0ca82c9cba22877c62aaa86bcb4746a2b",
+      "origin": "2025-02-04",
+      "values": 1077120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 107664,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "ca8e43f8c084258868ba7f98b6ca5e17506689a71bf466b24d0f3c75f8735e57",
+      "old_sha256": "58b8d0b131af8f785f631ee62791670194d203e8e78c2f3f34d450e0a480a82b",
+      "origin": "2025-02-05",
+      "values": 1076640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 107712,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a728142f4ccd13eae5f26f1901b15b0905caa68ad95791d26438e1cb61ded226",
+      "old_sha256": "fbd3c0b3a8e8e02f2b92ecf0467702fbb27501f3a468c1ed712bf17b3ed0b19e",
+      "origin": "2025-02-06",
+      "values": 1077120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 107688,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "cc089df3f4ec2b644d1fada24c720bd813b71fe0b26c04809bbdceb08732726c",
+      "old_sha256": "1b9b20aeccd5f91ce99c90b30e47231d2295be403a16195f94490ec3dc1f1c75",
+      "origin": "2025-02-07",
+      "values": 1076880
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 107616,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "59e75d3185e6cac673b8b4802035f7cb0f8d56929f55b5cbacbb007aa938b46b",
+      "old_sha256": "20adae8280ab788b742c495088b24d780e0ed2f28c082a2086eb77595bf479e3",
+      "origin": "2025-02-08",
+      "values": 1076160
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 107640,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "2bd612ab688a82b4d89f813f0b415f7081c9fe86bb6698b5f2e5179a8f898260",
+      "old_sha256": "e5c2630c9764a0e01a7f97a641927f08316a8f5a21c018c22ace23b14f19fb11",
+      "origin": "2025-02-09",
+      "values": 1076400
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 107664,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "cf58d11493907ed7a00792d5c8dda8a3142fc244c8667f534b97215cdbcb76f1",
+      "old_sha256": "eb8024b7b4f6b1eb11e2f55a3b668be3f7c75893ef7263ee24b56f42527fa259",
+      "origin": "2025-02-10",
+      "values": 1076640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108840,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "6511aa5eff1658d3b5e73729d2f05bbc9cb1d475e2b9e96fa42ec6bf0c357fdb",
+      "old_sha256": "c7e6abc828ddfef1e031c93eb983587731ddacdff0e6103fe85f4543655ac30c",
+      "origin": "2025-02-11",
+      "values": 1088400
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108840,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "52bb2a8833040b004aa4674c75cc5f5efd109c92fade1d3cd0ddb76af8ce8ef0",
+      "old_sha256": "2f3c06e120e0715818394b0ecc9d86394912aea61045383586c19946a63c6b8e",
+      "origin": "2025-02-12",
+      "values": 1088400
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108792,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "02f94ade65f10fce888c22e02f411c8ed610afc059a7ccef20e9d014f23a1b5d",
+      "old_sha256": "fdaa6aa7e5b25fa986f1229646844cf201024cb5e2bced12f54f8e382ee7ccfc",
+      "origin": "2025-02-13",
+      "values": 1087920
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108744,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "b02f1fc5a00461ececa9e8a34e31b060f50c13e61a26af0728d6ed9dba997ffb",
+      "old_sha256": "5b3f83d557b622f2640c825a7d99317a198bc7c19387881c59d1f022deb772a5",
+      "origin": "2025-02-14",
+      "values": 1087440
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108672,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a11ddf179e1bab72718f4c93e20a3ef48049ac44d66433231bd2be63af4274db",
+      "old_sha256": "f43216c6cdfd1529356e15b53efaa8376e8977de17809f7b87a5a9ebaf5e6230",
+      "origin": "2025-02-15",
+      "values": 1086720
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108672,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "8117df10c35d478246f6bbb18eb6ee020ebe56dbfbc8aa9209c431442b4f09ba",
+      "old_sha256": "76bc6b854430b17829d3a9abf70a487afffe480fefbf2048fb5af06361a86fc8",
+      "origin": "2025-02-16",
+      "values": 1086720
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108672,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "4ea3ec50df8c186b53df7db2cbe37a07d1f67bef0f0811bcb40bcfa84fc35fa5",
+      "old_sha256": "8e208c022cc2af0b67afb423060a396f2b0de5e696d868d1164f22cc44459c1b",
+      "origin": "2025-02-17",
+      "values": 1086720
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108672,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "077be39e2dfd2507844231bcaedecf1c4ed7f66344d99ff7371520d19759d796",
+      "old_sha256": "19de2b740d79d7d5e8cbfa8bc484636ec6cd416d29a815a6f2172576a872463a",
+      "origin": "2025-02-18",
+      "values": 1086720
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108672,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "543c902a38597bc2306d93e8f529595c949122457c575226147dcf828a591731",
+      "old_sha256": "59e6fc8bc44c6137a3b7c3c6300e64ba656db53d8ab163eaee7e308eec54a701",
+      "origin": "2025-02-19",
+      "values": 1086720
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "5f544b50dbe9038d3158dc52477526258218ac15ee3eb3c642bba1e89b7f41cf",
+      "old_sha256": "e565e7f9f5b90c326958c6b8e65c0e633e3f582205ca8543389324824fd5ec9f",
+      "origin": "2025-02-20",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "41588e605ce8314e442c50f8b7d874062f34e7e4857e4fef08e8592149f18696",
+      "old_sha256": "ad362a5d1a49ced23da070881582cd49bcd6af66c93fde6be3c3cbe432fbf39f",
+      "origin": "2025-02-21",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "054f58afa7e17f8800d22ea2a8e086aad2434eb89d16ae48202709e7bcb8062b",
+      "old_sha256": "263348d1573d388a54baf8808ca1ab657dca1d0d57e9f554e1bd1a60c27959f2",
+      "origin": "2025-02-22",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "13a7009a1b34284f50296509d0ab079aa72424872a06e9df44d303a0cb1a6a4e",
+      "old_sha256": "fdeddec677c97832419bdf6180d4683164c6014ca54119d89ba62d1d498163f5",
+      "origin": "2025-02-23",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "680329692ac715ba8d978ac080033e7f1f3bb8a77fe0428981f309c8a010af4b",
+      "old_sha256": "1b4395c662f10a55727d87929d08ba8392490916ce25c32b1f2f90184c8fc4ad",
+      "origin": "2025-02-24",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "d0ce19dda7081954175334188acd407c5e963cf752134c48c2db6265cbc191c3",
+      "old_sha256": "d240de7efb639301cac3f4629fe85edec5bea210a4599b533490fe2e0230b8be",
+      "origin": "2025-02-25",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "8acaac7a165d776421d4c286961828ba001c16555ff50685be015fe1b3c74b53",
+      "old_sha256": "323b5652efe36cc4c58d4f814f0a7df0068c61ec72ca0cd80ceb1e2a3d0eb24f",
+      "origin": "2025-02-26",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "60fccce462f8a4b8d903abcca0acd7b03a6536cfe30f6b86979e8efd76c54366",
+      "old_sha256": "1b66c5f016fd40a07b494d69409ba0e7f23ebc388e1421ed1ce7c9e01078748c",
+      "origin": "2025-02-27",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "c0a6cf32df51597771c9d7d51cd935ef2c1ebb6615700631690f94a6c664d7cd",
+      "old_sha256": "ee5726ffb9350d851e53e501ff8f6f79bc5df69e65a96c5abb66d6a9f3894f24",
+      "origin": "2025-02-28",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "e5de22fe9d96e2cb508d1d423568ae516791a8bf32de28e12877530da9061673",
+      "old_sha256": "7f8acf1830e873763eb671de9bde1f1692faf4d47f57dc6763b79bd2dffd9e44",
+      "origin": "2025-03-01",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a2b35f4e095450476cd09bd603119acd81f733663aa9593dafd7432104912909",
+      "old_sha256": "9abc16c93bb5e18d29aa42419d2553e09c177eb3a89c616f2a860fd7d847d147",
+      "origin": "2025-03-02",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a59cd5ad01028dc6dbe6304ef7add181cf10d838d30bd9365e79af8a8d50ecbd",
+      "old_sha256": "462c2cef7a2cecb3631ecf541b73f2bf9678b50abd337f0f157d25b85b055b23",
+      "origin": "2025-03-03",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "94c69055d75f36b5938e6949a0b037cd103aae3897a5d3ed2d79092e930682eb",
+      "old_sha256": "dc2d8124b6ade83a411cd7d9ca952acb99e040a31dba5d5a24354d33e841cfac",
+      "origin": "2025-03-04",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108480,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "860c89ff933e0da2e766a9c4592c84c444fa2a62b8453980596f0742134fefff",
+      "old_sha256": "9e65cfe21af0705a13efcd5181ece7418f3968592c30d91b32a4c6521e4f0e87",
+      "origin": "2025-03-05",
+      "values": 1084800
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108480,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "9073cec433e8a97dffbffbfc9c5a5a9eb3073e6556a5d4af01e8e0577ced8a48",
+      "old_sha256": "e6cc1a31ae0863f3f5d20186d9e280814306a60a3991f0e191d60c50219628de",
+      "origin": "2025-03-06",
+      "values": 1084800
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "0a1c44470d7f942b2d131d2964b5e437bde9a8f31aba15be0755190aaec1b533",
+      "old_sha256": "1a17341ebeac0dfc99583585cd5d0c58efaad362f83b29b48a003530a5747be6",
+      "origin": "2025-03-07",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "8def05c58ccbd4b3e249ba12b56ac26422710bedbadc8239f3d8b909e607d432",
+      "old_sha256": "1736ee5683dc7c244bbab76d2262cc505365cabd07326a8337f074c980369c12",
+      "origin": "2025-03-08",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "f81fd4a464d4e0fa2cefbcfdc4c684634ea6af1e8bec10036865dbd6fda1bb26",
+      "old_sha256": "8761ac24983e1c9552b39530ddd2e14a1a1c0fb231d0a4f0f577dbd62c152483",
+      "origin": "2025-03-09",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "b37a9e7119662cfd65d928dc0839828e38e57aadfe5ea81f9f25e5cc2dde5104",
+      "old_sha256": "69b4fa19fb712a7756a5c41b479f8cebc1d3c6459bc0354f36d7c8eec79d8ac8",
+      "origin": "2025-03-10",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "4d646fbe4ecb4704cd7947b0a030be25b66128e1588cdaaa5930a162ee2db4f6",
+      "old_sha256": "ab267e23559d9ac3fe69c7b5a5a8e95687dfbfa33718f6f800a8ba33fa710a38",
+      "origin": "2025-03-11",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "c6c31a43cafd277a5cdd7bda49911927d8b3b5fd59beb568317cb8d93ecad7d5",
+      "old_sha256": "33fd293297d4ed026ba63415dec7157c788fc6961d96c54bf8e2a0037060bab4",
+      "origin": "2025-03-12",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "3bbd2c2f860e28d3677ffda4283c27219796d7876b13e9bbb97b960470df0003",
+      "old_sha256": "5dd94ba83d0c8b8c2e91da2748516bf7715955fc63e7620710db0a63a504da9c",
+      "origin": "2025-03-13",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108528,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "09244a5ac680f8e1154c970c17ff919c297094d36d76e239b298f69f5ed32586",
+      "old_sha256": "922bb26ab711d5db68d2370217f3c023a0571c7643576088a61110c392fed440",
+      "origin": "2025-03-14",
+      "values": 1085280
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "3a1f67ca269146ae123a4c4c09eeb57ac0a9e577db04c50947b7589be0e9ac73",
+      "old_sha256": "7a13c43cb765f884a77aac5f27b075f798eeef1a3bdcf79537af89317bb4b336",
+      "origin": "2025-03-15",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "19e78e9315954115112a28d80b0d503839fae9d77d17faa9dca0355f9c43bd8d",
+      "old_sha256": "e11a96895234d8f7ee93a5b641fa3ab43f0198ebfd246e56239a9c7c3b582467",
+      "origin": "2025-03-16",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "084fa7415220dd8fabf02d91686e4f4bdf9dce31e501f9dcc2dd5a1e20457b1b",
+      "old_sha256": "0e4605f7c7e8c68f62626aec16f8c320053deb214a8002ad9b3b4a29684a3aef",
+      "origin": "2025-03-17",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "46244cfd2b3730b158b0d0b20839084c55aa655f65f49e5e749998a4a5f38a6b",
+      "old_sha256": "14d8d5760866499ec813a47bd144b1c85a646ad7e7396f2f8d3180aabc640b37",
+      "origin": "2025-03-18",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "6af5f9c9bce5c06dc25fb6c7cdb80a84a282b2b2a387bb1300733296ac2a7d0b",
+      "old_sha256": "9cb4a0921ca8a8db748dc1b9fa8f27bec7be7e61e8a1c2d2917aa9bbd794bf23",
+      "origin": "2025-03-19",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "68c352e8cdfecfe56584ed5958529088263188cb7411c676b9067f5e628f9ee2",
+      "old_sha256": "61c235b1593165d73381e2681a2c62fc1e0f06e180c06cededd8d0485dc028c4",
+      "origin": "2025-03-20",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "61d717eafa8d89999823406eb2542f6fbd2c1deee4ed21db35868f5f27422d5c",
+      "old_sha256": "214fa4f16c17bf2b8d0634e11884c81f0661c5f3181d8608fff9b28fa690adeb",
+      "origin": "2025-03-21",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "62fb79c33e15beb022ba3fa4e00cb97c3ea4493ecfb0534464f911511347db27",
+      "old_sha256": "32e4de32e0a4bd7556432a7d2c308577221731240dedd4718b5b281b54499dc9",
+      "origin": "2025-03-22",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "845a9c4e3a033b31e413263b3ebd57550cde2b41d3087d7038adbe13be5ba4b4",
+      "old_sha256": "92394b6fab79c17b3a3c60ccffc21d3a0b5eaf298ce0c80f45679551b532dc48",
+      "origin": "2025-03-23",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "e8ab2366d4b191fb73180ea4b4b383a84f6a6610f39f6314438cb2dcd89a55f4",
+      "old_sha256": "35d53b1a4d06eb3dffad6353a087ebdf31f966d01762fe79517013e77c42134f",
+      "origin": "2025-03-24",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "ee26e3d17a85cc5fc7bcc0e49abba6f1116c019b2062eeca22db8590788abfc8",
+      "old_sha256": "efc30a242815257d744752dcdac56d6cb059583bff146841c52daffa7fa77187",
+      "origin": "2025-03-25",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "0d3707d02ecce5ef8590933497e05ce446988de9c80f0c6bb2e69e493bac1eae",
+      "old_sha256": "8311048b9f58ab59eb6bc997d2f658476d309523c5b52d87d8d4823d9b85d58d",
+      "origin": "2025-03-26",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108504,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "765e54799a70d59502e07de2c2b438a67dcbb04403553ce526cf321e76c1e3bc",
+      "old_sha256": "965654f694f80f592ea03d1ee2fe4f097110fc71b450ef5407659781f1fd69b9",
+      "origin": "2025-03-27",
+      "values": 1085040
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108456,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "eb6aeb94b830a2de7dedf2d31a57e93d4ed600956e2af1424ec64dcac1587227",
+      "old_sha256": "9ac714f0d2555ca94614c8133696af0f2f691a2526c3215c8104e9ab9beee3f4",
+      "origin": "2025-03-28",
+      "values": 1084560
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108456,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "00ccb4922e8352553227348fe94c08c2fe9efbc67daa6b9233652f54f3b1ffd7",
+      "old_sha256": "1a1074e37988052982b56005df06cf392fb58720670cc244e0423987d1f4b326",
+      "origin": "2025-03-29",
+      "values": 1084560
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108456,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "cc280ea1f5faf3f328b16c909e93cce051bbb106cc001690e7cb6326e659dc6e",
+      "old_sha256": "626c0786db05622889f09d93c14cf86288c014784214e08005d134f9fa696e64",
+      "origin": "2025-03-30",
+      "values": 1084560
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108456,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "82b32cdb9343420fe4949216901adf98ec311ba6aabb1e2b80e526bf79d9d769",
+      "old_sha256": "3380de90aec1e4ec6c41cb5db86a7c1f1516612982246281459a98cf8592b4de",
+      "origin": "2025-03-31",
+      "values": 1084560
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108456,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "b4335e77bad1be24d02748cec1bb6e0bc85fa68dbcdfb33f6f580ed0f6671fe8",
+      "old_sha256": "8e41b071231a022a7cc3bbd4cfc6606504dd76cfc910f1dfba55c969fd1e18ca",
+      "origin": "2025-04-01",
+      "values": 1084560
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108456,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "83c8104f4104e04680990f554ce40b7d65c41fbbffd105a1003cfa58dc32a561",
+      "old_sha256": "d7febc15b40d69fe6460693519503a2f6232abb8bf70c24e947f14a845fb1dfa",
+      "origin": "2025-04-02",
+      "values": 1084560
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108600,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "c17b54da4b7daec6144edc1100822b1d65d4210ad7a310cf347cf3cb106d79b3",
+      "old_sha256": "574e28cf54bb479e32f37884ace96ae868f24747f5ba1808924ca2323bd34d6e",
+      "origin": "2025-04-03",
+      "values": 1086000
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108600,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "11fc2695cdee5ce98b813035148cca6abb897ede070c2176e7fa362ed46dbdcd",
+      "old_sha256": "09292e1913d23c25c0e9152637eeda07f37dcf9471f1173c0328d5b2745c9bdb",
+      "origin": "2025-04-04",
+      "values": 1086000
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108600,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "08520885c294bc764a1fc7a0e4aa93c30559639b4d671663f0c7ae100d2a559a",
+      "old_sha256": "374da845b1089f47ac14459d03b45ddffe33ad9e4bf947aab3371e3c644ccbfe",
+      "origin": "2025-04-05",
+      "values": 1086000
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108600,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "dce9a73e6d4ec69229b8d7aa6918fb671fccbb3bd0a80fc2f4651b3bef7b591f",
+      "old_sha256": "3cafca09471efab56396d78b1ef49fcec56d2aac6c9ebbdb476b5c328bc7a1b0",
+      "origin": "2025-04-06",
+      "values": 1086000
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108600,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "b8459d2fea47a22d426fa40b20a75cd6922c1f01d055aaba40bffc5a7089c440",
+      "old_sha256": "72c30c594c018407fab6058532be6a00e5510ba8b8b994ab0138079704fe078c",
+      "origin": "2025-04-07",
+      "values": 1086000
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108600,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "157a091573c594a8218ad5349429c439616551621bf76e9510acd3362b540a21",
+      "old_sha256": "af48db889203b4a97991fba6fc2d08c13accae995df0ff9b2dddc16753541e58",
+      "origin": "2025-04-08",
+      "values": 1086000
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108600,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "d33a36c4bd48a22d32010ba47e66239eebb8938198ba99fb2edf1d5253211929",
+      "old_sha256": "cb16d6d4d4e46087246e98760fca34bc7cabcc154c95128e1ef33a440effb618",
+      "origin": "2025-04-09",
+      "values": 1086000
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108600,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "436901accd8f8a47de7367c604cb7183d9967c32ab51b2b0a789d8f1d106a8b7",
+      "old_sha256": "7562b953828d6e44912032692684e2d5255a97029d15cbe5150df47865ed6346",
+      "origin": "2025-04-10",
+      "values": 1086000
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108600,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "02da3f99ac41435effb5d6ebbedae3f0f5406752d102a7cde49805e29b0d42cb",
+      "old_sha256": "2f92a9f245dc80af899187c6c1b79afde62c29321f3099ecbedeaca6bed46902",
+      "origin": "2025-04-11",
+      "values": 1086000
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108600,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "6d1d1d428517613c5e6de938881b66d38f412dab6ec1b32bd46733dcb6cc88da",
+      "old_sha256": "b6c6ed206fc2beb2f5f30060719bc2c97c429cf11cd40d937e784e4d4b805841",
+      "origin": "2025-04-12",
+      "values": 1086000
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108600,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "3a8bd489b602623013d5f3e03ceb69ff98507b07f81e8e10a6e82bea3f148e71",
+      "old_sha256": "a86baba55476434e8d4a0cc4a3e530619b8c2127fdd3274bcc6d28ac95d85e63",
+      "origin": "2025-04-13",
+      "values": 1086000
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108624,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "c647e0a142196131015dccc5e9a4241e780d907e23266bb528bd24336f6db326",
+      "old_sha256": "ef7b784d463d1511e49d8f334eb57e094056a03a0631073e51fb642e1a75516e",
+      "origin": "2025-04-14",
+      "values": 1086240
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108624,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a4af09af34fba4b7c905eedfaadcf288dfdb8acf2112c3349e24273fd2603543",
+      "old_sha256": "7d3e0b152a5a45c7f226004c1952780fdd3d8c16af1ebca8f20a90bb5d527025",
+      "origin": "2025-04-15",
+      "values": 1086240
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108624,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "71b05ffa3e49b749f0df80d599e97d3ac68050f2681a39f0745d0cd6460a6fde",
+      "old_sha256": "c0816d816cc841ba33cebeee786f426fff10eb2edf119aa329d608d472bea6ee",
+      "origin": "2025-04-16",
+      "values": 1086240
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108624,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a45ddfd53d1add8a779eee2c3b2787d168c35044ad1e643a45d36ee31b1d7e1f",
+      "old_sha256": "7d43f100daa1a16e23dd527153534e6422249d624b4ac367ce4a9d7ccd660d67",
+      "origin": "2025-04-17",
+      "values": 1086240
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108624,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "3eca1fefe95ee9a5ed3108a481f9efce3085bb919b09139f58e1480288486ac3",
+      "old_sha256": "1dfc604681e82a1368714a2da8ddefe3c7618abd731a34f0d626ef12bab06e99",
+      "origin": "2025-04-18",
+      "values": 1086240
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108624,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "e352c611a351b550e501fd22e47ad255b507a5277c2c79aa4f69fdc6349793cf",
+      "old_sha256": "4a4d205f18ddd13d443b8d8b5dcdd7f49d509188e1e7432dec24e5d223e1909b",
+      "origin": "2025-04-19",
+      "values": 1086240
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108648,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "8e4605fe80ebd0459a89cb0bf184a9e7070bc725ab41a96c39c5fc232b2a858b",
+      "old_sha256": "c27314435abff3892ec9a20fae01c8668b6841da18ec9d90e850e44dd703328e",
+      "origin": "2025-04-20",
+      "values": 1086480
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108648,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "65dae97ef663160698c30dc42cce417d2dcafab96336612f0a9a29834fb90f18",
+      "old_sha256": "01c079a8d0e2262bf0b2772f27f216ca1215f902d262477d0924c5cd7ef1f312",
+      "origin": "2025-04-21",
+      "values": 1086480
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108816,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "5b96e3ed380350b471a5705259ff1a76bfcbc4ffaaf83946d2d1016c6ac8c08a",
+      "old_sha256": "f6ade636fe7059803033f81afcfd45c810745f7dc8df94304dce1a985d27b4c3",
+      "origin": "2025-04-22",
+      "values": 1088160
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108816,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "07c81f693fea8ae6038d7f58ec5d9982789602ff9d9abb3458678ff8b4b979c4",
+      "old_sha256": "7a30ead87dc5a91ac2a75a5c27b15986e73c09bbd79e2efb1b0b0705f21a5168",
+      "origin": "2025-04-23",
+      "values": 1088160
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "de024c0f6a25761b22b18e0b3282fc77152c3680ccf18c4ca1eb720acc7330c5",
+      "old_sha256": "f71dcaf1304ee364038f49ae3ba8cb6217f1f9ecbf5bb3757a87cdf61b4ed27b",
+      "origin": "2025-04-24",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "e0408c4ec5ccab0e188648511fa150cebec0b8d3c061664130dd3c48eb87a09e",
+      "old_sha256": "02c3bbc067fbbf0d7b2a3ffb8df40b9daa9c7f550434b2eb431f087dbf213957",
+      "origin": "2025-04-25",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "83c71095c3e39ba47cfc2ab06172c4bcaab1e80703358c6d9a6db4ce86b736b7",
+      "old_sha256": "148b7e853e8cf9dfe2cb215e63f60ae89d7c93e91de3d76c070273992154fc38",
+      "origin": "2025-04-26",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "8f780d9fe4ab645bdf7d0de1e706f34394bc2a13df418e983f77a40f0adcec0f",
+      "old_sha256": "8f306e83c82405184d16f8b5ba84ee49109ecf6c817b265d02e3afbc64e403ac",
+      "origin": "2025-04-27",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108720,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "03bff45083f56888f7d2e3aaad69c2d7c8196c21cdef51a3edc190cd2c986aca",
+      "old_sha256": "0725bab5000331f628944492565fb0f516431d071635ed4f57919709c3213566",
+      "origin": "2025-04-28",
+      "values": 1087200
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108720,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "4b93220b48a38fd319b5672d09f3d318cad9f5fb02b355ee9fdf07864a567252",
+      "old_sha256": "0652d33a978b424d4e091e3d5656dbe417037923b90f2429da5864308757e82d",
+      "origin": "2025-04-29",
+      "values": 1087200
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108720,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "328ea9e12b526086605c39a206eb8332283790405ac846ccac2d3a04de50500b",
+      "old_sha256": "e082010e4720c3b3338b3397a99a5f72e2f45c12aaf83599f314c04dc37b3a17",
+      "origin": "2025-04-30",
+      "values": 1087200
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108768,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "8acbd21e8033f8ec573d6b44bdc509a9def6fddc7a129229e9a3062c9d6f914e",
+      "old_sha256": "bb5f734d9f8126c71f12744e9b806626b6cd0329e9cf98aadf5d91f60d9bf23c",
+      "origin": "2025-05-01",
+      "values": 1087680
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108768,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "27db3c087e5a6ef9b3034c81ed39ad91f4e30bef8ac98dd6b675a85fde95b1a6",
+      "old_sha256": "55395ff1f643440d7fdc0b16a4b604b43443e951c55629ce2fd2aebccc5c6f01",
+      "origin": "2025-05-02",
+      "values": 1087680
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108768,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "6d0aaf2f476a840c44dfbc4cc5a755bacededfe8d1d79842a0daef7954c94a6a",
+      "old_sha256": "e01dc3f08f5b3038071dd13218f66bdafc89c2fa46d9935d9ba7f36246a53e75",
+      "origin": "2025-05-03",
+      "values": 1087680
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108768,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "674cd64c9f1372b291312680072357dfe31131e6e88111135ce71bb9fd265354",
+      "old_sha256": "9fd361aa433a9f09f82f0965ed27f5bdac9419d0e862ee4714269010ef4ed619",
+      "origin": "2025-05-04",
+      "values": 1087680
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108768,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "2d0d7ca8b2862261e9add009dd0227146ce89560968417278e31df8210fc32c3",
+      "old_sha256": "c8659b0ebb6a5323d2383b988cbb1c1c6cf82cd234e2be517ea9116381d639a8",
+      "origin": "2025-05-05",
+      "values": 1087680
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108768,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "f4d0ffcd4ed726cc96f25296665eb857822b5a2c7792cad43c9f2ad2c8c56e70",
+      "old_sha256": "8c6cc59eaceef7537a6788da27c169be75f4477746a5a6ca4aed785dbd455d3e",
+      "origin": "2025-05-06",
+      "values": 1087680
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108768,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a0c8446a15f1eea532f797c31d1d54718307fea3a5ec0899f40c6b5a1e9c5ca4",
+      "old_sha256": "a79a70bb5f0ce732f0afb61d6b8f68dac3839b35661704c1d86080fa4f355937",
+      "origin": "2025-05-07",
+      "values": 1087680
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108768,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "43797a2ba4603cc36feed430ef4c88c76f5f033f74781d421a1154a633c8ae6c",
+      "old_sha256": "90c9f0f130cc689b539a828ee315c86e6f50139a8c1d843bf40b9308e3e94732",
+      "origin": "2025-05-08",
+      "values": 1087680
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108768,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "4898e4125e011029dddf5fe37d46173abc5cbb8652f7a3333ce8eb8b41d090e3",
+      "old_sha256": "2a0ab6af55f3aa238d789c76a82404ee628e21341682acec25ac89136b86b403",
+      "origin": "2025-05-09",
+      "values": 1087680
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "aa66d6bf984fbe32cb4bb935173442674a31a7a42e2a98e444a89b726dd76ff0",
+      "old_sha256": "22768040303365d22c6f0e40b567da715c7d03855f3bcbbe5744b12027785ed9",
+      "origin": "2025-05-10",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "b7cb3028541b2bc3e32d5fa2faee2980f826ca008e52da0ab1527d4cd7e1b6df",
+      "old_sha256": "0bc2d1bd1471ce70720ff95fdc8566ada996cecf63ad797da4fd4532165ddfb6",
+      "origin": "2025-05-11",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "66b903eea8065b1fe4cb341a9123f79a7b0b4cd6cca53a576aae7fbb265e1954",
+      "old_sha256": "a82d8bcce62ab06ca8a97842ac528bd89dd3ebed43f503e3c1ae37b39b95dda7",
+      "origin": "2025-05-12",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "eaabb9497da4aae48465b8ea0506c4452151bd2c986c2b0e9c15afae2e2a324e",
+      "old_sha256": "058e13b2c84e2526e34f17e4886d46981211025a91651ee4a70e8278b7083485",
+      "origin": "2025-05-13",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a8ed24d159cd3c203c5428e37a0df6aa37881ad1cff70242afa44985adffdb28",
+      "old_sha256": "631dab17d45652920fb22b55a6cacedfd72eeb50a7135c6c923b554ecfe2eaa4",
+      "origin": "2025-05-14",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "232683bd986127e7fd878c39de145f04ec0a01ab5405d00aee995b29f42c0530",
+      "old_sha256": "9c492e454457bb41604b3d89da4e6b5ec44394a5d6d76e96228ac32f66dfa23a",
+      "origin": "2025-05-15",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "d189362643ebd2f2a678d85333ab1aa0475681b07a0d6bdcf4d9a73197b9c3af",
+      "old_sha256": "edecc75990cede64a709d6108e10ccba7f558b277bbc3a1d4e2d69cfb96dfc7f",
+      "origin": "2025-05-16",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a0c890d13ca1f07bb5e52208fcfc789b12a67c1944dea55b293cf14008f3023e",
+      "old_sha256": "b5112295424be52ff3682718853c0f23c90537c208add15afc8bff9708c06530",
+      "origin": "2025-05-17",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "8ee310d81891d2805ecea7edc9b8585484f8e61a46c02f56b18a7f2cb91a27f8",
+      "old_sha256": "6ee09eef1cdf5977543e07884f13a2e8c899558c12de78160e492b3621530120",
+      "origin": "2025-05-18",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "7943bf016c96d31e38fa815120875b61f67bee064d44c3bc383ae9750bfc96c7",
+      "old_sha256": "08f8c3c50d344ea70a2e1606a1b5732a01aeb417f5d486139a16bfef233f9c19",
+      "origin": "2025-05-19",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "cec5f3113e4a8fd7d0411198bbb846a21f92bee6c8ff9a2c04d96b08a0ff0a41",
+      "old_sha256": "98cc1f459908a67e081344f5da5e3d9118083e8969bbccd4d78265dbb55b1907",
+      "origin": "2025-05-20",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "15344bc4c9a57438c4e2ef7c2b13104cc2d2bb95d4760609e9ef8431242e917a",
+      "old_sha256": "60b5ee02bb3a92b32e79d47239e321fafb4c8f62aa69d36f70bbb3c46fe41007",
+      "origin": "2025-05-21",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "8813a22a5fe9ffe26a863fd07fb87645d171371a1db0da09959c9e6f74dbe5ef",
+      "old_sha256": "00145bf67953c0fcaa7edb8f71c162763bc075fd99f8ba5dd118992847e3dea9",
+      "origin": "2025-05-22",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108864,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "9626491df3cb2a18b94aaaac6179d8dd223cbca92a06c486eb52264cf8185cd1",
+      "old_sha256": "e185d3728c45f8aae47187df75f846ebec62bf5553301b7fb037d880929371e1",
+      "origin": "2025-05-23",
+      "values": 1088640
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108888,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "648b41f85b77d5801457645653f853ccefdfbe4353aeae21d14f26f4c579a908",
+      "old_sha256": "95727e057ae6e0400a62c2909652bd867f6107fe6c98996c1f17cb6f1fb14419",
+      "origin": "2025-05-24",
+      "values": 1088880
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108888,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "265cd4c4796e845eb7432c6e537e7164eca6a4231b0d315c36a14c3e66eb27da",
+      "old_sha256": "08368e8d38940eeb67786366f6d91005115b9653437eaa6350ef40d34ce53dae",
+      "origin": "2025-05-25",
+      "values": 1088880
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108888,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "dbf638474fc5f925e7edbbc600b57d55986311e330bc922aa8109fa7ef9c3605",
+      "old_sha256": "210177b5f46ecf009d15a773e59649d3417b21d2ee88ab0adf435ef0f7fca4dc",
+      "origin": "2025-05-26",
+      "values": 1088880
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108888,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "5745d1cbe27459e6a556112f3e05c3792cb82eb577f5f496deb9d44eae3fde0e",
+      "old_sha256": "7ed2e0b8d9b2db5f1793e5ecdb4b8e2706af5633ff947ea1d0bfd0464f2f4335",
+      "origin": "2025-05-27",
+      "values": 1088880
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108888,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "390f64fabcc2157ddc7b20800ef713274c3384e19888186c05cb2edd186325b8",
+      "old_sha256": "be19af0c57c390fd06145230cb671e9bb205f783b3440fea57f9d65eaacce4d1",
+      "origin": "2025-05-28",
+      "values": 1088880
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108888,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "edb3f1b17dd77f19adb0bce143e1097108ba6e4bd802ac3c46aff3ece94f1671",
+      "old_sha256": "61e0013f56515922fccaaa256eafda98496c931a6cc25ffcc789a9a02f0b3d09",
+      "origin": "2025-05-29",
+      "values": 1088880
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108888,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a06d098804d84f0e6b2654ff44efbae765636b292be709d74888432eb9a07f7c",
+      "old_sha256": "e2a14dbdff1dab28a7cbc27297c09d34e9455c05caaf21b626032508d14badb1",
+      "origin": "2025-05-30",
+      "values": 1088880
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "202bd9c1b6f8ee66e71243dcffc0f39dfc356386ea567404eb4c0b337b1e2ad9",
+      "old_sha256": "1337815d98e6ae4faa11a06dfb72c6ac7f4e6f10ea7d0af32ba50fe259466f42",
+      "origin": "2025-05-31",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "732f1ac0b8ad041a94d9df0b7e0ac342902599dac4d64224235f17503cf96906",
+      "old_sha256": "a8cb65df35c0681efaacbea501b92c23f070e1ce9c43f75ce57de5ffbc8bddb3",
+      "origin": "2025-06-01",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "6d3f5701fb52b71045d2e5ebaafca4bd9cb95baa775f6192322ced061bde2b14",
+      "old_sha256": "05c518e6ffb5f179ea9a9ab7725c9544b6c1de45d3ae0802df9b1add3b7f15b1",
+      "origin": "2025-06-02",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "018c652922e8e17c946db4785e7ac0192730c0ca0161d13d716207b1f56d58ae",
+      "old_sha256": "645231799592587e71dad372bf62d04a87ef24617b9c881aa571d97ad89b453b",
+      "origin": "2025-06-03",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "fc1be21c491c864b2242d8fa204ba0662d5b862445f5172331b74cf491fdbca3",
+      "old_sha256": "cc661c7095d56266acca74b31e9ddb473c3aa0a6197a7028c16945130bb51603",
+      "origin": "2025-06-04",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "32f59bbd7b35e73bf68c43617d80456f443aace418b716bcd59143591d7f9d5f",
+      "old_sha256": "307b6d07678919ea5a0e0234cc75eafc4c6323a7f59e3bd322bc12957657a1bc",
+      "origin": "2025-06-05",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "5a3ec45cc9f462ace6f8451f92fbdeb81f6685eb28ee41dd0caad9cdf666668e",
+      "old_sha256": "5fd4ff83b67aa68e92f8629e5c58492fa1625c6a554596c1efa8bd173e78b582",
+      "origin": "2025-06-06",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "7ba3a7fa0c0bc921ad19ba983507f22c4cbe6a62364881abd7d331157087078f",
+      "old_sha256": "3b1e02529ce1e492d582b70c96ba6a80eb0fd596cfea0a5de2345227cb519411",
+      "origin": "2025-06-07",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "2a3a92299c0ae55a6fd55d62a786d2cc5365942f69f529e8a164cf16ec8f3c4c",
+      "old_sha256": "d1e370fbfebf2e9b89497f9ed84cdc42c8d2221c16ed4d48812359ef99404973",
+      "origin": "2025-06-08",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "0a4914a572fafeb15bf8c0980bff08060f33398c247a258bd9e66c62fad33247",
+      "old_sha256": "14238e56ca1216ebce96625ab1e1bf8bcc08776c88178a6f239f8600aa48ab8f",
+      "origin": "2025-06-09",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "c36c8d943f97d475c82b5723c359c7da947f554ecd39553b949f5c63b4a91ee2",
+      "old_sha256": "775f079642a9e4c9e1f0835c0244ecc73dcb0b42058ee7382b0cd41976e4b6fa",
+      "origin": "2025-06-10",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "e692119a0c926ff81725b71d1982478b664c793b9afa4ca8ac64e2d6e303db47",
+      "old_sha256": "70ea43d4f3a72ed1e99507b20a81db12c31424119b3809e879cd1f79dc26de0f",
+      "origin": "2025-06-11",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "05af408f14372ac755f2e97eef1aa9491bcd58958a59f2fc1e5bfd3250e9c2a7",
+      "old_sha256": "bcfacc4e940cefe7023f777801b7b78d76fa806d395177f6a517b5d2710a3e65",
+      "origin": "2025-06-12",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a60951c90f33910eb293cade0281b0afc823003cfdf997c197fcd1055d1b73c8",
+      "old_sha256": "55ea82b504f188bcd248579499f92ad6ceeea029fdbff835fefd1533a460adde",
+      "origin": "2025-06-13",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "6434eccfe0dff1c4597b7bd23ded2f48de66c35395507aa3b7ac05d55f6c7e14",
+      "old_sha256": "154d209f699b7f3c7aa87770a255176393989b0ee633dd3e85a66a92c3ab595c",
+      "origin": "2025-06-14",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "11098390d39a6d4d5ad768ca36e3835481a8aaf9183a903808850e9eb6fa523d",
+      "old_sha256": "9fd214744a923aaaf39855220713a368181bf2a527b2272595f5d9d545a9de39",
+      "origin": "2025-06-15",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "f8b5f7c0f5f84fc2dff8a242434a3547f465d7fd18090602dc8544bbfcd8d718",
+      "old_sha256": "99edde01c7b462b4f5e842702b06fcadbec6fd38767a0d00dbcc245261f00261",
+      "origin": "2025-06-16",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "c5972ce15294530d7563817a29dd974c679bc8ee7cf9a0e1d92d0c59ca3bfde1",
+      "old_sha256": "5f50848d9095a1ca8a32b8166f937410304d7883bc93bd102674ea0bf213999b",
+      "origin": "2025-06-17",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "9c9efb4fd88e8fac476fd64a9a7a07d9ce843b01767029cc9bc300263b2a175d",
+      "old_sha256": "99ddd4567c9001752467c3bc0b3d1454441a4ea7bd6cf40ffcd765328837e439",
+      "origin": "2025-06-18",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "0d866ff65640087cedfa9a47c0b23c1e86f27925a3120ab9a10a476af214290e",
+      "old_sha256": "9d8f6dc20866378bb7c584a3301bdf302474106efaeab30fcd299b9e6fe34841",
+      "origin": "2025-06-19",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "55a9048dee35cb0e52cfd6d1d408c5ec331f9096cff597b00b8d632114847ad0",
+      "old_sha256": "ca2786812f0b25e6c6f25cb8a629890cd0023d6ced79555ea61cfd5d3434de4a",
+      "origin": "2025-06-20",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "56487426c6cf076e49b910bb20896835ad6ef85b150cec43ffc2c200c9b93e16",
+      "old_sha256": "9d9a42b868e49e77a97a1e91bdb6e982a3fbfba186218f02540341637e5106a5",
+      "origin": "2025-06-21",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "cae0be20bcafd57aa8025ab10fe6016fb6c1f9f0df1ab56ac30a35e3c7357e2f",
+      "old_sha256": "8326dc04f0cc469d325049735c6cb0917bc228eb721db0af8e5fc6aff6271117",
+      "origin": "2025-06-22",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "8857fe644d816dd129dfaa4fb766ec162acf99bf1809f66333ec3c07ac01e62d",
+      "old_sha256": "260121f461811276ffdc519ecfae80b1328789977592951174de8ba7a0e11310",
+      "origin": "2025-06-23",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "dff44b01afabb6f8fc082ec4e1e380db5f2eb00a402c6576d8515b5a3b9599f1",
+      "old_sha256": "f4d60f19adb4526a41daf276b9967e00462c11749bd0a5d4fe09ebd3061eccf8",
+      "origin": "2025-06-24",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "bfa1876d548350129ce3d822f430abaeadeae094bdada55d2d04c9cd03d6d695",
+      "old_sha256": "7063ef2c2b3cee50dc8f9be8f0d462645f9e93afb66ac6a0d336ace5dea42649",
+      "origin": "2025-06-25",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "446effa6e687332c5cf2c2e93054b6eed990fceb964b0ea99041ab47594a1f7f",
+      "old_sha256": "e041180c11e5b765aa2a29fdb1235da46b1a368e0e3f84f1cac28effc3f87632",
+      "origin": "2025-06-26",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "bcad0753241e4b41649443969c7b1b1a80cbed5626d355824252311aba8a9dd9",
+      "old_sha256": "6228381d9610d38c9aeefd48dc7cdecd58faa574db249b5029b2389014e168bd",
+      "origin": "2025-06-27",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "07085e2432602765e11a42b6cf14f8e36e6a72ff30961dedb6960ced6fc838f2",
+      "old_sha256": "39099c6c3c2404858b0282444eba948429b2011b679c9d91645e6a5c26597749",
+      "origin": "2025-06-28",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "4571e529f1758e6bf99950960a47c18491aa3017e62ff6d0fe3790f7ec8fac98",
+      "old_sha256": "b44216533fe391f90ff3089ec97d427981f78c300814a3a7b5e6644e87d4de7e",
+      "origin": "2025-06-29",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "e66b3921517c5ceaae3e7ffaf78ec287ce89dded8961f96479d35ed2114d2858",
+      "old_sha256": "c46edffd5058c28b387915870ec96e01de47ad6d6bd19d502a76739440fef36c",
+      "origin": "2025-06-30",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "877948812ccdc1106f7bef6627954e5fb660b96c3a548411dc5bdf509893a765",
+      "old_sha256": "35954e3fed32f48f76ff11dcf8362e4313f686e5d63f9bf3438601975d1f77b7",
+      "origin": "2025-07-01",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "b7c36e11fbc0a91616a345c796b1e306e6907cf2f9b13c9800121f77fd3dc4ba",
+      "old_sha256": "030e038ebbcdcb4b4f4927db70325f4cd93604a3b8033f6a291ddbf2149a8a69",
+      "origin": "2025-07-02",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a4023c9e71a7c07985bc0f6af062ceca593dfbfaac32f0a69ae6b182a9095d2e",
+      "old_sha256": "3304fe080bf9d8b1ada4705f8aa1d1984cee568228fef815738c93ed399ddc3b",
+      "origin": "2025-07-03",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "9d23d9816b71080a4d1ad051024f52a31c6b259b86edd7687438fdc48175402a",
+      "old_sha256": "3efb187527725c82896010ad775f2e0610f3a47995d949d6ed4bc5cc3cb76134",
+      "origin": "2025-07-04",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "59cc67522ac8d76cc5fed61354681db48788089f9280f04787a05f70f2490c28",
+      "old_sha256": "df696ff9670b24b6305d1404fd01cd34376bccc3d41feaaf3271a2f41653c64d",
+      "origin": "2025-07-05",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "6de193f4100ffd202abd341d6ab3dc38f5e9ff9ac723416b56a0278abf1976f6",
+      "old_sha256": "9c781e273e50ff5f5a94cdaadcccd932f99f8e29d18c51a2a69d952b89c359a0",
+      "origin": "2025-07-06",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "1bbeeb52ed8f978463f38cf95e198bc6a4ad033b892500fbb6dcea59ddbfb066",
+      "old_sha256": "433eccda34daaf4113dcdc639634d204afb3363cb55efd7b74024e584d944cfa",
+      "origin": "2025-07-07",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "7dc69003a31cbb7cc3e3b3cf4d3ab80e9d36214f3eb77babac98f5a722ddbbd7",
+      "old_sha256": "ed4d8ccf0b6fef999f2a69729ed5ab18f7dffedf3ea58799b7b460bc652d02dd",
+      "origin": "2025-07-08",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "3d674d7b11c2e122393d775a6a97a06bf909f72df2209b64dd47a19940274578",
+      "old_sha256": "e865b4e83915edef33e629c5512d0e5e9a11a3c0320d033a1ebc0c0f86b056f8",
+      "origin": "2025-07-09",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "f3ae31ea92032e04a075c30ad9eda3bc5bd2738f4b4febf3ec37d538bfe1e6e9",
+      "old_sha256": "195d9b672e3c0c186066af63cd455488ca57b3ce6c0bd776123c478e0ab44b60",
+      "origin": "2025-07-10",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "fcd1a7b6a011e65751609f0ad9f43228fc2baff5cda517c2dcda093a01ea48c0",
+      "old_sha256": "33219d2c3c95584d8a6e195cea3d57d81161cc77681ad0eb20f239a838567095",
+      "origin": "2025-07-11",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "215ea832938ed5084933e3b9196b40df9d6662549596822f24e1e73c59d80b9f",
+      "old_sha256": "ec744ef8d9df4f9f9b5b6e21086293b25dcd5a3f0711048fb50ffc613d476e04",
+      "origin": "2025-07-12",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "e5b98738e212ad5ddb526cca9a7baf72632559f2950bed5b59c20f3c7e0bed49",
+      "old_sha256": "0673907f3b520b7673c6ad478980109fc2b59cd7c047c7cc5413a094cdf54fa0",
+      "origin": "2025-07-13",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "4d9923bb830fe78782722df010c1c7cc6af8011200d63065569baa6d4aafb892",
+      "old_sha256": "f8f949d83bdbd79ba239d2688e12a7079f994e89caa9c75d95aa7defd11f38d5",
+      "origin": "2025-07-14",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a139f37e2ed81c13b8010395becb2f0e3bb888e844f3e5e020a54c9391f9120d",
+      "old_sha256": "1ddb6b54d64b0d9eecd3294ed0f217a0c20a487b4e75a8993ba464aa88ed773c",
+      "origin": "2025-07-15",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "b03d169e9ab650575daf670103184f6b71d8841555af74559da80abaf91cc9c7",
+      "old_sha256": "3e3a0d4f681132427bfedd657d4221a19822d3e98a9f7e6b8e61e5f3517bc4ca",
+      "origin": "2025-07-16",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "e151397b464c17aa415fa50b9ad4a7bf98ca59b0c2cdf02f6b795903d9788da7",
+      "old_sha256": "1657a7701738e0109f56ee470fa5019324754254a986643ec0283102cda50269",
+      "origin": "2025-07-17",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "a6f1fd99a566b9bfc82f7cba792ada01d6b5a636b59c1bb092be4026744abf50",
+      "old_sha256": "edbd83c8446d0621c1e212d0db9ce69faf7dde8c1ab17147341836283e61fdbf",
+      "origin": "2025-07-18",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "0e05a2d54c3049f3b85befcd66e21ee13bdacb6c1b135e637c73fa8d5d3844b3",
+      "old_sha256": "7e2bde11d48c775b76d060115fc862b0cee73a4f3d1a273a70858ed29747d692",
+      "origin": "2025-07-19",
+      "values": 1089120
+    },
+    {
+      "differing_values": 0,
+      "forecast_rows": 108912,
+      "maximum_absolute_difference": 0.0,
+      "new_sha256": "ca34159848a268309cc70934d9a67cc0d4493d2fa2bec5afc01735d8b2e1e86d",
+      "old_sha256": "3b1eec54806856791837877428285bb425b09afca0c7a61ac5c0edf6dab27b78",
+      "origin": "2025-07-20",
+      "values": 1089120
+    }
+  ],
+  "status": "completed",
+  "task": "hourly-24",
+  "verification_path": "reports/sporacast-release-0.3.0/adapter-001/hourly-base-independent.json",
+  "verification_sha256": "525802daeb5a6b97bf546973c6ad444f5044918950431d029607fe1e333c48d0"
+}

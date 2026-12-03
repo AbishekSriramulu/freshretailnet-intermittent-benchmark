@@ -1,0 +1,1902 @@
+{
+  "by_origin": [
+    {
+      "crps9": 0.03069800897299547,
+      "origin": "2025-01-20 00:00:00",
+      "rmsse": 0.5454309455783057
+    },
+    {
+      "crps9": 0.030128352469310643,
+      "origin": "2025-01-21 00:00:00",
+      "rmsse": 0.5435506154388562
+    },
+    {
+      "crps9": 0.02841605244227504,
+      "origin": "2025-01-22 00:00:00",
+      "rmsse": 0.5197214173579481
+    },
+    {
+      "crps9": 0.027624568821051857,
+      "origin": "2025-01-23 00:00:00",
+      "rmsse": 0.5094809260454884
+    },
+    {
+      "crps9": 0.027977037009794398,
+      "origin": "2025-01-24 00:00:00",
+      "rmsse": 0.5141832787370992
+    },
+    {
+      "crps9": 0.031118882312037334,
+      "origin": "2025-01-25 00:00:00",
+      "rmsse": 0.5545868197017049
+    },
+    {
+      "crps9": 0.03354615525614557,
+      "origin": "2025-01-26 00:00:00",
+      "rmsse": 0.6076072818449447
+    },
+    {
+      "crps9": 0.033877226231150956,
+      "origin": "2025-01-27 00:00:00",
+      "rmsse": 0.6131891814929836
+    },
+    {
+      "crps9": 0.030188773187231135,
+      "origin": "2025-01-28 00:00:00",
+      "rmsse": 0.52093904959698
+    },
+    {
+      "crps9": 0.020320062195249917,
+      "origin": "2025-01-29 00:00:00",
+      "rmsse": 0.33589209737239023
+    },
+    {
+      "crps9": 0.020015326896388744,
+      "origin": "2025-01-30 00:00:00",
+      "rmsse": 0.34655486674935215
+    },
+    {
+      "crps9": 0.02340391638175508,
+      "origin": "2025-01-31 00:00:00",
+      "rmsse": 0.43241040589270197
+    },
+    {
+      "crps9": 0.024819798187677416,
+      "origin": "2025-02-01 00:00:00",
+      "rmsse": 0.45076095973951424
+    },
+    {
+      "crps9": 0.028712686829851997,
+      "origin": "2025-02-02 00:00:00",
+      "rmsse": 0.5289992708114569
+    },
+    {
+      "crps9": 0.03473363908274862,
+      "origin": "2025-02-03 00:00:00",
+      "rmsse": 0.6204897509400906
+    },
+    {
+      "crps9": 0.039788572667263655,
+      "origin": "2025-02-04 00:00:00",
+      "rmsse": 0.6967943993197302
+    },
+    {
+      "crps9": 0.03650373151141521,
+      "origin": "2025-02-05 00:00:00",
+      "rmsse": 0.6409097708763989
+    },
+    {
+      "crps9": 0.034993232072167944,
+      "origin": "2025-02-06 00:00:00",
+      "rmsse": 0.6456391577250896
+    },
+    {
+      "crps9": 0.037406003625478274,
+      "origin": "2025-02-07 00:00:00",
+      "rmsse": 0.6898340172614671
+    },
+    {
+      "crps9": 0.0416148230732985,
+      "origin": "2025-02-08 00:00:00",
+      "rmsse": 0.7207478032894578
+    },
+    {
+      "crps9": 0.0469940770726432,
+      "origin": "2025-02-09 00:00:00",
+      "rmsse": 0.7981108036970453
+    },
+    {
+      "crps9": 0.037536642833346276,
+      "origin": "2025-02-10 00:00:00",
+      "rmsse": 0.6542876732243322
+    },
+    {
+      "crps9": 0.041052548498324334,
+      "origin": "2025-02-11 00:00:00",
+      "rmsse": 0.7097557685790074
+    },
+    {
+      "crps9": 0.03974760456248796,
+      "origin": "2025-02-12 00:00:00",
+      "rmsse": 0.6890865850341485
+    },
+    {
+      "crps9": 0.0336792543366562,
+      "origin": "2025-02-13 00:00:00",
+      "rmsse": 0.5792982756498289
+    },
+    {
+      "crps9": 0.038394814662567174,
+      "origin": "2025-02-14 00:00:00",
+      "rmsse": 0.6536361780676154
+    },
+    {
+      "crps9": 0.04811649967551863,
+      "origin": "2025-02-15 00:00:00",
+      "rmsse": 0.7976812446173575
+    },
+    {
+      "crps9": 0.04131139229218024,
+      "origin": "2025-02-16 00:00:00",
+      "rmsse": 0.6849310720421615
+    },
+    {
+      "crps9": 0.035897851797452675,
+      "origin": "2025-02-17 00:00:00",
+      "rmsse": 0.6261473699764283
+    },
+    {
+      "crps9": 0.035919609367574976,
+      "origin": "2025-02-18 00:00:00",
+      "rmsse": 0.6235473343789625
+    },
+    {
+      "crps9": 0.03565676557143174,
+      "origin": "2025-02-19 00:00:00",
+      "rmsse": 0.609515196118563
+    },
+    {
+      "crps9": 0.03685845627487803,
+      "origin": "2025-02-20 00:00:00",
+      "rmsse": 0.642698526023079
+    },
+    {
+      "crps9": 0.03787975597598647,
+      "origin": "2025-02-21 00:00:00",
+      "rmsse": 0.6489887129684859
+    },
+    {
+      "crps9": 0.04578220854206124,
+      "origin": "2025-02-22 00:00:00",
+      "rmsse": 0.7682795478440354
+    },
+    {
+      "crps9": 0.04447373251137745,
+      "origin": "2025-02-23 00:00:00",
+      "rmsse": 0.751522597026973
+    },
+    {
+      "crps9": 0.036016771954384734,
+      "origin": "2025-02-24 00:00:00",
+      "rmsse": 0.6285032821164365
+    },
+    {
+      "crps9": 0.03722717115537233,
+      "origin": "2025-02-25 00:00:00",
+      "rmsse": 0.6484026837163392
+    },
+    {
+      "crps9": 0.03531653671385014,
+      "origin": "2025-02-26 00:00:00",
+      "rmsse": 0.6082799448958575
+    },
+    {
+      "crps9": 0.03450279829337402,
+      "origin": "2025-02-27 00:00:00",
+      "rmsse": 0.5910164203434174
+    },
+    {
+      "crps9": 0.034657842195216004,
+      "origin": "2025-02-28 00:00:00",
+      "rmsse": 0.5852538390867645
+    },
+    {
+      "crps9": 0.040911014905309545,
+      "origin": "2025-03-01 00:00:00",
+      "rmsse": 0.6775508168841878
+    },
+    {
+      "crps9": 0.041288435551436395,
+      "origin": "2025-03-02 00:00:00",
+      "rmsse": 0.7035621634016562
+    },
+    {
+      "crps9": 0.03883442939702844,
+      "origin": "2025-03-03 00:00:00",
+      "rmsse": 0.6829448607234575
+    },
+    {
+      "crps9": 0.03784397360599374,
+      "origin": "2025-03-04 00:00:00",
+      "rmsse": 0.6632121437032563
+    },
+    {
+      "crps9": 0.036095797420363236,
+      "origin": "2025-03-05 00:00:00",
+      "rmsse": 0.62803581851335
+    },
+    {
+      "crps9": 0.03468340031052187,
+      "origin": "2025-03-06 00:00:00",
+      "rmsse": 0.6038120366925668
+    },
+    {
+      "crps9": 0.03781085115913221,
+      "origin": "2025-03-07 00:00:00",
+      "rmsse": 0.644583387036313
+    },
+    {
+      "crps9": 0.042297824382956616,
+      "origin": "2025-03-08 00:00:00",
+      "rmsse": 0.7020836591435812
+    },
+    {
+      "crps9": 0.04327781690111609,
+      "origin": "2025-03-09 00:00:00",
+      "rmsse": 0.7255242992884174
+    },
+    {
+      "crps9": 0.03749269942438344,
+      "origin": "2025-03-10 00:00:00",
+      "rmsse": 0.6468076934166512
+    },
+    {
+      "crps9": 0.036596570791951874,
+      "origin": "2025-03-11 00:00:00",
+      "rmsse": 0.6286631110088574
+    },
+    {
+      "crps9": 0.03760669227485175,
+      "origin": "2025-03-12 00:00:00",
+      "rmsse": 0.6588768908336208
+    },
+    {
+      "crps9": 0.03555529304144015,
+      "origin": "2025-03-13 00:00:00",
+      "rmsse": 0.6261224848305562
+    },
+    {
+      "crps9": 0.038548834388374566,
+      "origin": "2025-03-14 00:00:00",
+      "rmsse": 0.66427231609273
+    },
+    {
+      "crps9": 0.04765030235118179,
+      "origin": "2025-03-15 00:00:00",
+      "rmsse": 0.8173832807642505
+    },
+    {
+      "crps9": 0.04316948371482374,
+      "origin": "2025-03-16 00:00:00",
+      "rmsse": 0.7250511201129299
+    },
+    {
+      "crps9": 0.03584313971621106,
+      "origin": "2025-03-17 00:00:00",
+      "rmsse": 0.6206635425743742
+    },
+    {
+      "crps9": 0.036632372991913596,
+      "origin": "2025-03-18 00:00:00",
+      "rmsse": 0.6424754124116363
+    },
+    {
+      "crps9": 0.035388445586942416,
+      "origin": "2025-03-19 00:00:00",
+      "rmsse": 0.6219146453881514
+    },
+    {
+      "crps9": 0.033972566973533756,
+      "origin": "2025-03-20 00:00:00",
+      "rmsse": 0.593887816381475
+    },
+    {
+      "crps9": 0.03540739964033669,
+      "origin": "2025-03-21 00:00:00",
+      "rmsse": 0.6141625237251672
+    },
+    {
+      "crps9": 0.041298626945449446,
+      "origin": "2025-03-22 00:00:00",
+      "rmsse": 0.7071656610737437
+    },
+    {
+      "crps9": 0.04140451518578165,
+      "origin": "2025-03-23 00:00:00",
+      "rmsse": 0.7159700175602957
+    },
+    {
+      "crps9": 0.036517362722900105,
+      "origin": "2025-03-24 00:00:00",
+      "rmsse": 0.6502326606819872
+    },
+    {
+      "crps9": 0.03570743339155839,
+      "origin": "2025-03-25 00:00:00",
+      "rmsse": 0.6310993752582612
+    },
+    {
+      "crps9": 0.03419971191195175,
+      "origin": "2025-03-26 00:00:00",
+      "rmsse": 0.6088007499939397
+    },
+    {
+      "crps9": 0.03863598270970174,
+      "origin": "2025-03-27 00:00:00",
+      "rmsse": 0.6797822571893986
+    },
+    {
+      "crps9": 0.03944350084685744,
+      "origin": "2025-03-28 00:00:00",
+      "rmsse": 0.6904798130509278
+    },
+    {
+      "crps9": 0.044600138012928975,
+      "origin": "2025-03-29 00:00:00",
+      "rmsse": 0.7650721803709143
+    },
+    {
+      "crps9": 0.04363711541354271,
+      "origin": "2025-03-30 00:00:00",
+      "rmsse": 0.7484628134904417
+    },
+    {
+      "crps9": 0.037799948696292496,
+      "origin": "2025-03-31 00:00:00",
+      "rmsse": 0.6580319130222522
+    },
+    {
+      "crps9": 0.036449349238716,
+      "origin": "2025-04-01 00:00:00",
+      "rmsse": 0.633467196818286
+    },
+    {
+      "crps9": 0.0336601869828027,
+      "origin": "2025-04-02 00:00:00",
+      "rmsse": 0.5905015666598935
+    },
+    {
+      "crps9": 0.03468640572172335,
+      "origin": "2025-04-03 00:00:00",
+      "rmsse": 0.6039032430220065
+    },
+    {
+      "crps9": 0.04246453075785704,
+      "origin": "2025-04-04 00:00:00",
+      "rmsse": 0.7390641800771666
+    },
+    {
+      "crps9": 0.039230018609975485,
+      "origin": "2025-04-05 00:00:00",
+      "rmsse": 0.6642701373122244
+    },
+    {
+      "crps9": 0.041656211908914935,
+      "origin": "2025-04-06 00:00:00",
+      "rmsse": 0.7095325767426056
+    },
+    {
+      "crps9": 0.03852464136648515,
+      "origin": "2025-04-07 00:00:00",
+      "rmsse": 0.6718268645828439
+    },
+    {
+      "crps9": 0.03839478852667437,
+      "origin": "2025-04-08 00:00:00",
+      "rmsse": 0.6675072507679458
+    },
+    {
+      "crps9": 0.036083684438713196,
+      "origin": "2025-04-09 00:00:00",
+      "rmsse": 0.6359285539884048
+    },
+    {
+      "crps9": 0.035723453349754394,
+      "origin": "2025-04-10 00:00:00",
+      "rmsse": 0.6308870907644695
+    },
+    {
+      "crps9": 0.04160509013565695,
+      "origin": "2025-04-11 00:00:00",
+      "rmsse": 0.7161770873597924
+    },
+    {
+      "crps9": 0.05209567089399284,
+      "origin": "2025-04-12 00:00:00",
+      "rmsse": 0.8939758973795909
+    },
+    {
+      "crps9": 0.042497203815737544,
+      "origin": "2025-04-13 00:00:00",
+      "rmsse": 0.7405144679868026
+    },
+    {
+      "crps9": 0.03835441164931014,
+      "origin": "2025-04-14 00:00:00",
+      "rmsse": 0.6797652926478106
+    },
+    {
+      "crps9": 0.03826936470618207,
+      "origin": "2025-04-15 00:00:00",
+      "rmsse": 0.6660412051152006
+    },
+    {
+      "crps9": 0.036131720352423555,
+      "origin": "2025-04-16 00:00:00",
+      "rmsse": 0.6349509822975792
+    },
+    {
+      "crps9": 0.036121485708563494,
+      "origin": "2025-04-17 00:00:00",
+      "rmsse": 0.6336919449502176
+    },
+    {
+      "crps9": 0.0372468547218822,
+      "origin": "2025-04-18 00:00:00",
+      "rmsse": 0.6394335147861516
+    },
+    {
+      "crps9": 0.04550107667664769,
+      "origin": "2025-04-19 00:00:00",
+      "rmsse": 0.7720765359106638
+    },
+    {
+      "crps9": 0.04457454508702982,
+      "origin": "2025-04-20 00:00:00",
+      "rmsse": 0.7794797311312047
+    },
+    {
+      "crps9": 0.04018736970032996,
+      "origin": "2025-04-21 00:00:00",
+      "rmsse": 0.7120117332465816
+    },
+    {
+      "crps9": 0.037414733709421395,
+      "origin": "2025-04-22 00:00:00",
+      "rmsse": 0.6694912229462734
+    },
+    {
+      "crps9": 0.03632976228741196,
+      "origin": "2025-04-23 00:00:00",
+      "rmsse": 0.6490455229299333
+    },
+    {
+      "crps9": 0.036779649392865356,
+      "origin": "2025-04-24 00:00:00",
+      "rmsse": 0.6530140413916322
+    },
+    {
+      "crps9": 0.0379009404166539,
+      "origin": "2025-04-25 00:00:00",
+      "rmsse": 0.6715331749586277
+    },
+    {
+      "crps9": 0.04507403160603946,
+      "origin": "2025-04-26 00:00:00",
+      "rmsse": 0.7748030328054928
+    },
+    {
+      "crps9": 0.039427824149761065,
+      "origin": "2025-04-27 00:00:00",
+      "rmsse": 0.6829554064951753
+    },
+    {
+      "crps9": 0.03602067270764577,
+      "origin": "2025-04-28 00:00:00",
+      "rmsse": 0.6394710255862929
+    },
+    {
+      "crps9": 0.036465666596515386,
+      "origin": "2025-04-29 00:00:00",
+      "rmsse": 0.6487646898343832
+    },
+    {
+      "crps9": 0.03478476406787263,
+      "origin": "2025-04-30 00:00:00",
+      "rmsse": 0.6095908285999054
+    },
+    {
+      "crps9": 0.040849588606524836,
+      "origin": "2025-05-01 00:00:00",
+      "rmsse": 0.7135551978357041
+    },
+    {
+      "crps9": 0.037146635170254086,
+      "origin": "2025-05-02 00:00:00",
+      "rmsse": 0.6569761690821024
+    },
+    {
+      "crps9": 0.036895574348783614,
+      "origin": "2025-05-03 00:00:00",
+      "rmsse": 0.64828829576768
+    },
+    {
+      "crps9": 0.04086508852947249,
+      "origin": "2025-05-04 00:00:00",
+      "rmsse": 0.7192053461877387
+    },
+    {
+      "crps9": 0.05555594863775186,
+      "origin": "2025-05-05 00:00:00",
+      "rmsse": 0.9810002447442977
+    },
+    {
+      "crps9": 0.04204220385081014,
+      "origin": "2025-05-06 00:00:00",
+      "rmsse": 0.7319095819719762
+    },
+    {
+      "crps9": 0.03789687587011401,
+      "origin": "2025-05-07 00:00:00",
+      "rmsse": 0.66890083384845
+    },
+    {
+      "crps9": 0.04137355724399135,
+      "origin": "2025-05-08 00:00:00",
+      "rmsse": 0.739872064598941
+    },
+    {
+      "crps9": 0.041939912603698365,
+      "origin": "2025-05-09 00:00:00",
+      "rmsse": 0.7328719855163778
+    },
+    {
+      "crps9": 0.04738459621569122,
+      "origin": "2025-05-10 00:00:00",
+      "rmsse": 0.8153539566558721
+    },
+    {
+      "crps9": 0.04603900577764209,
+      "origin": "2025-05-11 00:00:00",
+      "rmsse": 0.7912842237398845
+    },
+    {
+      "crps9": 0.039981941679283345,
+      "origin": "2025-05-12 00:00:00",
+      "rmsse": 0.6886567888614584
+    },
+    {
+      "crps9": 0.0405776598607132,
+      "origin": "2025-05-13 00:00:00",
+      "rmsse": 0.7015370359242014
+    },
+    {
+      "crps9": 0.037993451280471095,
+      "origin": "2025-05-14 00:00:00",
+      "rmsse": 0.675068154489714
+    },
+    {
+      "crps9": 0.03914443706665186,
+      "origin": "2025-05-15 00:00:00",
+      "rmsse": 0.6950978213930644
+    },
+    {
+      "crps9": 0.04241927335260936,
+      "origin": "2025-05-16 00:00:00",
+      "rmsse": 0.7411595186650756
+    },
+    {
+      "crps9": 0.04830779127849505,
+      "origin": "2025-05-17 00:00:00",
+      "rmsse": 0.8449760467755892
+    },
+    {
+      "crps9": 0.04840810726232867,
+      "origin": "2025-05-18 00:00:00",
+      "rmsse": 0.838716247531778
+    },
+    {
+      "crps9": 0.040907380750441584,
+      "origin": "2025-05-19 00:00:00",
+      "rmsse": 0.7165334545992336
+    },
+    {
+      "crps9": 0.04263937190753072,
+      "origin": "2025-05-20 00:00:00",
+      "rmsse": 0.7526382123307118
+    },
+    {
+      "crps9": 0.04191090744845437,
+      "origin": "2025-05-21 00:00:00",
+      "rmsse": 0.7354262601348274
+    },
+    {
+      "crps9": 0.03861214277152614,
+      "origin": "2025-05-22 00:00:00",
+      "rmsse": 0.6942528971135756
+    },
+    {
+      "crps9": 0.046099235134275184,
+      "origin": "2025-05-23 00:00:00",
+      "rmsse": 0.8191812154262075
+    },
+    {
+      "crps9": 0.04903414193632757,
+      "origin": "2025-05-24 00:00:00",
+      "rmsse": 0.8427596545135956
+    },
+    {
+      "crps9": 0.047127597088307056,
+      "origin": "2025-05-25 00:00:00",
+      "rmsse": 0.8201325677597957
+    },
+    {
+      "crps9": 0.040711849877574514,
+      "origin": "2025-05-26 00:00:00",
+      "rmsse": 0.7232232206841819
+    },
+    {
+      "crps9": 0.04108684245939412,
+      "origin": "2025-05-27 00:00:00",
+      "rmsse": 0.7160646253682742
+    },
+    {
+      "crps9": 0.03875912959025776,
+      "origin": "2025-05-28 00:00:00",
+      "rmsse": 0.6816850784723721
+    },
+    {
+      "crps9": 0.036658326330744735,
+      "origin": "2025-05-29 00:00:00",
+      "rmsse": 0.6582412801901757
+    },
+    {
+      "crps9": 0.04055232930188556,
+      "origin": "2025-05-30 00:00:00",
+      "rmsse": 0.693044168327589
+    },
+    {
+      "crps9": 0.050466553489023784,
+      "origin": "2025-05-31 00:00:00",
+      "rmsse": 0.8541310875215815
+    },
+    {
+      "crps9": 0.050917960329515906,
+      "origin": "2025-06-01 00:00:00",
+      "rmsse": 0.8923114170192877
+    },
+    {
+      "crps9": 0.05291641535025002,
+      "origin": "2025-06-02 00:00:00",
+      "rmsse": 0.9380400677655001
+    },
+    {
+      "crps9": 0.04337910809904537,
+      "origin": "2025-06-03 00:00:00",
+      "rmsse": 0.7641693986320269
+    },
+    {
+      "crps9": 0.043416825657768346,
+      "origin": "2025-06-04 00:00:00",
+      "rmsse": 0.7524195437636149
+    },
+    {
+      "crps9": 0.042440994380342385,
+      "origin": "2025-06-05 00:00:00",
+      "rmsse": 0.7361179700018684
+    },
+    {
+      "crps9": 0.045813968485741235,
+      "origin": "2025-06-06 00:00:00",
+      "rmsse": 0.7756893760679736
+    },
+    {
+      "crps9": 0.05943522517326642,
+      "origin": "2025-06-07 00:00:00",
+      "rmsse": 1.0357963202137024
+    },
+    {
+      "crps9": 0.05966929718566157,
+      "origin": "2025-06-08 00:00:00",
+      "rmsse": 1.040541748502276
+    },
+    {
+      "crps9": 0.045769734382847184,
+      "origin": "2025-06-09 00:00:00",
+      "rmsse": 0.8055046376116402
+    },
+    {
+      "crps9": 0.04734938517160211,
+      "origin": "2025-06-10 00:00:00",
+      "rmsse": 0.8320680650661274
+    },
+    {
+      "crps9": 0.045558092891412834,
+      "origin": "2025-06-11 00:00:00",
+      "rmsse": 0.7748891073175067
+    },
+    {
+      "crps9": 0.04271686497597114,
+      "origin": "2025-06-12 00:00:00",
+      "rmsse": 0.7376637051656094
+    },
+    {
+      "crps9": 0.04630341852908038,
+      "origin": "2025-06-13 00:00:00",
+      "rmsse": 0.8006812688438101
+    },
+    {
+      "crps9": 0.05453281036775225,
+      "origin": "2025-06-14 00:00:00",
+      "rmsse": 0.9272079521910044
+    },
+    {
+      "crps9": 0.056318602730422086,
+      "origin": "2025-06-15 00:00:00",
+      "rmsse": 0.9850099344340016
+    },
+    {
+      "crps9": 0.04118641541235013,
+      "origin": "2025-06-16 00:00:00",
+      "rmsse": 0.7165152245445707
+    },
+    {
+      "crps9": 0.04351436227093032,
+      "origin": "2025-06-17 00:00:00",
+      "rmsse": 0.7623066050854661
+    },
+    {
+      "crps9": 0.04332407459676103,
+      "origin": "2025-06-18 00:00:00",
+      "rmsse": 0.7467428045899274
+    },
+    {
+      "crps9": 0.04324618394293397,
+      "origin": "2025-06-19 00:00:00",
+      "rmsse": 0.7559220862414325
+    },
+    {
+      "crps9": 0.04520071661351753,
+      "origin": "2025-06-20 00:00:00",
+      "rmsse": 0.7827798366708656
+    },
+    {
+      "crps9": 0.05737874928307085,
+      "origin": "2025-06-21 00:00:00",
+      "rmsse": 0.9846375323307055
+    },
+    {
+      "crps9": 0.05861006404953739,
+      "origin": "2025-06-22 00:00:00",
+      "rmsse": 1.0383571399377591
+    },
+    {
+      "crps9": 0.04563029570586092,
+      "origin": "2025-06-23 00:00:00",
+      "rmsse": 0.8063048013687567
+    },
+    {
+      "crps9": 0.04371551909507528,
+      "origin": "2025-06-24 00:00:00",
+      "rmsse": 0.7740942401386275
+    },
+    {
+      "crps9": 0.041786797139982595,
+      "origin": "2025-06-25 00:00:00",
+      "rmsse": 0.7268999852300297
+    },
+    {
+      "crps9": 0.04248562675919339,
+      "origin": "2025-06-26 00:00:00",
+      "rmsse": 0.7428223551504156
+    },
+    {
+      "crps9": 0.045087609569057274,
+      "origin": "2025-06-27 00:00:00",
+      "rmsse": 0.7830197092403017
+    },
+    {
+      "crps9": 0.053024949481014834,
+      "origin": "2025-06-28 00:00:00",
+      "rmsse": 0.901064625682121
+    },
+    {
+      "crps9": 0.05211808002723432,
+      "origin": "2025-06-29 00:00:00",
+      "rmsse": 0.8940077062295663
+    },
+    {
+      "crps9": 0.04445151438078627,
+      "origin": "2025-06-30 00:00:00",
+      "rmsse": 0.765939776631813
+    },
+    {
+      "crps9": 0.046256487445868126,
+      "origin": "2025-07-01 00:00:00",
+      "rmsse": 0.797371253039236
+    },
+    {
+      "crps9": 0.044261271716759455,
+      "origin": "2025-07-02 00:00:00",
+      "rmsse": 0.7859944456189111
+    },
+    {
+      "crps9": 0.044097472517923654,
+      "origin": "2025-07-03 00:00:00",
+      "rmsse": 0.7805971031568548
+    },
+    {
+      "crps9": 0.047551425544854455,
+      "origin": "2025-07-04 00:00:00",
+      "rmsse": 0.8249040421226677
+    },
+    {
+      "crps9": 0.05581699824896927,
+      "origin": "2025-07-05 00:00:00",
+      "rmsse": 0.9586323706114754
+    },
+    {
+      "crps9": 0.05343466791344917,
+      "origin": "2025-07-06 00:00:00",
+      "rmsse": 0.9210255721318223
+    },
+    {
+      "crps9": 0.04698083966402849,
+      "origin": "2025-07-07 00:00:00",
+      "rmsse": 0.8195023650419965
+    },
+    {
+      "crps9": 0.047921367960219965,
+      "origin": "2025-07-08 00:00:00",
+      "rmsse": 0.8399952285288624
+    },
+    {
+      "crps9": 0.04430899752694642,
+      "origin": "2025-07-09 00:00:00",
+      "rmsse": 0.7680732893562335
+    },
+    {
+      "crps9": 0.045644105915881694,
+      "origin": "2025-07-10 00:00:00",
+      "rmsse": 0.7959787073308249
+    },
+    {
+      "crps9": 0.047828653814883985,
+      "origin": "2025-07-11 00:00:00",
+      "rmsse": 0.8234557221566301
+    },
+    {
+      "crps9": 0.05439920949772768,
+      "origin": "2025-07-12 00:00:00",
+      "rmsse": 0.9196828204876679
+    },
+    {
+      "crps9": 0.05358971747579529,
+      "origin": "2025-07-13 00:00:00",
+      "rmsse": 0.9012727985529654
+    },
+    {
+      "crps9": 0.04691476810267626,
+      "origin": "2025-07-14 00:00:00",
+      "rmsse": 0.8092491771717175
+    },
+    {
+      "crps9": 0.04914730872966429,
+      "origin": "2025-07-15 00:00:00",
+      "rmsse": 0.8490711148817475
+    },
+    {
+      "crps9": 0.04552674337943031,
+      "origin": "2025-07-16 00:00:00",
+      "rmsse": 0.7954117452363281
+    },
+    {
+      "crps9": 0.04557486161612684,
+      "origin": "2025-07-17 00:00:00",
+      "rmsse": 0.7902559686909791
+    },
+    {
+      "crps9": 0.04794727038950974,
+      "origin": "2025-07-18 00:00:00",
+      "rmsse": 0.8222133763495565
+    },
+    {
+      "crps9": 0.05557820578234434,
+      "origin": "2025-07-19 00:00:00",
+      "rmsse": 0.9369786771192156
+    },
+    {
+      "crps9": 0.05485106950939052,
+      "origin": "2025-07-20 00:00:00",
+      "rmsse": 0.9306488262808844
+    }
+  ],
+  "completion_sha256": "2779554d8b94d33e6ecd02c23a1642fe62d221f0482049bf6bc7636d34ae372c",
+  "groups": {
+    "all-zero|0-25": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "all-zero|100": {
+      "crps9": 0.02639751111373957,
+      "origins": 182,
+      "rmsse": 0.40587986426502604,
+      "scoreable": 38496,
+      "series": 9
+    },
+    "all-zero|25-50": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "all-zero|50-75": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "all-zero|75-100": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "all-zero|all": {
+      "crps9": 0.02639751111373957,
+      "origins": 182,
+      "rmsse": 0.40587986426502604,
+      "scoreable": 38496,
+      "series": 9
+    },
+    "all-zero|unobserved": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "all-zero|zero": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "all|0-25": {
+      "crps9": 0.204004605312361,
+      "origins": 182,
+      "rmsse": 0.7716089285981249,
+      "scoreable": 26208,
+      "series": 6
+    },
+    "all|100": {
+      "crps9": 0.02639751111373957,
+      "origins": 182,
+      "rmsse": 0.40587986426502604,
+      "scoreable": 38496,
+      "series": 9
+    },
+    "all|25-50": {
+      "crps9": 0.07933065547971936,
+      "origins": 182,
+      "rmsse": 0.6587738485640583,
+      "scoreable": 1000128,
+      "series": 229
+    },
+    "all|50-75": {
+      "crps9": 0.043702634086423615,
+      "origins": 182,
+      "rmsse": 0.6943764142480384,
+      "scoreable": 11928480,
+      "series": 2736
+    },
+    "all|75-100": {
+      "crps9": 0.030587066408804816,
+      "origins": 182,
+      "rmsse": 0.7658453840296544,
+      "scoreable": 6774768,
+      "series": 1558
+    },
+    "all|all": {
+      "crps9": 0.04119250293776794,
+      "origins": 182,
+      "rmsse": 0.7166956665739573,
+      "scoreable": 19768080,
+      "series": 4538
+    },
+    "all|unobserved": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "all|zero": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "erratic|0-25": {
+      "crps9": 0.204004605312361,
+      "origins": 182,
+      "rmsse": 0.7716089285981249,
+      "scoreable": 26208,
+      "series": 6
+    },
+    "erratic|100": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "erratic|25-50": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "erratic|50-75": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "erratic|75-100": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "erratic|all": {
+      "crps9": 0.204004605312361,
+      "origins": 182,
+      "rmsse": 0.7716089285981249,
+      "scoreable": 26208,
+      "series": 6
+    },
+    "erratic|unobserved": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "erratic|zero": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "intermittent|0-25": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "intermittent|100": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "intermittent|25-50": {
+      "crps9": 0.06420267959577086,
+      "origins": 182,
+      "rmsse": 0.6344241094925811,
+      "scoreable": 104832,
+      "series": 24
+    },
+    "intermittent|50-75": {
+      "crps9": 0.040950957084771915,
+      "origins": 182,
+      "rmsse": 0.7020601251057346,
+      "scoreable": 9428856,
+      "series": 2162
+    },
+    "intermittent|75-100": {
+      "crps9": 0.02991184470596925,
+      "origins": 182,
+      "rmsse": 0.7699765532172306,
+      "scoreable": 6288432,
+      "series": 1445
+    },
+    "intermittent|all": {
+      "crps9": 0.03671971383962483,
+      "origins": 182,
+      "rmsse": 0.7286724354635544,
+      "scoreable": 15822120,
+      "series": 3631
+    },
+    "intermittent|unobserved": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "intermittent|zero": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "lumpy|0-25": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "lumpy|100": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "lumpy|25-50": {
+      "crps9": 0.08110181283809272,
+      "origins": 182,
+      "rmsse": 0.6616237946147498,
+      "scoreable": 895296,
+      "series": 205
+    },
+    "lumpy|50-75": {
+      "crps9": 0.054081153722516435,
+      "origins": 182,
+      "rmsse": 0.6654138684962986,
+      "scoreable": 2499624,
+      "series": 574
+    },
+    "lumpy|75-100": {
+      "crps9": 0.03935580334828796,
+      "origins": 182,
+      "rmsse": 0.7138422618123533,
+      "scoreable": 486336,
+      "series": 113
+    },
+    "lumpy|all": {
+      "crps9": 0.058474513653258564,
+      "origins": 182,
+      "rmsse": 0.6707076468772991,
+      "scoreable": 3881256,
+      "series": 892
+    },
+    "lumpy|unobserved": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "lumpy|zero": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "smooth|0-25": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "smooth|100": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "smooth|25-50": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "smooth|50-75": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "smooth|75-100": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "smooth|all": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "smooth|unobserved": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "smooth|zero": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "unobserved|0-25": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "unobserved|100": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "unobserved|25-50": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "unobserved|50-75": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "unobserved|75-100": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "unobserved|all": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "unobserved|unobserved": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    },
+    "unobserved|zero": {
+      "crps9": null,
+      "origins": 0,
+      "rmsse": null,
+      "scoreable": 0,
+      "series": 0
+    }
+  },
+  "history_days": 365,
+  "method": "sporacast-v2-planned",
+  "native_kernel_pins": {
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/_polars_runtime_32/_polars_runtime.abi3.so": "e52daa18e69b4b7aed0e98221533eb7c15c33dcac1ab255e6304433d37128492",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/lightgbm/lib/lib_lightgbm.so": "6a12e1a7b13824d14c252d2a4d2e36af467383331a114eb0e7448eecbf02d7b1",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy.libs/libgfortran-040039e1.so.5.0.0": "14afb3129b1a8b50bc40a3b0820c7f1152ea9bc10121aab152943f7057472886",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy.libs/libquadmath-96973f99.so.0.0.0": "934c22ded0e7d169c4d4678876c96051adf3d94545da962f60b41659b075da3b",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/core/_multiarray_tests.cpython-312-x86_64-linux-gnu.so": "0b2cbb7419ffc2f712987aabaf518a3b1d9de8406093f79dcb1d712a34ab6057",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so": "6a650810a8735cbdb988f74729973740a337645dd1585fef696e73e2dbc65beb",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/fft/_pocketfft_internal.cpython-312-x86_64-linux-gnu.so": "38d22249f351b1d50e9269c596889ffc638639ebc150c1e75fc9f55a0f331ab5",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/linalg/_umath_linalg.cpython-312-x86_64-linux-gnu.so": "8822e772d743d405983f1b9c6b34b704dd297780890dc245454f1081adf50a4c",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_bounded_integers.cpython-312-x86_64-linux-gnu.so": "b39f7e2b4ccfd6904ae60fe1517f6bda8be7835b5bf69d54dec0d693c5e8b793",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_common.cpython-312-x86_64-linux-gnu.so": "abd88ca8f447f22c4f51f226734d34732966bae61edd2aa25f74bfec954bee28",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_generator.cpython-312-x86_64-linux-gnu.so": "5b3ef2ac8b78aa83bc869b70e30e2a70fbd3ab373c5253ed6eba9982a55fd7e2",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_mt19937.cpython-312-x86_64-linux-gnu.so": "3619f7f91b9ee7197c2902c0e197e69b2e5dd45fb11cd22e572e9b0b886514a9",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_pcg64.cpython-312-x86_64-linux-gnu.so": "577c1468f4fb40bb23184343e2c1b645a17d1d493641ea92c052f286dc6eb556",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_philox.cpython-312-x86_64-linux-gnu.so": "2c9b1fe53ef119e3ed2acb73c802cf2996502b0fd51d4926d4047576cea57514",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_sfc64.cpython-312-x86_64-linux-gnu.so": "5883302ce33afd54db6631adbf5e000297b8eb42c0ec894bbec318b5e6b14268",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/bit_generator.cpython-312-x86_64-linux-gnu.so": "87c5c730887943c603b16c53cf213398336ee410ef46595518093977afd5b0cb",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/mtrand.cpython-312-x86_64-linux-gnu.so": "8d866b4b6107401ab9546044564208e0a5899c3903da09277d1c4875d98bcf0f",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/algos.cpython-312-x86_64-linux-gnu.so": "d7da5e63da970eabf479e21d0f34b4e601ef53e5016737e921e4351b0566e4c1",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/arrays.cpython-312-x86_64-linux-gnu.so": "5e51aff8dfc567359aae731f7972c3882b9d1796462ebff6611a248bda70e7e9",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/groupby.cpython-312-x86_64-linux-gnu.so": "d2771c4b4ef46d1fd19621c220d9919fca7357aba00ea6b2030ae1a44a34ef42",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/hashtable.cpython-312-x86_64-linux-gnu.so": "497d898eed0f8ac3a535c74d00664cdbc00ed820e887b14ab99e63e94c1458b8",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/index.cpython-312-x86_64-linux-gnu.so": "495287d67a907e5e1d2b2027770b6e4fdcdb49f95b808f61d1b598632d0e3c2a",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/indexing.cpython-312-x86_64-linux-gnu.so": "c4b6cddbad0d11ebfdf4a642b47cf8fbf1c48e3bba1b36301c1c2d3bd41f0aef",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/internals.cpython-312-x86_64-linux-gnu.so": "8990bf3a56791db3a89b95f77daa82c1d210ccfe0649a30c0fd7b1372add3a66",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/interval.cpython-312-x86_64-linux-gnu.so": "a178df391c897baa0bb1ba0823a9b598e4542a9433f6d17543c8041ced7e4947",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/join.cpython-312-x86_64-linux-gnu.so": "6ef095cc3d7381209d12c8e6655d1b43b630676d78b81aa8ad5c67bf6702a083",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/json.cpython-312-x86_64-linux-gnu.so": "b2a851778d3137937be076c071a0b9fd6c77209b42ca0d4fbf76980208c3b174",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/lib.cpython-312-x86_64-linux-gnu.so": "b8c7d2f3586ba65c6e44ab9b1fa002bdbec6a9a8d89e954ae21bec363f7c7b68",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/missing.cpython-312-x86_64-linux-gnu.so": "0a830f9006b444390b6b65b03967d88e45bf46bd53b335f3e06edf683f1302ff",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/ops.cpython-312-x86_64-linux-gnu.so": "d7f0a8ed0ec5b432028b6b66a6aa9d87bc6213aacebfb067c4fc834d626cda90",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/ops_dispatch.cpython-312-x86_64-linux-gnu.so": "e58433fa1719522379eafd64790459f5e0de3521a91f55fe1d78e7b30111ac69",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/pandas_datetime.cpython-312-x86_64-linux-gnu.so": "466739a6b8bbcdc7800077c4534369116f66efb7bc345fbeb5855613c4db7408",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/pandas_parser.cpython-312-x86_64-linux-gnu.so": "b3188560a37e2e7a6457a5372cbedd08537396799d0c4ef76cb94ba5276e6107",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/parsers.cpython-312-x86_64-linux-gnu.so": "505680fe7f14160b123f3806dffeaa0a077dd51420f658e56abfc509e3a457d2",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/properties.cpython-312-x86_64-linux-gnu.so": "773ded391d1b668f1427d432af7fdb15150c5a0e2a83b758364a089976185fc2",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/reshape.cpython-312-x86_64-linux-gnu.so": "e5d93e66caa508c2f5cf2b03a7960cdb37a9c646aa6dc9b4a93d92da561e0146",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/sparse.cpython-312-x86_64-linux-gnu.so": "a5f2a5cf25efa75904cfcecc7d0206696d9ef0bb32a19988802a4f4fb58e68fe",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/testing.cpython-312-x86_64-linux-gnu.so": "e84e7515eb604a147db36ebadbacd1403657b13d516c3d9992d5b623c631a0df",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslib.cpython-312-x86_64-linux-gnu.so": "c0376867be43a10eff1e86920efa7acd406bd84a9426999f0f602e53f0ba1ed3",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/base.cpython-312-x86_64-linux-gnu.so": "99a28c84df8ae114c0026dcda534d8ca7ded9fe0926164f6c42d53ab23f9b929",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/ccalendar.cpython-312-x86_64-linux-gnu.so": "18fa7c74218e7d869f2536e34253b08a0d629eb08b835aa9bebb1fdfbee74d13",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/conversion.cpython-312-x86_64-linux-gnu.so": "58bc5885f55f277e0dd2c2622ccb2836aa677a04414df12a762f83bd3cff9dd0",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/dtypes.cpython-312-x86_64-linux-gnu.so": "13e82a364a66866ef483cffd1a16c566863b3f3adbba54d58fdb611a5877a29f",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/fields.cpython-312-x86_64-linux-gnu.so": "d5130424f994bedfdacf684eaac0c3d1b67140e29c64322920537bc2b8ac009b",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/nattype.cpython-312-x86_64-linux-gnu.so": "bc4722e9f6cf746e09f5397c93e5cc0bec52d6b101c19306862c93d8fd78a371",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/np_datetime.cpython-312-x86_64-linux-gnu.so": "28b2b606e35524d11485a9495872e14e9928aa31f0a3cc6d911acaff0294f61f",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/offsets.cpython-312-x86_64-linux-gnu.so": "afabdd0b451dc75ff2b74700e0d999f5ca1e8ed9fbf00551ef9bb5bb3a0cee0f",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/parsing.cpython-312-x86_64-linux-gnu.so": "f83c44ca64fa73455bab8664e4544729397c4fc06467922d6d383836ed7dea60",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/period.cpython-312-x86_64-linux-gnu.so": "a4e76588f19800fe6a5bb236931dd48a145ca59fec5acc3f0457c1393c5dd6c1",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/strptime.cpython-312-x86_64-linux-gnu.so": "fe4ed9e0bff78a8f4d21ca0c645bb823295e68b47b749e474da52957bdca001c",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/timedeltas.cpython-312-x86_64-linux-gnu.so": "db59b05a3c95f85b7c37e73273ae739dcdc662367f4fe8606f073a36d9c212a0",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/timestamps.cpython-312-x86_64-linux-gnu.so": "20917d597a48b97deb1bd47646e57d7ce51b42749078e92709a65ecf58bbcef2",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/timezones.cpython-312-x86_64-linux-gnu.so": "8876dfa5b32644a69774a82037cb763fc65db84da6b3e3b663c69580af4a8761",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/tzconversion.cpython-312-x86_64-linux-gnu.so": "88f63c829af733ae8f775162cc64268cc4713d16f9937558bb31fb39575e3d7e",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/vectorized.cpython-312-x86_64-linux-gnu.so": "966a0292231ad738e17cec7b755c0cf3b33a72eca52f144859c75690f2dfc225",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/window/aggregations.cpython-312-x86_64-linux-gnu.so": "227aa9523e61df423b151e3a643f29b1c187257a8502efd9b91584379e634597",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/window/indexers.cpython-312-x86_64-linux-gnu.so": "e01040c7934089cb1ee2abbef51a9d8c2e81bc18fca031c46bbab5b90dac4f5b",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/writers.cpython-312-x86_64-linux-gnu.so": "1fec3d156a5519843f457c731e1b671abdb308934a3ecda76831cee427cd5506",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_azurefs.cpython-312-x86_64-linux-gnu.so": "c389ba0b4a4ef31609206549a8fde71e36bfc01ac1421b6c0550f722edff1be5",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_compute.cpython-312-x86_64-linux-gnu.so": "667f2553f26496a05d1068b98ada9f34095bb13ef597e4717a5aafec64819d85",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_fs.cpython-312-x86_64-linux-gnu.so": "1431dc52fcb206918fbedf3c9956a1e9094aa859009bb8fb46294a9f13cc251b",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_gcsfs.cpython-312-x86_64-linux-gnu.so": "7086fbedaa20fa26e491032a804593c894c0da1c3098c44ae03d29035040cb4b",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_hdfs.cpython-312-x86_64-linux-gnu.so": "9711b9871dff2fc4b388918b61e2acf3beec7cfec0ab6b1e78045424aae65687",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_parquet.cpython-312-x86_64-linux-gnu.so": "aba3709f4356317ca90bdf416cf2613325b3d4c58d41537e1953fce2842c5dfd",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_s3fs.cpython-312-x86_64-linux-gnu.so": "b11630f674c236ff7ba6f129a4c875e0a50af340ad249f41888d15654e6129b3",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/lib.cpython-312-x86_64-linux-gnu.so": "62bf46ed6658e9ecd315be20d291af37313d07e72a895fe10cd561cbf9680260",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libarrow.so.2400": "7873a82e5e4ec0c613b623265bdad17b3121f338075740472c720368e49cec1c",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libarrow_acero.so.2400": "5a0b00204e0c41509f97c2ee5b6fffe186fa4ea0ba13ffc500bed5af127e38ea",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libarrow_compute.so.2400": "6ffcb5d313ca679ae32d7320f6d2fb7671685c8ed7b8ae01577c9e0fe8440fc9",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libarrow_dataset.so.2400": "ebe7b63d70eef559a8dd827ae10a7326845fa7193703b4ac031730449b7c5358",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libarrow_python.so.2400": "61dfa9934d8fbf358db55c3aa82d01e75f679fbbd1c60f02227a5c448253a2a9",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libarrow_substrait.so.2400": "cbec5d578c974d8140371be687be9155b788510bfdbf56fcd59d567f52cd8ac8",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libparquet.so.2400": "fe1157a1c4f2857568a6e63b1b017d0a885f06662a56874088b8e05eb9538328",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy.libs/libgfortran-040039e1-0352e75f.so.5.0.0": "c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy.libs/libquadmath-96973f99-934c22de.so.0.0.0": "6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-68440149.so": "3e739a2435af49d2d938749f316aa338c65f41c9ae6615406e7cf83feb662f46",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/_lib/_ccallback_c.cpython-312-x86_64-linux-gnu.so": "bb8568f6c39621514b106668deec1aeb88e4485169b4b4998f28c296f6c7604d",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_cythonized_array_utils.cpython-312-x86_64-linux-gnu.so": "7b54f264c9e5405ceeaca51151d338e5d089c9a2486f7de15b2f2935ad437115",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_decomp_lu_cython.cpython-312-x86_64-linux-gnu.so": "fb67770a0de7d7dc545929b2ea2cad410300041cf065879f7faefe28f58e5b13",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_decomp_update.cpython-312-x86_64-linux-gnu.so": "f97e14878902296dadc0496748fdd7f20bfa8d36aa6a165e82ba17015058da89",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_fblas.cpython-312-x86_64-linux-gnu.so": "3dd7cedec0c72fd7150537b57391c613f67cc68af34690dabb2ca2acd7fc6c60",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_flapack.cpython-312-x86_64-linux-gnu.so": "518c257415434092cbbe7b492e5ca963fe4ab816706ec5ee16360a4f5ef3dbc6",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_linalg_pythran.cpython-312-x86_64-linux-gnu.so": "c980dfc0fdcc1eafe009f48600ab80b3bf7e49fe34ed15c792f8619b8ab366d9",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_matfuncs_expm.cpython-312-x86_64-linux-gnu.so": "146a28d1ca573c122a7809582e3fcec41972e414be7e6687e34e5b5a841a3a29",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_matfuncs_sqrtm_triu.cpython-312-x86_64-linux-gnu.so": "d72b7ca7d61bd41f9630d1926a5a45906cdc9dc09e439cd88d2327333354d7fd",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_solve_toeplitz.cpython-312-x86_64-linux-gnu.so": "d00eb5f351e3a9102d31f41f3e9757e2dec069e7ec05bd124aead6ba0bdc2c2b",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/cython_blas.cpython-312-x86_64-linux-gnu.so": "3f6546ec4ac15d289bdcdc04f17fcae34790e2bc940cba341aebd1e6e915cd9a",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/cython_lapack.cpython-312-x86_64-linux-gnu.so": "94dabd6fa17f43a3ec32245ee011ac2e946f00be17d19c2d051131b85e2b75a7",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/_csparsetools.cpython-312-x86_64-linux-gnu.so": "f9e456570bdf83f6a4139d476daa24c811e0ab12de3c1d7e2a9656965851987e",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/_sparsetools.cpython-312-x86_64-linux-gnu.so": "1a17c11de0ea4a5da4d4329cbb98a012f073f726e51739fcc8f7557df1a81f79",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_flow.cpython-312-x86_64-linux-gnu.so": "b8d5b2ebd0b5a2132195482eba1bbd4a7580d967b056756306cb97538df2e5da",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_matching.cpython-312-x86_64-linux-gnu.so": "17721af8d45763e607952964f63acad8255b057586f56a4c9f7c243129a87f94",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_min_spanning_tree.cpython-312-x86_64-linux-gnu.so": "3c9f38c015751757025601bdb9c948f292726e22093dfd765460db1f287d1176",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_reordering.cpython-312-x86_64-linux-gnu.so": "a6fcff25c387948897927062fb5a34d103278d3084d431b10017d40122c90541",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_shortest_path.cpython-312-x86_64-linux-gnu.so": "d0c4dfc61cb05d43975acaa0165ff6181d3b99e6ddad94d45aaed72a53f5c76c",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_tools.cpython-312-x86_64-linux-gnu.so": "13c65e7ce1acd22a9ec1bcd0ab91cb402f2c91a9fc10ac0b340e863464b89cf8",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_traversal.cpython-312-x86_64-linux-gnu.so": "b77b0c5025cdc773c3eb619f042992663ea599f45b621bf592fc3b0fe4a8729f",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/linalg/_dsolve/_superlu.cpython-312-x86_64-linux-gnu.so": "110fa0117a967f64ea347166a21e51123eedf283515fdc86f7adac92497a5bef",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/linalg/_eigen/arpack/_arpack.cpython-312-x86_64-linux-gnu.so": "2b79a3163ae234abcd1ebbf26e54130f807b009ca499a65ab3ed9abb2090fdb2",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/linalg/_propack/_cpropack.cpython-312-x86_64-linux-gnu.so": "c317724d4fc2b82591ec07f0d134adad2aec00bff8c223233667b1dcfc31d9de",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/linalg/_propack/_dpropack.cpython-312-x86_64-linux-gnu.so": "d40fa14faab02fe44ea98ebd41ae5a9fd0699f619207be81a1d8fea4f90230d8",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/linalg/_propack/_spropack.cpython-312-x86_64-linux-gnu.so": "4e33431fe11f5c07857a3f5beb60cba0a4bba69fd99dc68611812412aed2a805",
+    "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/linalg/_propack/_zpropack.cpython-312-x86_64-linux-gnu.so": "4d2625a82628249767c7fb94521a4bd0658b5fddfdedd391790ddfd7f6c66e13",
+    "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1": "9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee",
+    "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0": "645478cbe100d1465b9d45f7047bca3965358f4d399937e544f55ac7a924d5a3",
+    "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35": "5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3"
+  },
+  "package_source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
+  "package_version": "0.3.0",
+  "package_wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
+  "point_type": "Native selected point action, projected nonnegative",
+  "probability_type": "Native deciles; declared sorting and nonnegative projection",
+  "protocol": "frn-intermittent-v2",
+  "required": 19783176,
+  "result_id": "intermittent-sporacast030__base__hourly-24",
+  "result_path": "runs/intermittent-sporacast030__base__hourly-24/result.json",
+  "result_sha256": "ab66d545b0b9e0c7ace277df19a6e83dd64b7ced85f51a5fbcb3f798e72b5b47",
+  "runtime": {
+    "basis": [
+      "native fit/update and prediction wall seconds"
+    ],
+    "comparison_scope": "Observed local execution times under concurrent workloads",
+    "components": {
+      "native_fit_update_seconds": 66938.34229863582,
+      "prediction_seconds": 2469.90295241485
+    },
+    "recorded_origin_seconds": 69408.24525105067,
+    "scope": "Sum of native fit/update and separately measured issuance; final scoring excluded"
+  },
+  "saved_forecast_pins": {
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-20-receipt.json": "6f8e59f8c318bc99489c86a217b083eb11e7051abac7298e2965b1768a1395e2",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-20.parquet": "39fe7270ddc5afa8d3d4d71fc4833f8784e7814a2ef56beba45f4211bb91b6de",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-21-receipt.json": "4cbc2bdd53261ded4d11d76688de434fcf5905d0467f107beecc0c2e793ba072",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-21.parquet": "94b6287c1f0ea64fd5456c89920d81cc7eba7edfa8271181db21df38ab33b2b5",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-22-receipt.json": "29fe9593067cb7c32389b08b4463e99c524fddd1d6a9cfab06c9c12382384341",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-22.parquet": "2515336f23043849135e542f020e1c4d6e94be65d8257fe838364c4dca1c7cc8",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-23-receipt.json": "4f0cd7676f89438869bb3bee5f56a8f879f077fb5725dd9b2130776488a2c342",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-23.parquet": "73b2faca254eb710e75013c4adba8fb680d6372b56b977bc1982489f58da143f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-24-receipt.json": "fa3558e6c54c277345a599047a2a557e18a55a6eb9bdffbf27d2f053053a60ea",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-24.parquet": "8141f94e27d52e596718cd832948fb7c148f71629442e44db4231e4c0e50f533",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-25-receipt.json": "95d630fab66f7018231fbe5aad5a179db14f9b74a1ea11ee6947ba6a96b431d6",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-25.parquet": "de2fb1735dc9d48ddc676ca9dce5f0b6a04b84762b5df03ae1735d05c1eb94bb",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-26-receipt.json": "0ede9001c60fc07099ad584aa99b5f03805ca2c4b45dc84a090c34e33d10b36c",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-26.parquet": "d824ddb356f97af6bf77a0e243a9d153ed35b426eab09a6646c3792b646374c0",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-27-receipt.json": "ed054f16e311472cf38170746faf1231657b275d63b944f82a1eb53c19107324",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-27.parquet": "52bb83ab5d3dcdadcfe97fdc0385dab521a38559a83148f095a53aeee84bd43f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-28-receipt.json": "5f2d83b2970f9b973bd2b030503ee863a6b36884ad2bee077e02a711f96c3f26",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-28.parquet": "d057997a962f7c0c1764fd50f0856101e11480b3ccbd58db1ff3756b2f20d43c",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-29-receipt.json": "8202349cde646a450d083d57fabf65563d73011d4311c6a13cc579e872491cc1",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-29.parquet": "4946b2fb314a615a771c7ba41957fc77c747b5c97c91aee720bde458b40ce94c",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-30-receipt.json": "2bbc0cebe900498d61a15e050318f97bf6631fcd9a735d9a2db323bb4dbf3bf6",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-30.parquet": "633ea775ebc0ca11279d0a7df414dcad118ad19625010325979dc4ec01c5ad4e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-31-receipt.json": "29f510bf09255712d3c81529e4ab083fe1688a1a3a38991f2c385ca9e7277eee",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-01-31.parquet": "e0b1c65a4960392914eddbcdf05fea7579de48701f5a05839667632e8807e178",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-01-receipt.json": "2639205f4710865969831a5e6a745b5f24fb63d58a4e8420832eb5037a23ad8b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-01.parquet": "5218326d845d79fa305fc934a86dbe1812f33bd1819fb2d172e55199dd9fd6e7",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-02-receipt.json": "67802e99e036d1bd8380faebe1490faf0104f1bb2d67d4c9488f170f2766cc02",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-02.parquet": "66ea9666923d621a969bf14f278e9d0ac67b5e6cb6e0eae4584d06b3378cc052",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-03-receipt.json": "5b285151c61acbf8e40f503d8be0e6a29ffa0fcdeedac770dea0566b3686c71d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-03.parquet": "34faee897d2ccd56c089f481cfbaf9b2baa2704baea20628b2fd222c918ec49b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-04-receipt.json": "41d512a30044749ba9a934e7bc6dfed534b87ddd920841057555e1d3cfa9ab02",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-04.parquet": "88ed1ed44f8a022e82e948fee5d3c7558d7e5e7a6bcf750871382f743c499f3b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-05-receipt.json": "f60223366012f1a7bd3d91979889e203b1abb96e08f2381b61618c7e70f54a5e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-05.parquet": "ca8e43f8c084258868ba7f98b6ca5e17506689a71bf466b24d0f3c75f8735e57",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-06-receipt.json": "9fddb74d5063641c9f61d2de2db59a4fd8dc92fde9687fb247049efefac92d23",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-06.parquet": "a728142f4ccd13eae5f26f1901b15b0905caa68ad95791d26438e1cb61ded226",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-07-receipt.json": "8a49e877b1cda39da75f4121aaf1292089569b69db2f5a6c114084e92ba348a2",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-07.parquet": "cc089df3f4ec2b644d1fada24c720bd813b71fe0b26c04809bbdceb08732726c",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-08-receipt.json": "4584a8a526e02635a68b6cd1bdac6ed62a9b011245f941dcfebfbb3e71355261",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-08.parquet": "59e75d3185e6cac673b8b4802035f7cb0f8d56929f55b5cbacbb007aa938b46b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-09-receipt.json": "00e3a2cd2e0827b70987d3d5fcf0d0765cfaefbb9e4db16a66a18cb0e730574e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-09.parquet": "2bd612ab688a82b4d89f813f0b415f7081c9fe86bb6698b5f2e5179a8f898260",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-10-receipt.json": "12fe0e60407931fbe9256be01c0cfe475eeed857d07df5f3d572b460f45727b6",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-10.parquet": "cf58d11493907ed7a00792d5c8dda8a3142fc244c8667f534b97215cdbcb76f1",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-11-receipt.json": "9e476b4078ccb8e497a1d73029e9f16ed5e7c9403d74a3b46ab766050277a92f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-11.parquet": "6511aa5eff1658d3b5e73729d2f05bbc9cb1d475e2b9e96fa42ec6bf0c357fdb",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-12-receipt.json": "120d6e2b50066788c49ac8964a0fd845ef5f9850f5a2208f9c4dba4f62511d1b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-12.parquet": "52bb2a8833040b004aa4674c75cc5f5efd109c92fade1d3cd0ddb76af8ce8ef0",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-13-receipt.json": "9d6aff9c0aad3696ee8f4054bf96a30e7e1fb3189718a6f78e897fc535abc3a4",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-13.parquet": "02f94ade65f10fce888c22e02f411c8ed610afc059a7ccef20e9d014f23a1b5d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-14-receipt.json": "b1266eb4efa3f1831604976b4bd025070e61a11b968a4aeeb5ef430a4975e3bc",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-14.parquet": "b02f1fc5a00461ececa9e8a34e31b060f50c13e61a26af0728d6ed9dba997ffb",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-15-receipt.json": "011a40ff2ae66bfdc5880e2271106a55a68a91ac9e32c23030b9be667e06406c",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-15.parquet": "a11ddf179e1bab72718f4c93e20a3ef48049ac44d66433231bd2be63af4274db",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-16-receipt.json": "5fcb5c7bf1c0a22b159875b4a88858ac257565f45e9d1f7f5155c8e87fd92f78",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-16.parquet": "8117df10c35d478246f6bbb18eb6ee020ebe56dbfbc8aa9209c431442b4f09ba",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-17-receipt.json": "cb11d918d0dd04daae172b3722adbfd7dea51db07f1d53fdd140c940c3a9ef1d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-17.parquet": "4ea3ec50df8c186b53df7db2cbe37a07d1f67bef0f0811bcb40bcfa84fc35fa5",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-18-receipt.json": "1679c32b43db5f2e2f5241cc414492f96a3dacab135d66255fdedc1b2a6f1df9",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-18.parquet": "077be39e2dfd2507844231bcaedecf1c4ed7f66344d99ff7371520d19759d796",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-19-receipt.json": "e9f284a5a56ccea28bc911bd6cc49891445a0908a37baf425eb802f5591219a3",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-19.parquet": "543c902a38597bc2306d93e8f529595c949122457c575226147dcf828a591731",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-20-receipt.json": "d571f60d3980907ab3e635fda5e227dda91c4259a47d828d38e5a089cd4df697",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-20.parquet": "5f544b50dbe9038d3158dc52477526258218ac15ee3eb3c642bba1e89b7f41cf",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-21-receipt.json": "4fa381a779eacbbe801160b17e563436b4c00769f1ffa27455ed0867f23bba14",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-21.parquet": "41588e605ce8314e442c50f8b7d874062f34e7e4857e4fef08e8592149f18696",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-22-receipt.json": "a955168b6012e7ffc9e11551eb685c8555f5c15eb332d2ed6b73b696faf5c8d4",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-22.parquet": "054f58afa7e17f8800d22ea2a8e086aad2434eb89d16ae48202709e7bcb8062b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-23-receipt.json": "6a3cd9c43c22617c04b7049021a55c5a87313cda8aac349a8bdb0e79e6d0ed23",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-23.parquet": "13a7009a1b34284f50296509d0ab079aa72424872a06e9df44d303a0cb1a6a4e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-24-receipt.json": "44f06644c5d5a540daec596ac4c7d85048d2bf80ae4ef8f1ea9a15b7af873598",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-24.parquet": "680329692ac715ba8d978ac080033e7f1f3bb8a77fe0428981f309c8a010af4b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-25-receipt.json": "8bbd5c6a682074645f10a5766b968a585d9d1d8973633135cef2c806d4b171e9",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-25.parquet": "d0ce19dda7081954175334188acd407c5e963cf752134c48c2db6265cbc191c3",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-26-receipt.json": "46410e72c70aa3ba117e35ce6b6352bca4988ff01b2d5b14f17cd259fb5c1ae5",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-26.parquet": "8acaac7a165d776421d4c286961828ba001c16555ff50685be015fe1b3c74b53",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-27-receipt.json": "56baa78d9fd69afc502a83c1a54701e7428a5c8124e4db3bc9f8795cc4c04c6b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-27.parquet": "60fccce462f8a4b8d903abcca0acd7b03a6536cfe30f6b86979e8efd76c54366",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-28-receipt.json": "fb377b47f2d132ef8f8e3a27a44770bc05fa6a069d5e549c790ad4cf993b5c0d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-02-28.parquet": "c0a6cf32df51597771c9d7d51cd935ef2c1ebb6615700631690f94a6c664d7cd",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-01-receipt.json": "1ec5c37b2e8b69ba489b7fbea2d99cfb95c5b537656fdd12aa895899d2159fed",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-01.parquet": "e5de22fe9d96e2cb508d1d423568ae516791a8bf32de28e12877530da9061673",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-02-receipt.json": "7f615bd74d5a99140bbcccc30ec216d1f3358d3cd466c62558993e8782c3f59c",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-02.parquet": "a2b35f4e095450476cd09bd603119acd81f733663aa9593dafd7432104912909",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-03-receipt.json": "f51dcaef3e7171d24f0fe410ec211b070aac12b8c3a5a6e3235693e88f411b58",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-03.parquet": "a59cd5ad01028dc6dbe6304ef7add181cf10d838d30bd9365e79af8a8d50ecbd",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-04-receipt.json": "e3ba834368509414aeb4e8edbde7d7ee7728a4faa48992d8feeb02aa7e1515a8",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-04.parquet": "94c69055d75f36b5938e6949a0b037cd103aae3897a5d3ed2d79092e930682eb",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-05-receipt.json": "0253696a9c307cfe5820369780f2ccdc37615c54b25a715b9cf5d2162fe26189",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-05.parquet": "860c89ff933e0da2e766a9c4592c84c444fa2a62b8453980596f0742134fefff",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-06-receipt.json": "ade872e3359c603c1ce2d86443bb3392c005b350d2146db248c4cb408fca4105",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-06.parquet": "9073cec433e8a97dffbffbfc9c5a5a9eb3073e6556a5d4af01e8e0577ced8a48",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-07-receipt.json": "c699ddbcae9596ab463761edeb6708c928a36a54be970950a408a23ac3decc42",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-07.parquet": "0a1c44470d7f942b2d131d2964b5e437bde9a8f31aba15be0755190aaec1b533",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-08-receipt.json": "e54704e3f938cc1bfb92536ab2013910a15ae4129a6811109f85371e575999c8",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-08.parquet": "8def05c58ccbd4b3e249ba12b56ac26422710bedbadc8239f3d8b909e607d432",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-09-receipt.json": "e01260bba19062e16b567813ba8e821c7375bde39f99fa8f16eef16e48992656",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-09.parquet": "f81fd4a464d4e0fa2cefbcfdc4c684634ea6af1e8bec10036865dbd6fda1bb26",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-10-receipt.json": "bb837f002cd8448dca7087b725cc19aa1731978e2a738c29f0f7453abaf052a4",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-10.parquet": "b37a9e7119662cfd65d928dc0839828e38e57aadfe5ea81f9f25e5cc2dde5104",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-11-receipt.json": "cd7b67d6410b3b3a2f6dcb1c76c401f223aeaf3aaf0ea1f272e652cb0f109714",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-11.parquet": "4d646fbe4ecb4704cd7947b0a030be25b66128e1588cdaaa5930a162ee2db4f6",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-12-receipt.json": "911c36b67712178127f92317f8a256dd115959f1a3f40e79785a39869f85a917",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-12.parquet": "c6c31a43cafd277a5cdd7bda49911927d8b3b5fd59beb568317cb8d93ecad7d5",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-13-receipt.json": "475e9dd1c4d17fee30f03dbbcc9129476f0b9fa1b4fe333e391a6f410f7cba7b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-13.parquet": "3bbd2c2f860e28d3677ffda4283c27219796d7876b13e9bbb97b960470df0003",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-14-receipt.json": "859f3e968110e175b2ae8c3cf81b612f183fe8bb2c7b8ccf13a6d2589fca167b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-14.parquet": "09244a5ac680f8e1154c970c17ff919c297094d36d76e239b298f69f5ed32586",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-15-receipt.json": "5309c7511a40961a5c76458a497b0ffaf1a4392e82b5cac4d1f5a2e119f2e0a5",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-15.parquet": "3a1f67ca269146ae123a4c4c09eeb57ac0a9e577db04c50947b7589be0e9ac73",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-16-receipt.json": "ce29d9730e3d1fc0f433dc9a533776b0173b0d603caedaccb39852e27d90d711",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-16.parquet": "19e78e9315954115112a28d80b0d503839fae9d77d17faa9dca0355f9c43bd8d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-17-receipt.json": "7d2a858ff78f8ded3e043dbe2b53fe4dd5d4b2a30d02e5efa45f6bbb591831a7",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-17.parquet": "084fa7415220dd8fabf02d91686e4f4bdf9dce31e501f9dcc2dd5a1e20457b1b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-18-receipt.json": "1a1ee9e1ade067e186c4adb0fc9816001503e784490d1d5420973292166da18c",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-18.parquet": "46244cfd2b3730b158b0d0b20839084c55aa655f65f49e5e749998a4a5f38a6b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-19-receipt.json": "4e0f12f8037758ba0b58333cd840fd5b413a898e99cca9d841e568cc74c19c5d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-19.parquet": "6af5f9c9bce5c06dc25fb6c7cdb80a84a282b2b2a387bb1300733296ac2a7d0b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-20-receipt.json": "84812175bdb65abc5384bf0ea2748342cb49fad872ab4e6660783d852fb1e7f4",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-20.parquet": "68c352e8cdfecfe56584ed5958529088263188cb7411c676b9067f5e628f9ee2",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-21-receipt.json": "a3ed267e76898e7c6bc37cf71a0e3abe8476872bd7156d5dd6bc679f29ddc956",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-21.parquet": "61d717eafa8d89999823406eb2542f6fbd2c1deee4ed21db35868f5f27422d5c",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-22-receipt.json": "6485c3930a3d84708eab7e54411d7a46bceabd22c6f36885919a8349225814f2",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-22.parquet": "62fb79c33e15beb022ba3fa4e00cb97c3ea4493ecfb0534464f911511347db27",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-23-receipt.json": "3b8e8966c3f54696d326e13a73213ec84778d824d611f22f099bc00aa8d43f9c",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-23.parquet": "845a9c4e3a033b31e413263b3ebd57550cde2b41d3087d7038adbe13be5ba4b4",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-24-receipt.json": "4e63dd32fa0028ad902abcb98b069b0b088c10ccceadb16d04a802f6f1d8e98d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-24.parquet": "e8ab2366d4b191fb73180ea4b4b383a84f6a6610f39f6314438cb2dcd89a55f4",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-25-receipt.json": "ebafb715813763bb47c5b0aa5318aabef1c9f36cba0f05646dee7a77d49c9539",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-25.parquet": "ee26e3d17a85cc5fc7bcc0e49abba6f1116c019b2062eeca22db8590788abfc8",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-26-receipt.json": "88db0ca90c5181545af3e3a75e289c8c54d5a0e405c13c52d51cc2ca78c11ed3",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-26.parquet": "0d3707d02ecce5ef8590933497e05ce446988de9c80f0c6bb2e69e493bac1eae",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-27-receipt.json": "8c69df8fad2fd5751bc1ed787344a2efac54890f5439d283754fd05e20d62400",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-27.parquet": "765e54799a70d59502e07de2c2b438a67dcbb04403553ce526cf321e76c1e3bc",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-28-receipt.json": "7c69c974df16e23c800555762e967084ee57beb982a4d80e77a1bf85030d9e98",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-28.parquet": "eb6aeb94b830a2de7dedf2d31a57e93d4ed600956e2af1424ec64dcac1587227",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-29-receipt.json": "c6a02e9b189521bd61825dd8a7a8984b17d4d2436865069888dd4eb599474368",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-29.parquet": "00ccb4922e8352553227348fe94c08c2fe9efbc67daa6b9233652f54f3b1ffd7",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-30-receipt.json": "07e1c66243f2a7303f34d10bcbf8b9336affc7dba51677128d38f672791fca68",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-30.parquet": "cc280ea1f5faf3f328b16c909e93cce051bbb106cc001690e7cb6326e659dc6e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-31-receipt.json": "028fa2f8de7554783ca92ec9387414132e824c4ec481c601b2934a77816f4bd5",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-03-31.parquet": "82b32cdb9343420fe4949216901adf98ec311ba6aabb1e2b80e526bf79d9d769",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-01-receipt.json": "a4b714c115824bf8151580250bcafef211e9015c70c9528bc00dad517b2cbb78",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-01.parquet": "b4335e77bad1be24d02748cec1bb6e0bc85fa68dbcdfb33f6f580ed0f6671fe8",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-02-receipt.json": "cb486a85b5df8fd0d792e1be8348f8187316294205229d8b53078524b09748b4",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-02.parquet": "83c8104f4104e04680990f554ce40b7d65c41fbbffd105a1003cfa58dc32a561",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-03-receipt.json": "4fbae59cb2fa04d236b8233483eaa062440e097b04d1bf2418c464473443ba8b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-03.parquet": "c17b54da4b7daec6144edc1100822b1d65d4210ad7a310cf347cf3cb106d79b3",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-04-receipt.json": "f5c28e62b6658428b51e8d7292816fa05b6d8c972a770460be2f81c8dee690ae",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-04.parquet": "11fc2695cdee5ce98b813035148cca6abb897ede070c2176e7fa362ed46dbdcd",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-05-receipt.json": "b72a5348ac22dd4cafc8d6c8c5be0c13ceb8a67c528efaa54136f20d7d8e2149",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-05.parquet": "08520885c294bc764a1fc7a0e4aa93c30559639b4d671663f0c7ae100d2a559a",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-06-receipt.json": "bd22bf1959f64e244ab52b60d24b0afcc7d6389a42e3f7e87dbe77f158cbd513",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-06.parquet": "dce9a73e6d4ec69229b8d7aa6918fb671fccbb3bd0a80fc2f4651b3bef7b591f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-07-receipt.json": "4509b496c546341b8e06d9590a4cbe7c379bd4e2b3b20a8f3a0337ac59d97bae",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-07.parquet": "b8459d2fea47a22d426fa40b20a75cd6922c1f01d055aaba40bffc5a7089c440",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-08-receipt.json": "acbd6e06120aa6b981b2b22bdfac5ece4c363e6fbe986ca277dc1500d1f21c95",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-08.parquet": "157a091573c594a8218ad5349429c439616551621bf76e9510acd3362b540a21",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-09-receipt.json": "752372bd1f389c872a87508ed871de1987f6a51550b9272d223c73ca01e27e07",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-09.parquet": "d33a36c4bd48a22d32010ba47e66239eebb8938198ba99fb2edf1d5253211929",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-10-receipt.json": "0ba6b6e5f70375350f09fe49fa59c8e0a1e7ca59af80f123b8b03b2715df2f49",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-10.parquet": "436901accd8f8a47de7367c604cb7183d9967c32ab51b2b0a789d8f1d106a8b7",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-11-receipt.json": "fdc7a6c924cbc3edd1e13884c454570a9cfbb2e87c6aaa52368d33eb3658dfeb",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-11.parquet": "02da3f99ac41435effb5d6ebbedae3f0f5406752d102a7cde49805e29b0d42cb",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-12-receipt.json": "76de2512dea618420b46bb266f198461134ffa92ad4e72e065ae6d084acb0ded",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-12.parquet": "6d1d1d428517613c5e6de938881b66d38f412dab6ec1b32bd46733dcb6cc88da",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-13-receipt.json": "ebb5cf8f1675109f87e61a74c2dbdc9b4c6090ee98a2e913c8cc770509e4d641",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-13.parquet": "3a8bd489b602623013d5f3e03ceb69ff98507b07f81e8e10a6e82bea3f148e71",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-14-receipt.json": "c32ec52437e824d42173aec56e5655238646b5dd545fe935f1998f27dcdb66c5",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-14.parquet": "c647e0a142196131015dccc5e9a4241e780d907e23266bb528bd24336f6db326",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-15-receipt.json": "b93d433cac204fba5fbd0353ac9b5df4b50b71665fc837a853a28ac024ed1e49",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-15.parquet": "a4af09af34fba4b7c905eedfaadcf288dfdb8acf2112c3349e24273fd2603543",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-16-receipt.json": "83754833341f07a085020bae5e9bbe720ddb467937713dacf43a7d226541ea49",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-16.parquet": "71b05ffa3e49b749f0df80d599e97d3ac68050f2681a39f0745d0cd6460a6fde",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-17-receipt.json": "30465c78aca912fc02110034f3b71c07e718d5cd9b96bf404d0a0a06a4e4d842",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-17.parquet": "a45ddfd53d1add8a779eee2c3b2787d168c35044ad1e643a45d36ee31b1d7e1f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-18-receipt.json": "e7058a1fbefbb0d95b07c89ac995918b7a5bd056e9d5a261ccfb77ecb148bafe",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-18.parquet": "3eca1fefe95ee9a5ed3108a481f9efce3085bb919b09139f58e1480288486ac3",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-19-receipt.json": "70015303b5a5b4dbbf9405bdaaf374a5e081cd77407937ae6a25ae10ac2a972b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-19.parquet": "e352c611a351b550e501fd22e47ad255b507a5277c2c79aa4f69fdc6349793cf",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-20-receipt.json": "542ef942da106cf1424713d7fb9e302599395fbb3eef35b0e4b7f18aca079cf2",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-20.parquet": "8e4605fe80ebd0459a89cb0bf184a9e7070bc725ab41a96c39c5fc232b2a858b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-21-receipt.json": "7715c07dba32cd155a1bfdab9b515f734c22213e141a7ef065e11dd8c95cf965",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-21.parquet": "65dae97ef663160698c30dc42cce417d2dcafab96336612f0a9a29834fb90f18",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-22-receipt.json": "a1426732982d39e62de2aaf51c6d3695e58c10d7e6eccaf9e25d67203e460bb4",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-22.parquet": "5b96e3ed380350b471a5705259ff1a76bfcbc4ffaaf83946d2d1016c6ac8c08a",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-23-receipt.json": "30d0400d6ece81bf6c466ca3d967bb0de7f7d20fb4e7a879e9cf22bac475198a",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-23.parquet": "07c81f693fea8ae6038d7f58ec5d9982789602ff9d9abb3458678ff8b4b979c4",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-24-receipt.json": "057344d9d86de8c7dd3f98d57c98d2c8f2689693e32dba140ac12fe992c146ba",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-24.parquet": "de024c0f6a25761b22b18e0b3282fc77152c3680ccf18c4ca1eb720acc7330c5",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-25-receipt.json": "6bd145c803b595a378369c92f5c26048fac27adeefcabaf1426cecc9e9a9c1ec",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-25.parquet": "e0408c4ec5ccab0e188648511fa150cebec0b8d3c061664130dd3c48eb87a09e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-26-receipt.json": "11d3554ffbef02003d4dd9aefa6f83f5bd6253b62c07927771f2d249c4d081c7",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-26.parquet": "83c71095c3e39ba47cfc2ab06172c4bcaab1e80703358c6d9a6db4ce86b736b7",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-27-receipt.json": "736e74c829948a9fc16e14aabdb4435e9f0a2fdae64b8429462497bfc9a881d6",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-27.parquet": "8f780d9fe4ab645bdf7d0de1e706f34394bc2a13df418e983f77a40f0adcec0f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-28-receipt.json": "88a12393186a2969235c6c38d75476d7276ab6034a0066d9cbdf834736739519",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-28.parquet": "03bff45083f56888f7d2e3aaad69c2d7c8196c21cdef51a3edc190cd2c986aca",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-29-receipt.json": "01705577c9f42cab5390783419fe8186328c0520cc76ad0bbf67e7eb1b522248",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-29.parquet": "4b93220b48a38fd319b5672d09f3d318cad9f5fb02b355ee9fdf07864a567252",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-30-receipt.json": "5bfe283a493e8ac558b8b3d47121a5f236b80b8a8ceae37fa669c5ccc507a2d1",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-04-30.parquet": "328ea9e12b526086605c39a206eb8332283790405ac846ccac2d3a04de50500b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-01-receipt.json": "fce5b194821ba5bf62ce262c1f88e3ad46a24f34b0bbadae5911bd5f586a157b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-01.parquet": "8acbd21e8033f8ec573d6b44bdc509a9def6fddc7a129229e9a3062c9d6f914e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-02-receipt.json": "8423ce06e384aee1d0a6662b2e4940dc8cda5b254b5d1d235c50be83e561a8b5",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-02.parquet": "27db3c087e5a6ef9b3034c81ed39ad91f4e30bef8ac98dd6b675a85fde95b1a6",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-03-receipt.json": "4af14ee5412b6a4276d8f5597e5d0171d1944001e026c03af91ba08c72622f2b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-03.parquet": "6d0aaf2f476a840c44dfbc4cc5a755bacededfe8d1d79842a0daef7954c94a6a",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-04-receipt.json": "7a98a69d1ce813c8c4ef4e5cc0d4e6d19fc80f91168376b2bce6fac998211204",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-04.parquet": "674cd64c9f1372b291312680072357dfe31131e6e88111135ce71bb9fd265354",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-05-receipt.json": "2967c632fb49bebcbf8dc1ae1ef79f575aa5278544e3f146ca15853ed386d71f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-05.parquet": "2d0d7ca8b2862261e9add009dd0227146ce89560968417278e31df8210fc32c3",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-06-receipt.json": "fa9d38b8d80ccd77fabbae0482116f5cd6c5671b713dd11562751e587551a30e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-06.parquet": "f4d0ffcd4ed726cc96f25296665eb857822b5a2c7792cad43c9f2ad2c8c56e70",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-07-receipt.json": "1edf2441e8c2fdd685c2c72ad8a00283a9f79a7af9bb8a42cc4f12767dbe32de",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-07.parquet": "a0c8446a15f1eea532f797c31d1d54718307fea3a5ec0899f40c6b5a1e9c5ca4",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-08-receipt.json": "925ac0de991b2389f7d05b4b7a9fd5a21aad88fb9b5ac87a2a1c234512459159",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-08.parquet": "43797a2ba4603cc36feed430ef4c88c76f5f033f74781d421a1154a633c8ae6c",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-09-receipt.json": "e315cc9abc091ec62a4bff016bb729e138ce25310f724c07cf96866ccc307fe5",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-09.parquet": "4898e4125e011029dddf5fe37d46173abc5cbb8652f7a3333ce8eb8b41d090e3",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-10-receipt.json": "d8de778b6f5a425a10ee3b7e159e0512fb25ff27b659cc73f9b5996c595c37d3",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-10.parquet": "aa66d6bf984fbe32cb4bb935173442674a31a7a42e2a98e444a89b726dd76ff0",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-11-receipt.json": "c7bf4b97e3d9d3a133b61ff74851144da079d864103981a3ba04753ac0740ec1",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-11.parquet": "b7cb3028541b2bc3e32d5fa2faee2980f826ca008e52da0ab1527d4cd7e1b6df",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-12-receipt.json": "e7c23abb66e273f4d03a8bab2c4c223ae4c767b6d5fee598f78d27a935d03364",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-12.parquet": "66b903eea8065b1fe4cb341a9123f79a7b0b4cd6cca53a576aae7fbb265e1954",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-13-receipt.json": "3f465408456db8404cbc60a63df487c968e97850bd53c7c494eededbed723680",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-13.parquet": "eaabb9497da4aae48465b8ea0506c4452151bd2c986c2b0e9c15afae2e2a324e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-14-receipt.json": "bc3900c197911be1d4c0e7f1a8c444b2cac97a2bc77234b5448643e5d1e0e754",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-14.parquet": "a8ed24d159cd3c203c5428e37a0df6aa37881ad1cff70242afa44985adffdb28",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-15-receipt.json": "556c6bc52e8f8dc1a5d39beb692588815f8de1ec699b7ee2e6058aa0cec19e44",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-15.parquet": "232683bd986127e7fd878c39de145f04ec0a01ab5405d00aee995b29f42c0530",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-16-receipt.json": "d8fa5e8db26559f5499ac8a0b57e9f05045540661c705603fb3d46899e4044f6",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-16.parquet": "d189362643ebd2f2a678d85333ab1aa0475681b07a0d6bdcf4d9a73197b9c3af",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-17-receipt.json": "88f63f8a922aa3b608af048cf71d2eb3494d86b8b4cc2adc0c4699708e4dca74",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-17.parquet": "a0c890d13ca1f07bb5e52208fcfc789b12a67c1944dea55b293cf14008f3023e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-18-receipt.json": "9f2ccdacf7b755ac303057f942292e00a9223047b9413b25aeee7affefa48484",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-18.parquet": "8ee310d81891d2805ecea7edc9b8585484f8e61a46c02f56b18a7f2cb91a27f8",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-19-receipt.json": "7709d3e6452b5d73f9688fcd83ef2f337a19afda44ac5a861d430279e82ebcca",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-19.parquet": "7943bf016c96d31e38fa815120875b61f67bee064d44c3bc383ae9750bfc96c7",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-20-receipt.json": "57590af5c2f13320bbaca8e7fa7f13f05127ba63aa0a5304bf85cd1f038c7a93",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-20.parquet": "cec5f3113e4a8fd7d0411198bbb846a21f92bee6c8ff9a2c04d96b08a0ff0a41",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-21-receipt.json": "674b9c68ca8dc7d867172382376e76e24fc02c41538dbecc2ef792472b594eb1",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-21.parquet": "15344bc4c9a57438c4e2ef7c2b13104cc2d2bb95d4760609e9ef8431242e917a",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-22-receipt.json": "6da1d8ac195d31034a6f9647d38b034aac537fc37f4dc1cc1217948ee23c281b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-22.parquet": "8813a22a5fe9ffe26a863fd07fb87645d171371a1db0da09959c9e6f74dbe5ef",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-23-receipt.json": "daf915c582aa43b71c6d8bffea66e67520bf8545380b25cdb9105682b9641f83",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-23.parquet": "9626491df3cb2a18b94aaaac6179d8dd223cbca92a06c486eb52264cf8185cd1",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-24-receipt.json": "1eae856b0a492e7529068cfd6c199d08556bb5c4ceccbc6ef372acd29578f4de",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-24.parquet": "648b41f85b77d5801457645653f853ccefdfbe4353aeae21d14f26f4c579a908",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-25-receipt.json": "20fe590c5b1eca98ecb5e9e4aa1c622d4b839e1a9025b101cba9038ecaef60dd",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-25.parquet": "265cd4c4796e845eb7432c6e537e7164eca6a4231b0d315c36a14c3e66eb27da",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-26-receipt.json": "220916bca3d643dd13354e476d78c3272a15f21160253efb495cbcc46bd16df0",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-26.parquet": "dbf638474fc5f925e7edbbc600b57d55986311e330bc922aa8109fa7ef9c3605",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-27-receipt.json": "0efa275c5af6a7dbf46afba583ee12f9c8acdfffb579cf41032bb7c05a01da4a",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-27.parquet": "5745d1cbe27459e6a556112f3e05c3792cb82eb577f5f496deb9d44eae3fde0e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-28-receipt.json": "57b5b3538d9f5b2b0b4b322c45b4fe7613bf87f7904f660b67510f0654c782c7",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-28.parquet": "390f64fabcc2157ddc7b20800ef713274c3384e19888186c05cb2edd186325b8",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-29-receipt.json": "78642c3b6885311e60fcd77fd427ee05210fb75051e5b0f83e0b378555e294d8",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-29.parquet": "edb3f1b17dd77f19adb0bce143e1097108ba6e4bd802ac3c46aff3ece94f1671",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-30-receipt.json": "39465875e490202822d46ee15caff0928b2140d74ac081f4ba431960ceac74b9",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-30.parquet": "a06d098804d84f0e6b2654ff44efbae765636b292be709d74888432eb9a07f7c",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-31-receipt.json": "dd400da2a5ac66bf937886aaab8dc96f0563f95d6c411d597d0f276f410b8feb",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-05-31.parquet": "202bd9c1b6f8ee66e71243dcffc0f39dfc356386ea567404eb4c0b337b1e2ad9",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-01-receipt.json": "2353cfbb9d3ba24929b379891654819f0578670cf64e77169c7fa627a5b198c1",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-01.parquet": "732f1ac0b8ad041a94d9df0b7e0ac342902599dac4d64224235f17503cf96906",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-02-receipt.json": "dedaac79c682545961e6189d5a061c7d76a6a0e3f543eaab6079545c2c5065f0",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-02.parquet": "6d3f5701fb52b71045d2e5ebaafca4bd9cb95baa775f6192322ced061bde2b14",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-03-receipt.json": "8df0bada9e5ebd995d904e91bd5f6f4186a618c5edd4504cc8913e39e8ec7b4a",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-03.parquet": "018c652922e8e17c946db4785e7ac0192730c0ca0161d13d716207b1f56d58ae",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-04-receipt.json": "36907b9844dec31cb8d9f5f4bec07648e13047c7ce8740a6552ce984ca8d50ec",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-04.parquet": "fc1be21c491c864b2242d8fa204ba0662d5b862445f5172331b74cf491fdbca3",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-05-receipt.json": "aaef08119fb353c3ff04273965ca2ef444e7e822efbaf50814008eb3bc85266d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-05.parquet": "32f59bbd7b35e73bf68c43617d80456f443aace418b716bcd59143591d7f9d5f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-06-receipt.json": "04588af60e6ce8c590fb5fef3297cad7a3a2c45cf5319756060030f08f3209c8",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-06.parquet": "5a3ec45cc9f462ace6f8451f92fbdeb81f6685eb28ee41dd0caad9cdf666668e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-07-receipt.json": "f62d926a4ca7c74d6d9e868afaf887410769c7c5218375ca342c984362eea5fc",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-07.parquet": "7ba3a7fa0c0bc921ad19ba983507f22c4cbe6a62364881abd7d331157087078f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-08-receipt.json": "796ae41d90c5a13e5753d0e35b826302fa606d517b48437980978f2ffa0a6bed",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-08.parquet": "2a3a92299c0ae55a6fd55d62a786d2cc5365942f69f529e8a164cf16ec8f3c4c",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-09-receipt.json": "698f550a50d56539a431e2ef4e7fbc3a78733077341136a2771f483b98ef1c99",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-09.parquet": "0a4914a572fafeb15bf8c0980bff08060f33398c247a258bd9e66c62fad33247",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-10-receipt.json": "d6039ed3e32aa8b2db8d42e2f3a661cf8b282ff871fa9b3372605692f6b08a69",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-10.parquet": "c36c8d943f97d475c82b5723c359c7da947f554ecd39553b949f5c63b4a91ee2",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-11-receipt.json": "82f3cdcde8d84eac0455eb2f234c7c13696d5f7c3e95290442b650a95d9f9196",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-11.parquet": "e692119a0c926ff81725b71d1982478b664c793b9afa4ca8ac64e2d6e303db47",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-12-receipt.json": "136e638277c5641dd37ea02a34aa0b9c99a7e475a4e5d76c082a899976ef8fa3",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-12.parquet": "05af408f14372ac755f2e97eef1aa9491bcd58958a59f2fc1e5bfd3250e9c2a7",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-13-receipt.json": "4ff09d982c6c1e8a7c6b9938389fc3c323a075a8ea59ac36432cd6f3fcc76f2b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-13.parquet": "a60951c90f33910eb293cade0281b0afc823003cfdf997c197fcd1055d1b73c8",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-14-receipt.json": "16a2a8da2478e332c53e880d331e93762b7ad4e804cb0ec6c72e667e819c6a72",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-14.parquet": "6434eccfe0dff1c4597b7bd23ded2f48de66c35395507aa3b7ac05d55f6c7e14",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-15-receipt.json": "5765826656db08c34b83ddaac688c9b847697dd6b38d5807968399f2ab8d8c12",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-15.parquet": "11098390d39a6d4d5ad768ca36e3835481a8aaf9183a903808850e9eb6fa523d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-16-receipt.json": "52612ece244fd04310232d279ead3c1d261b2fb0fe06af8a2ad8f4dff0967fb9",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-16.parquet": "f8b5f7c0f5f84fc2dff8a242434a3547f465d7fd18090602dc8544bbfcd8d718",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-17-receipt.json": "0fc1221aee927553d24daf99befad9973b46e8f9d8007e61ae54f7f8a136e16a",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-17.parquet": "c5972ce15294530d7563817a29dd974c679bc8ee7cf9a0e1d92d0c59ca3bfde1",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-18-receipt.json": "46d7fb78bc866ba8c50ce07cebf0a11013ec791049ca34e98180d9b00e020822",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-18.parquet": "9c9efb4fd88e8fac476fd64a9a7a07d9ce843b01767029cc9bc300263b2a175d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-19-receipt.json": "9b9ef691c67cbecfe36ac1e47215ea5b92bdf90dc642b2f7e0cfe9685ea44779",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-19.parquet": "0d866ff65640087cedfa9a47c0b23c1e86f27925a3120ab9a10a476af214290e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-20-receipt.json": "eefacf8cc17644d55801856fa9bd68ec3adebc5ae70ee0bfbbc657219f0b03bf",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-20.parquet": "55a9048dee35cb0e52cfd6d1d408c5ec331f9096cff597b00b8d632114847ad0",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-21-receipt.json": "983e7e32f842d48714767becbf854c685bdbbfcbbe4df64cc42e0096052de80e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-21.parquet": "56487426c6cf076e49b910bb20896835ad6ef85b150cec43ffc2c200c9b93e16",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-22-receipt.json": "2223ba2570098558fe29278ef592712517c0a7ea551f8d691c54d625e9627b2e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-22.parquet": "cae0be20bcafd57aa8025ab10fe6016fb6c1f9f0df1ab56ac30a35e3c7357e2f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-23-receipt.json": "8351c8c6a8a41c667b0ff92fc13a70e6884bf81781f4a94df4041e8c4e7887a0",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-23.parquet": "8857fe644d816dd129dfaa4fb766ec162acf99bf1809f66333ec3c07ac01e62d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-24-receipt.json": "3f3ff6d619acdee1ea6132f3705d032ec38e30e7b045c574d517df9d42f1dd90",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-24.parquet": "dff44b01afabb6f8fc082ec4e1e380db5f2eb00a402c6576d8515b5a3b9599f1",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-25-receipt.json": "73251317ea1d53bc5abf646be8b29a6e7ba01cf766aeeac8c9d8129d8f4182a8",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-25.parquet": "bfa1876d548350129ce3d822f430abaeadeae094bdada55d2d04c9cd03d6d695",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-26-receipt.json": "1fb5b378dad6e6edb099d2ecbd8123005f47bce8c3ebd192e61a5e41edd29bcd",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-26.parquet": "446effa6e687332c5cf2c2e93054b6eed990fceb964b0ea99041ab47594a1f7f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-27-receipt.json": "bac394f81b1d6d9e8177f77529fd77e04cd74704c19e9cd1bc477d13c03939dd",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-27.parquet": "bcad0753241e4b41649443969c7b1b1a80cbed5626d355824252311aba8a9dd9",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-28-receipt.json": "05bccc252e2f1b21070f6deff40539b43fbb7ab76aedd353e65757f593b4eed0",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-28.parquet": "07085e2432602765e11a42b6cf14f8e36e6a72ff30961dedb6960ced6fc838f2",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-29-receipt.json": "4f179df2591b9cbdd5375315284b621ffe6808cbe9170ece2fbdc1089e36c90a",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-29.parquet": "4571e529f1758e6bf99950960a47c18491aa3017e62ff6d0fe3790f7ec8fac98",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-30-receipt.json": "913aa4e006a3657a121b279ca0093016bb7efd8bd4e60d900079a3138b3ac739",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-06-30.parquet": "e66b3921517c5ceaae3e7ffaf78ec287ce89dded8961f96479d35ed2114d2858",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-01-receipt.json": "dba55410ab0987da324d115daa3980b9543cc5311445acfc19b74bc242750c16",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-01.parquet": "877948812ccdc1106f7bef6627954e5fb660b96c3a548411dc5bdf509893a765",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-02-receipt.json": "57fb8893a7a86e999fbb886e8fe206f418e7269242f168e6522a1051689eea42",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-02.parquet": "b7c36e11fbc0a91616a345c796b1e306e6907cf2f9b13c9800121f77fd3dc4ba",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-03-receipt.json": "849d072cb2f7679438c7166c04acb65bccbe68ea531dba5e0150277bd0b284dc",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-03.parquet": "a4023c9e71a7c07985bc0f6af062ceca593dfbfaac32f0a69ae6b182a9095d2e",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-04-receipt.json": "b8343243dba30fa8ff52a1a61187d55f8176856056a9ab7d2392b431e8be8875",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-04.parquet": "9d23d9816b71080a4d1ad051024f52a31c6b259b86edd7687438fdc48175402a",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-05-receipt.json": "73343456413a7259e84ee98d6092964844770dd8bce584ffa8cb484461505279",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-05.parquet": "59cc67522ac8d76cc5fed61354681db48788089f9280f04787a05f70f2490c28",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-06-receipt.json": "06d5d92c1b3cd38aee6610d30ad4c674a75740bf5a0cfa8eae979eee924aa697",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-06.parquet": "6de193f4100ffd202abd341d6ab3dc38f5e9ff9ac723416b56a0278abf1976f6",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-07-receipt.json": "ab5823665a8852debcfa59506b7eb2850b22adf90810db5413f585afbf323e2f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-07.parquet": "1bbeeb52ed8f978463f38cf95e198bc6a4ad033b892500fbb6dcea59ddbfb066",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-08-receipt.json": "6b6aa43c0d3401b3a8d73b21a06718f4a7bbe7ccd6cea9145321428c215419d4",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-08.parquet": "7dc69003a31cbb7cc3e3b3cf4d3ab80e9d36214f3eb77babac98f5a722ddbbd7",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-09-receipt.json": "c7067e087f58d76f58e69c85903bb42d5b64b1581d4ff6eb0f599fcb4af854cb",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-09.parquet": "3d674d7b11c2e122393d775a6a97a06bf909f72df2209b64dd47a19940274578",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-10-receipt.json": "529a928734b7f04dca0d2ad1ddd61399e8c6f87b23513a50c712571f0c86d84c",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-10.parquet": "f3ae31ea92032e04a075c30ad9eda3bc5bd2738f4b4febf3ec37d538bfe1e6e9",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-11-receipt.json": "fb38b9c7725aaf6654f3788f33496223d2305255e5ba4a3eb955e1d7fa5557e7",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-11.parquet": "fcd1a7b6a011e65751609f0ad9f43228fc2baff5cda517c2dcda093a01ea48c0",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-12-receipt.json": "241c47d977464da092cfa89e3f2c3ae01cc2c4b49f6468db031ca43079455b3f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-12.parquet": "215ea832938ed5084933e3b9196b40df9d6662549596822f24e1e73c59d80b9f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-13-receipt.json": "dffb067ce0162f481fb99e47933a01649bd0c523c588541ae6bc3e3c0559501d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-13.parquet": "e5b98738e212ad5ddb526cca9a7baf72632559f2950bed5b59c20f3c7e0bed49",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-14-receipt.json": "12e36d4f074ae7b22cf5bb0fe83c9318614fb587c3d68f97948490aa613362ed",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-14.parquet": "4d9923bb830fe78782722df010c1c7cc6af8011200d63065569baa6d4aafb892",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-15-receipt.json": "16ba28013d4acb7033090821c9bb67cb925a8ed738eadceb4642cd52f5c06d8f",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-15.parquet": "a139f37e2ed81c13b8010395becb2f0e3bb888e844f3e5e020a54c9391f9120d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-16-receipt.json": "88a68a079a5d4eda261ab60fe0c4afc7d629672732504e8b4ed8803c36c2f30b",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-16.parquet": "b03d169e9ab650575daf670103184f6b71d8841555af74559da80abaf91cc9c7",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-17-receipt.json": "5988b33dace57d6b01918f7cb92be5b6aa1286e6bbe505afb963dbb6ca5914f8",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-17.parquet": "e151397b464c17aa415fa50b9ad4a7bf98ca59b0c2cdf02f6b795903d9788da7",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-18-receipt.json": "02cd9dd3db9f73941940cd8775bea030714e52e2b62898616d415d333fb39691",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-18.parquet": "a6f1fd99a566b9bfc82f7cba792ada01d6b5a636b59c1bb092be4026744abf50",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-19-receipt.json": "818f18722f4140e29a9eecb699b9471f9680246962e8b3d4562018277d1f798d",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-19.parquet": "0e05a2d54c3049f3b85befcd66e21ee13bdacb6c1b135e637c73fa8d5d3844b3",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-20-receipt.json": "e2a01bb5ed7e8c4dc1b91b120cc1d7541d3e8f300d9fcbe72462070da3643618",
+    "runs/intermittent-sporacast030__base__hourly-24/2025-07-20.parquet": "ca34159848a268309cc70934d9a67cc0d4493d2fa2bec5afc01735d8b2e1e86d"
+  },
+  "scores": {
+    "crps9": 0.04119250293776794,
+    "origins": 182,
+    "rmsse": 0.7166956665739573,
+    "scoreable": 19768080,
+    "series": 4538
+  },
+  "source_pins": {
+    "runs/intermittent-sporacast030__base__hourly-24/program/scripts/run_sporacast_public.py": "d3c15a7d87dcb538961f1dd4127a536ae13eb70307995a026972f9dead7c8221",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/__init__.py": "bb122e29cad6a640c6ad1a9e5db554f8c7232712e9ba0bcddd0bd1991b486164",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/adapters/__init__.py": "7d5613cda39c8277cbe9cbf649f40a7ef0efe27c395f7fb87c803f4f89ed10e7",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/adapters/chronos2.py": "45f9e21a73bc7b77ca778c8feb85f74a958791e06b4a3005a178d48732c72aea",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/adapters/common.py": "9c37d89e9ec2dae4b895106129193cf71983b06bddc8f839085805d81cbd69eb",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/adapters/original_recovery.py": "da9b074fe569f368a3c430c0619620a78fdafccbfc43c9a233dad71ef70bb66c",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/adapters/timesfm3.py": "bc679f464ec15cc9862f7d392511fab7e1c2a14cddcf676b4baa680e59ae63b6",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/adapters/tirex2.py": "60a6284a354c2266b665a7ff71b16dafd5afd622bfb2393b8c7cffcf5b5e3460",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/adapters/toto2.py": "5525993053b0164eae1228e0fb8a61693f616f0f688645cbd1eb612b9c46f3f7",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/cli.py": "e1446c3dfa75cdf234ace9666d2e43e1eb0567a682f338f5c068ca8feb23b633",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/controls.py": "0ce973be08577df834f306adfe4244e00840de95c4073a3055149cfd3907ed64",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/covariates.py": "4f8745e653dfd64331e59f5e31cd0837c286044ef59b812f4caadfed218168f4",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/data.py": "617e0bf6bdc1a5a5556c13ac13c6815fb78af39dd8224d75a43c41d034a621cb",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/gaps.py": "942e299d2b9b932a99680ffc2eefbc3eefab4f2e95111464d780719afcc5389f",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/inputs.py": "d007d0a3679331e1927cf3c6ba88c24548682241cbc508f8f22a469dbc52c07b",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent.py": "7a87fbff391b2f68856102c9ea38f0c6c4389a082c635f3ed8b6a6a0da0d83d4",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_6hour.py": "474569622df3ea6c52c6e9ea9b883c712413157a2f2f961cc4af4fbb90b0ba44",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_6hour_automfles.py": "0fed63e142a5cf49d7088d49b15875097e726742414eca45d097f6794a25de4e",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_6hour_cpu_run.py": "008e1d599110229649cd74514f5f66d28a53c7221c14992d13f16001a9119e00",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_6hour_crossformer.py": "cab9e5ddacc585035a031d8ad7858917d7ffabdf69de2dd24f3b1e9259b2914e",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_6hour_foundation_runner.py": "0e865853460d0bfd073d3cc581008640c34c244cb8eaf809fa0f313d22ba317d",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_6hour_foundations.py": "9a03dabed0db32989895ed86b5d483c7e4ff6317b4f59eb022b0d0373169b213",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_6hour_gpu_barrier.py": "a78984474f7744d69b90cf61820e7ee19ea3916047fd41f70bd40a6fc8fa3e8b",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_6hour_inputs.py": "3bdc034708bd8d5e3d6ed3dd91a027845f68eaf7b0f24daff5f6d1529c981e86",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_6hour_mlforecast.py": "c8f3a69caadb7ae6605a1545f51a5f0e510f00b54a6631ab4f462259490e6e00",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_6hour_neural.py": "52f67a5161aa45641901404460f9a90ff4411ebe24650bc2932c4bf1116b6139",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_6hour_neural_run.py": "ae663a76fba3c0ac12f8629be4764650affc432ca34196ba9b813603e86088cf",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_additions.py": "25c2b4548e2a840f1559a615f7328b5ec57d7ac7f6fce87eb616d9590b15b8a8",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_auto_mlforecast.py": "937102da848cbb87c7cd88e915f085804c5f1371408a7d4d455a73984ddbb0cf",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_auto_neural.py": "6cc16e39df92e7234bd0f4204bff3bb840032dfa07c83cfd09e1c3d820911f8f",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_automfles.py": "31cdb754ecb46fb11bc40a42506a5ce572282557a09d95de48384c321dce78d5",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_ciproto_gpu.py": "3e628c896552b44bbd16bb8de03cd9ce02b43385538e7dc05178785ca400d618",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_completion.py": "4595e8a773aa480a120a0183bfa6ba5b38b2e58082502ca3dc56914ddfaec7bd",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_crossformer.py": "b18228393658c3ef52a7000e4112f2f138bd42039b5306a572ea9f884eb98fd1",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_cuda.py": "b7fe3dbccae34d4edc1cf1be3dfb03efecc3567364ed35e96b9cda840eefbd11",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_dwabi.py": "9ac54872735cc95338117efe46e9dcc4b1fc5ed6ea034e0923976175d95a6e23",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_extension_program.py": "1d1678b8ffdf2665e46c00dd6ebfc544e425a37a2c27672a51d252590eef818d",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_extension_runs.py": "c8edb2a4b24bb0da9eb0892d436306079e76b2e0ec8343ba0dc09f7c4008e82e",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_feature_generation.py": "a3b127428a20c7482ef47fc3aa02e1b9c457f0642ad153fccd6602e6759245e7",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_feature_inputs.py": "3f3f6bb9de8f88e84d153661d376dfda11d59c99bff323e48b498b536aaba8c9",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_feature_plan.py": "f6be985563201d92942078b2c3a497820bdc94c89e8a83d6e509e77903c4590e",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_forecast_features.py": "b1d8c330b45556c1040b9427966f1923d683bcbfc7309509ec99711fd3d8c52f",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_foundations.py": "ede9781d9a902ced7da5c7eac70b974b6313a39c4c5a606edcfd86d7daf2d5a2",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_inputs.py": "29e08f0df692f7d1e51f279e034f94504b2cc54be184bfb168520d2298438e1e",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_mlforecast.py": "e6421da39e18da3973dbf19d2fbf0c9ddbaa3e3620638e474f3aea49b035a9c4",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_nbeats.py": "2080c688ab5ea193fbd1057b537b033982115560ac77d85bd3d79f9519b01d90",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_nhits.py": "a19908dd94463e9bb54d2cf34486d17c8f5ab3b39b643a0588a9abf4561660fe",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_planned_prices.py": "ed00b4eb20abdee5e90d72850141aba73bf0727947c49b598aef5f222dcaa165",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_public_metadata.py": "777811030d6972a0727b926f63117d7cda5a01b4649122d8117e61f703f65db9",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_report.py": "499515f18fd62bf5ebd64cc0bff907ea43802b1dee7607003f714db744bb7d16",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_runs.py": "d960633bc8d0ebe295e6c7e36e89ad433fed24139231462530c5469696e137e6",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_sporacast.py": "897e61a5f5056248eac4ddfbb1fa3d461463c42a8b6b13ebe6e99ec06a9e693b",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_sporacast_features.py": "fcacea10829e469332e9474a7fa15598fa60765eacfd99a700689985a15760cb",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_sporacast_planned.py": "d2dc9af23c0f89ea2dec69c3b4e6161525bde1aea946aa97413df4b502934904",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_targets.py": "344802c1070bed1b18e18d8d12221e9211af9c8259372bdccd325e081e5c9c56",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_toto_multivariate.py": "cde2b421671b86d3036014279623c33705f2ffd43fd7618d34431cb3180b91a1",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_v2.py": "b17767e5bcc2c1a7f1a700a9db35e4decc3a6316a0e919db1131706a9ee4fbb0",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_v2_auto_mlforecast.py": "71806115c363a7e7ad8cf08fbf620c8bc025dcedd31f070ccf99c0b5fce77955",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_v2_auto_neural.py": "c573034da86abf0ef79123decbb747c034beb9f7b765183192ec8d0649d26c61",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_v2_automfles.py": "9a6b2dd9ff4364ef6eb0badc43c950dbc243efce63500775efa02393c3ca8e22",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_v2_automfles_workers.py": "900ed650711a864273a7cd878e810fbd9c92d5ef9a11e118399536a40fd8e55e",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_v2_crossformer.py": "64775217ff511f6d58bfc9a63f17bf71b6b3f2518584755a96f37b69b8da29b7",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_v2_cuda.py": "ec58db1253909c0f29f0638773f05df7f3641897c032461022819cd6695e57e2",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_v2_dwabi.py": "828bbdfa1eaa5fe968dba8765acc7a9f7c25613a69dd0d25ebc7ae02eb05ae1a",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_v2_report.py": "6e2a28cefd4b1db2b359759be9eb73baedad78915836a5a010346d20bd7e6f11",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_v2_runs.py": "cea471e8d5788987b5928e830565b4c6a2221fe21002b88f1e238be047e13c46",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_v2_sporacast.py": "d53ec9da006fac19be6bd66000cdb0d99611db24b14062daf9014872b59b293d",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/intermittent_v2_sporacast_features.py": "0c87aca422c90ec37c97654e0f6d70a540a65a98329af7dff8ccb5f2299a51e7",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/io.py": "f5b1199a1fd3b083e2d9ce539af0e61311c21144ad7d6d1fb587d7a91d6d4ca7",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/original.py": "b5abbb914a3af3ce54edd8d14a6e90a6754f39e2eab1a8751e87194ed1015274",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/protocol.py": "a75cd68ab011c45201dcd9c589e5ffda4f1ac988f45ec1901f288c7a9995d3d3",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/recovery.py": "3b9c4b7da0e98ab12a44321c3a9df4615bbe41ab98cc1be238febdf289f0895e",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/reporting.py": "96ed46597c7c6ffc5dc37f5988fbf49a04709603a3dae54ec9ef6df52c6b1920",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/runner.py": "c8e1691cb1c8d6a5c22ea7be0099cb48cb9b28cfd1d8b706a323e684f68728e3",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/scoring.py": "a4d6ff91a59d1050137fd9aeb5adff29e29460901a2c2cb1abe11b1ad941ee6e",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/sporacast_public_provider.py": "dd8f6413945a7b460baa8cfa7d91bf398e8d35fda329e253adb51d1357cb5f45",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/sporacast_public_run.py": "603743c64cc20670d327378ecbbd0504e941402f0f078010ba7575cd3b5c2185",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/sporacast_release_audit.py": "54d704863227acb311d6f34185dd9469ffc1d3eb6ad1008316297f4dafee6a22",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/sporacast_release_report.py": "82fd1c41b77521db4e8c47ab1acb20d4bfe372ce8fc1eeb2abbd1c1dcb11b3b4",
+    "runs/intermittent-sporacast030__base__hourly-24/program/src/cdb/statistics.py": "39ff82288179af139e80118dcec835d08e40f410274ae468eeaf5b53a00ecf4d"
+  },
+  "specification_sha256": "466bf4b05a0141ef404b30d0c30932f37577713d1b0bfe5fd7fe2e0472ca0752",
+  "status": "verified",
+  "task": "hourly-24",
+  "verification_scope": "All original forecasts, targets, parent-case roots, pinball losses and training-only profile groups",
+  "verifier_sha256": "82fd1c41b77521db4e8c47ab1acb20d4bfe372ce8fc1eeb2abbd1c1dcb11b3b4"
+}

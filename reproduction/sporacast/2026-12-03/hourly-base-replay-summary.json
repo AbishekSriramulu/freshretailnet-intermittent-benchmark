@@ -1,0 +1,78 @@
+{
+  "format": "sporacast-hourly-base-replay-summary-v1",
+  "status": "verified and exact historical forecast parity",
+  "version": "0.3.0",
+  "source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
+  "wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
+  "wheel_url": "https://files.pythonhosted.org/packages/7d/0b/aa03e9904b2b8642641f99a2df1c46ca9b0445e066ef275761fcac2e6584/sporacast-0.3.0-py3-none-any.whl",
+  "protocol": "frn-intermittent-v2",
+  "method": "sporacast-v2-planned",
+  "task": "hourly-24",
+  "configuration": "base",
+  "providers": {},
+  "test_start": "2025-01-20",
+  "test_end": "2025-07-20",
+  "origins": 182,
+  "parents": 4538,
+  "required": 19783176,
+  "scoreable": 19768080,
+  "unknown_targets": 15096,
+  "scores": {
+    "crps9": 0.04119250293776794,
+    "origins": 182,
+    "rmsse": 0.7166956665739573,
+    "scoreable": 19768080,
+    "series": 4538
+  },
+  "point_type": "Native selected point action, projected nonnegative",
+  "probability_type": "Native deciles; declared sorting and nonnegative projection",
+  "history_days": 365,
+  "direct_row_budget": 768000,
+  "external_hpo": false,
+  "dependencies": {
+    "Pygments": "2.21.0",
+    "iniconfig": "2.3.1",
+    "lightgbm": "4.6.0",
+    "numpy": "1.26.4",
+    "packaging": "26.4",
+    "pandas": "2.1.4",
+    "pip": "25.0.1",
+    "pluggy": "1.7.0",
+    "polars": "1.44.1",
+    "polars-runtime-32": "1.44.1",
+    "pyarrow": "24.0.0",
+    "pytest": "9.2.0",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "scipy": "1.15.3",
+    "sporacast": "0.3.0",
+    "tzdata": "2026.6"
+  },
+  "program_manifest_sha256": "40f85008aacf0ce54fbbc17b532c4420510e06250469770a41917fb343c334a3",
+  "result_sha256": "ab66d545b0b9e0c7ace277df19a6e83dd64b7ced85f51a5fbcb3f798e72b5b47",
+  "previous_result_sha256": "658b308e86e0cffb18e06139476184a008bd9073eadcc16a636664a4ffabc8e2",
+  "previous_version": "0.2.0.dev0",
+  "exact_forecast_parity": true,
+  "actual_forecast_values": 197831760,
+  "differing_values": 0,
+  "maximum_absolute_difference": 0.0,
+  "verification": {
+    "path": "https://abisheksriramulu.github.io/freshretailnet-intermittent-benchmark/downloads/intermittent-sporacast030-hourly-base-verification.json",
+    "sha256": "525802daeb5a6b97bf546973c6ad444f5044918950431d029607fe1e333c48d0"
+  },
+  "historical_comparison": {
+    "path": "https://abisheksriramulu.github.io/freshretailnet-intermittent-benchmark/downloads/intermittent-sporacast030-hourly-base-parity.json",
+    "sha256": "12c85be94878fc7f0509d5c96dce3ef884b9a7f4cf10170d9a126ad7d51b2ebf"
+  },
+  "previous_published_snapshot": {
+    "commit": "66b2fb3184b2a6f54b4711ea0ca93d24e67e469e",
+    "leaderboard_sha256": "2d81b05277ffbc405e373281d4177eda1531f3c80dce849eee1e2ec97ef2a183",
+    "scores_csv_sha256": "e56987c206fbd186e442bcbf46906c6aeb28f5ad60a7e434c58ee6ed4b23a005"
+  },
+  "score_reduction_precision": {
+    "maximum_absolute_change_from_previous_published_reduction": 5.551115123125783e-16,
+    "four_decimal_displays_unchanged": true,
+    "scope": "Forecast arrays match exactly. Independent score reduction may differ at floating-point last bits; historical public values remain in the retained row and previous Git revision."
+  },
+  "scope": "Ordinary public fit/update/predict from the same wheel as both measured daily configurations and six-hour base. No package patch or alternate forecaster. Hourly forecast-feature bank remains paused and incomplete."
+}

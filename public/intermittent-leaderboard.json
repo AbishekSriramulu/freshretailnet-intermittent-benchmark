@@ -243,7 +243,7 @@
         {
           "family": "foundation",
           "method": "toto2-multivariate",
-          "name": "Toto 2 \u00b7 historical covariates",
+          "name": "Toto 2 · historical covariates",
           "ranked": false,
           "status": "unscored"
         },
@@ -278,7 +278,7 @@
         {
           "family": "ensemble",
           "method": "dwabi",
-          "name": "DWABI \u00b7 all admitted foundation members",
+          "name": "DWABI · all admitted foundation members",
           "ranked": false,
           "status": "unscored"
         },
@@ -325,7 +325,7 @@
         {
           "family": "foundation",
           "method": "toto2-multivariate",
-          "name": "Toto 2 \u00b7 historical covariates",
+          "name": "Toto 2 · historical covariates",
           "ranked": false,
           "status": "unscored"
         },
@@ -360,21 +360,21 @@
         {
           "family": "non-foundation",
           "method": "auto-lgbm-direct",
-          "name": "AutoMLForecast LightGBM \u00b7 direct",
+          "name": "AutoMLForecast LightGBM · direct",
           "ranked": true,
           "status": "complete-verified"
         },
         {
           "family": "non-foundation",
           "method": "auto-lgbm-recursive",
-          "name": "AutoMLForecast LightGBM \u00b7 recursive",
+          "name": "AutoMLForecast LightGBM · recursive",
           "ranked": true,
           "status": "complete-verified"
         },
         {
           "family": "non-foundation",
           "method": "auto-lgbm-rectify",
-          "name": "AutoMLForecast LightGBM \u00b7 Rectify",
+          "name": "AutoMLForecast LightGBM · Rectify",
           "ranked": true,
           "status": "complete-verified"
         },
@@ -416,7 +416,7 @@
         {
           "family": "ensemble",
           "method": "dwabi",
-          "name": "DWABI \u00b7 all admitted foundation members",
+          "name": "DWABI · all admitted foundation members",
           "ranked": false,
           "status": "unscored"
         },
@@ -553,7 +553,7 @@
     },
     {
       "method": "toto2-multivariate",
-      "name": "Toto 2 \u00b7 historical covariates"
+      "name": "Toto 2 · historical covariates"
     },
     {
       "method": "t0-gamma",
@@ -572,7 +572,7 @@
       "name": "CIProto"
     }
   ],
-  "generated_utc": "2026-12-03T09:28:56.776417+00:00",
+  "generated_utc": "2026-12-03T10:30:34.354578+00:00",
   "participant_extension": {
     "disclosure": "Requested after some benchmark results were visible. CIProto and t0-gamma provide zero-shot point and decile predictors at each issue. Sporacast fits its native heads to actual sales. Pretraining overlap is unverified.",
     "path": "protocols/intermittent-sporacast-feature-extension-v1.json",
@@ -589,7 +589,7 @@
   "population": {
     "core_rule": "Apply January-prefix history and scale rules to those July roster members",
     "eligibility_scope": "Origin activity, scales and available features use causal prefixes conditional on the July universe",
-    "parent_universe": "Official July 14\u201320, 2025 evaluation roster",
+    "parent_universe": "Official July 14–20, 2025 evaluation roster",
     "roster_end": "2025-07-20",
     "roster_start": "2025-07-14"
   },
@@ -1339,7 +1339,7 @@
         }
       },
       "method": "auto-lgbm-direct",
-      "name": "AutoMLForecast LightGBM \u00b7 direct",
+      "name": "AutoMLForecast LightGBM · direct",
       "native_context_days": null,
       "point_type": "Native LightGBM L2 conditional mean action, projected nonnegative.",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -2702,7 +2702,7 @@
         }
       },
       "method": "auto-lgbm-direct",
-      "name": "AutoMLForecast LightGBM \u00b7 direct",
+      "name": "AutoMLForecast LightGBM · direct",
       "native_context_days": null,
       "point_type": "Native LightGBM L2 conditional mean action, projected nonnegative.",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -3285,7 +3285,7 @@
         }
       },
       "method": "auto-lgbm-rectify",
-      "name": "AutoMLForecast LightGBM \u00b7 Rectify",
+      "name": "AutoMLForecast LightGBM · Rectify",
       "native_context_days": null,
       "point_type": "Recursive L2 conditional mean action plus native LightGBM residual L2 conditional mean action, projected nonnegative.",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -4648,7 +4648,7 @@
         }
       },
       "method": "auto-lgbm-rectify",
-      "name": "AutoMLForecast LightGBM \u00b7 Rectify",
+      "name": "AutoMLForecast LightGBM · Rectify",
       "native_context_days": null,
       "point_type": "Recursive L2 conditional mean action plus native LightGBM residual L2 conditional mean action, projected nonnegative.",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -5231,7 +5231,7 @@
         }
       },
       "method": "auto-lgbm-recursive",
-      "name": "AutoMLForecast LightGBM \u00b7 recursive",
+      "name": "AutoMLForecast LightGBM · recursive",
       "native_context_days": null,
       "point_type": "Native LightGBM L2 conditional mean action, projected nonnegative.",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -6594,7 +6594,7 @@
         }
       },
       "method": "auto-lgbm-recursive",
-      "name": "AutoMLForecast LightGBM \u00b7 recursive",
+      "name": "AutoMLForecast LightGBM · recursive",
       "native_context_days": null,
       "point_type": "Native LightGBM L2 conditional mean action, projected nonnegative.",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -35182,7 +35182,7 @@
         "native_kernel_pins": {}
       },
       "method": "dwabi",
-      "name": "DWABI \u00b7 all admitted foundation members",
+      "name": "DWABI · all admitted foundation members",
       "native_context_days": null,
       "point_type": "native combined median",
       "pretraining": "Member pretraining disclosures remain unverified; no clean-overlap guarantee",
@@ -172350,7 +172350,7 @@
         "native_kernel_pins": {}
       },
       "method": "dwabi",
-      "name": "DWABI \u00b7 all admitted foundation members",
+      "name": "DWABI · all admitted foundation members",
       "native_context_days": null,
       "point_type": "native combined median",
       "pretraining": "Member pretraining disclosures remain unverified; no clean-overlap guarantee",
@@ -175730,7 +175730,7 @@
       "campaign": "intermittent-six-month-v4",
       "code_license": "Apache-2.0; supplied source license retained in ref",
       "consumed_inputs": "Sales; future calendar/holidays/assumed discount; historical realized weather/activity/stock and availability; seven pre-2024 hierarchy means using first-validation metadata snapshot",
-      "context_days": 7,
+      "context_days": 365,
       "family": "non-foundation",
       "groups": {
         "all-zero|0-25": {
@@ -175741,7 +175741,7 @@
           "series": 0
         },
         "all-zero|100": {
-          "crps9": 0.02639751111373958,
+          "crps9": 0.02639751111373957,
           "origins": 182,
           "rmsse": 0.40587986426502604,
           "scoreable": 38496,
@@ -175769,7 +175769,7 @@
           "series": 0
         },
         "all-zero|all": {
-          "crps9": 0.02639751111373958,
+          "crps9": 0.02639751111373957,
           "origins": 182,
           "rmsse": 0.40587986426502604,
           "scoreable": 38496,
@@ -175790,14 +175790,14 @@
           "series": 0
         },
         "all|0-25": {
-          "crps9": 0.2040046053123609,
+          "crps9": 0.204004605312361,
           "origins": 182,
           "rmsse": 0.7716089285981249,
           "scoreable": 26208,
           "series": 6
         },
         "all|100": {
-          "crps9": 0.02639751111373958,
+          "crps9": 0.02639751111373957,
           "origins": 182,
           "rmsse": 0.40587986426502604,
           "scoreable": 38496,
@@ -175806,19 +175806,19 @@
         "all|25-50": {
           "crps9": 0.07933065547971936,
           "origins": 182,
-          "rmsse": 0.6587738485640577,
+          "rmsse": 0.6587738485640583,
           "scoreable": 1000128,
           "series": 229
         },
         "all|50-75": {
-          "crps9": 0.0437026340864236,
+          "crps9": 0.043702634086423615,
           "origins": 182,
           "rmsse": 0.6943764142480384,
           "scoreable": 11928480,
           "series": 2736
         },
         "all|75-100": {
-          "crps9": 0.03058706640880482,
+          "crps9": 0.030587066408804816,
           "origins": 182,
           "rmsse": 0.7658453840296544,
           "scoreable": 6774768,
@@ -175827,7 +175827,7 @@
         "all|all": {
           "crps9": 0.04119250293776794,
           "origins": 182,
-          "rmsse": 0.7166956665739568,
+          "rmsse": 0.7166956665739573,
           "scoreable": 19768080,
           "series": 4538
         },
@@ -175846,7 +175846,7 @@
           "series": 0
         },
         "erratic|0-25": {
-          "crps9": 0.2040046053123609,
+          "crps9": 0.204004605312361,
           "origins": 182,
           "rmsse": 0.7716089285981249,
           "scoreable": 26208,
@@ -175881,7 +175881,7 @@
           "series": 0
         },
         "erratic|all": {
-          "crps9": 0.2040046053123609,
+          "crps9": 0.204004605312361,
           "origins": 182,
           "rmsse": 0.7716089285981249,
           "scoreable": 26208,
@@ -175916,30 +175916,30 @@
           "series": 0
         },
         "intermittent|25-50": {
-          "crps9": 0.06420267959577085,
+          "crps9": 0.06420267959577086,
           "origins": 182,
-          "rmsse": 0.6344241094925809,
+          "rmsse": 0.6344241094925811,
           "scoreable": 104832,
           "series": 24
         },
         "intermittent|50-75": {
-          "crps9": 0.040950957084771894,
+          "crps9": 0.040950957084771915,
           "origins": 182,
-          "rmsse": 0.7020601251057341,
+          "rmsse": 0.7020601251057346,
           "scoreable": 9428856,
           "series": 2162
         },
         "intermittent|75-100": {
-          "crps9": 0.02991184470596923,
+          "crps9": 0.02991184470596925,
           "origins": 182,
-          "rmsse": 0.7699765532172305,
+          "rmsse": 0.7699765532172306,
           "scoreable": 6288432,
           "series": 1445
         },
         "intermittent|all": {
-          "crps9": 0.036719713839624836,
+          "crps9": 0.03671971383962483,
           "origins": 182,
-          "rmsse": 0.7286724354635545,
+          "rmsse": 0.7286724354635544,
           "scoreable": 15822120,
           "series": 3631
         },
@@ -175972,28 +175972,28 @@
           "series": 0
         },
         "lumpy|25-50": {
-          "crps9": 0.08110181283809277,
+          "crps9": 0.08110181283809272,
           "origins": 182,
-          "rmsse": 0.6616237946147503,
+          "rmsse": 0.6616237946147498,
           "scoreable": 895296,
           "series": 205
         },
         "lumpy|50-75": {
-          "crps9": 0.05408115372251645,
+          "crps9": 0.054081153722516435,
           "origins": 182,
-          "rmsse": 0.6654138684962988,
+          "rmsse": 0.6654138684962986,
           "scoreable": 2499624,
           "series": 574
         },
         "lumpy|75-100": {
-          "crps9": 0.03935580334828798,
+          "crps9": 0.03935580334828796,
           "origins": 182,
-          "rmsse": 0.7138422618123532,
+          "rmsse": 0.7138422618123533,
           "scoreable": 486336,
           "series": 113
         },
         "lumpy|all": {
-          "crps9": 0.05847451365325854,
+          "crps9": 0.058474513653258564,
           "origins": 182,
           "rmsse": 0.6707076468772991,
           "scoreable": 3881256,
@@ -176128,67 +176128,161 @@
       },
       "id": "intermittent-v2__sporacast-v2-planned__hourly-24",
       "kernel_provenance": {
+        "level": "Published wheel and effective native CPU files pinned",
         "backend": "cpu",
-        "engine": "Supplied Sporacast native CPU API",
-        "level": "Selected effective native CPU library hashes recorded",
+        "engine": "Ordinary public Sporacast fit/update/predict",
         "native_kernel_pins": {
-          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/numpy/core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so": "6a650810a8735cbdb988f74729973740a337645dd1585fef696e73e2dbc65beb",
-          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/_parquet.cpython-312-x86_64-linux-gnu.so": "aba3709f4356317ca90bdf416cf2613325b3d4c58d41537e1953fce2842c5dfd",
-          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/lib.cpython-312-x86_64-linux-gnu.so": "62bf46ed6658e9ecd315be20d291af37313d07e72a895fe10cd561cbf9680260",
-          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/libarrow.so.2400": "7873a82e5e4ec0c613b623265bdad17b3121f338075740472c720368e49cec1c",
-          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/libarrow_compute.so.2400": "6ffcb5d313ca679ae32d7320f6d2fb7671685c8ed7b8ae01577c9e0fe8440fc9",
-          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/libarrow_python.so.2400": "61dfa9934d8fbf358db55c3aa82d01e75f679fbbd1c60f02227a5c448253a2a9",
-          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/pyarrow/libparquet.so.2400": "fe1157a1c4f2857568a6e63b1b017d0a885f06662a56874088b8e05eb9538328",
-          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/intermittent-cpu-20261121/lib/python3.12/site-packages/_polars_runtime_32/_polars_runtime.abi3.so": "e52daa18e69b4b7aed0e98221533eb7c15c33dcac1ab255e6304433d37128492",
-          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/intermittent-cpu-20261121/lib/python3.12/site-packages/coreforecast/_lib.cpython-312-x86_64-linux-gnu.so": "6b5a13b251863f19ddd96be40622e4ab02c65558912c16d7fc6986bab6e6fbdf",
-          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/intermittent-cpu-20261121/lib/python3.12/site-packages/lightgbm/lib/lib_lightgbm.so": "6a12e1a7b13824d14c252d2a4d2e36af467383331a114eb0e7448eecbf02d7b1"
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/_polars_runtime_32/_polars_runtime.abi3.so": "e52daa18e69b4b7aed0e98221533eb7c15c33dcac1ab255e6304433d37128492",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/lightgbm/lib/lib_lightgbm.so": "6a12e1a7b13824d14c252d2a4d2e36af467383331a114eb0e7448eecbf02d7b1",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy.libs/libgfortran-040039e1.so.5.0.0": "14afb3129b1a8b50bc40a3b0820c7f1152ea9bc10121aab152943f7057472886",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy.libs/libquadmath-96973f99.so.0.0.0": "934c22ded0e7d169c4d4678876c96051adf3d94545da962f60b41659b075da3b",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/core/_multiarray_tests.cpython-312-x86_64-linux-gnu.so": "0b2cbb7419ffc2f712987aabaf518a3b1d9de8406093f79dcb1d712a34ab6057",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so": "6a650810a8735cbdb988f74729973740a337645dd1585fef696e73e2dbc65beb",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/fft/_pocketfft_internal.cpython-312-x86_64-linux-gnu.so": "38d22249f351b1d50e9269c596889ffc638639ebc150c1e75fc9f55a0f331ab5",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/linalg/_umath_linalg.cpython-312-x86_64-linux-gnu.so": "8822e772d743d405983f1b9c6b34b704dd297780890dc245454f1081adf50a4c",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_bounded_integers.cpython-312-x86_64-linux-gnu.so": "b39f7e2b4ccfd6904ae60fe1517f6bda8be7835b5bf69d54dec0d693c5e8b793",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_common.cpython-312-x86_64-linux-gnu.so": "abd88ca8f447f22c4f51f226734d34732966bae61edd2aa25f74bfec954bee28",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_generator.cpython-312-x86_64-linux-gnu.so": "5b3ef2ac8b78aa83bc869b70e30e2a70fbd3ab373c5253ed6eba9982a55fd7e2",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_mt19937.cpython-312-x86_64-linux-gnu.so": "3619f7f91b9ee7197c2902c0e197e69b2e5dd45fb11cd22e572e9b0b886514a9",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_pcg64.cpython-312-x86_64-linux-gnu.so": "577c1468f4fb40bb23184343e2c1b645a17d1d493641ea92c052f286dc6eb556",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_philox.cpython-312-x86_64-linux-gnu.so": "2c9b1fe53ef119e3ed2acb73c802cf2996502b0fd51d4926d4047576cea57514",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/_sfc64.cpython-312-x86_64-linux-gnu.so": "5883302ce33afd54db6631adbf5e000297b8eb42c0ec894bbec318b5e6b14268",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/bit_generator.cpython-312-x86_64-linux-gnu.so": "87c5c730887943c603b16c53cf213398336ee410ef46595518093977afd5b0cb",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/numpy/random/mtrand.cpython-312-x86_64-linux-gnu.so": "8d866b4b6107401ab9546044564208e0a5899c3903da09277d1c4875d98bcf0f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/algos.cpython-312-x86_64-linux-gnu.so": "d7da5e63da970eabf479e21d0f34b4e601ef53e5016737e921e4351b0566e4c1",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/arrays.cpython-312-x86_64-linux-gnu.so": "5e51aff8dfc567359aae731f7972c3882b9d1796462ebff6611a248bda70e7e9",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/groupby.cpython-312-x86_64-linux-gnu.so": "d2771c4b4ef46d1fd19621c220d9919fca7357aba00ea6b2030ae1a44a34ef42",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/hashtable.cpython-312-x86_64-linux-gnu.so": "497d898eed0f8ac3a535c74d00664cdbc00ed820e887b14ab99e63e94c1458b8",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/index.cpython-312-x86_64-linux-gnu.so": "495287d67a907e5e1d2b2027770b6e4fdcdb49f95b808f61d1b598632d0e3c2a",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/indexing.cpython-312-x86_64-linux-gnu.so": "c4b6cddbad0d11ebfdf4a642b47cf8fbf1c48e3bba1b36301c1c2d3bd41f0aef",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/internals.cpython-312-x86_64-linux-gnu.so": "8990bf3a56791db3a89b95f77daa82c1d210ccfe0649a30c0fd7b1372add3a66",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/interval.cpython-312-x86_64-linux-gnu.so": "a178df391c897baa0bb1ba0823a9b598e4542a9433f6d17543c8041ced7e4947",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/join.cpython-312-x86_64-linux-gnu.so": "6ef095cc3d7381209d12c8e6655d1b43b630676d78b81aa8ad5c67bf6702a083",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/json.cpython-312-x86_64-linux-gnu.so": "b2a851778d3137937be076c071a0b9fd6c77209b42ca0d4fbf76980208c3b174",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/lib.cpython-312-x86_64-linux-gnu.so": "b8c7d2f3586ba65c6e44ab9b1fa002bdbec6a9a8d89e954ae21bec363f7c7b68",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/missing.cpython-312-x86_64-linux-gnu.so": "0a830f9006b444390b6b65b03967d88e45bf46bd53b335f3e06edf683f1302ff",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/ops.cpython-312-x86_64-linux-gnu.so": "d7f0a8ed0ec5b432028b6b66a6aa9d87bc6213aacebfb067c4fc834d626cda90",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/ops_dispatch.cpython-312-x86_64-linux-gnu.so": "e58433fa1719522379eafd64790459f5e0de3521a91f55fe1d78e7b30111ac69",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/pandas_datetime.cpython-312-x86_64-linux-gnu.so": "466739a6b8bbcdc7800077c4534369116f66efb7bc345fbeb5855613c4db7408",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/pandas_parser.cpython-312-x86_64-linux-gnu.so": "b3188560a37e2e7a6457a5372cbedd08537396799d0c4ef76cb94ba5276e6107",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/parsers.cpython-312-x86_64-linux-gnu.so": "505680fe7f14160b123f3806dffeaa0a077dd51420f658e56abfc509e3a457d2",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/properties.cpython-312-x86_64-linux-gnu.so": "773ded391d1b668f1427d432af7fdb15150c5a0e2a83b758364a089976185fc2",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/reshape.cpython-312-x86_64-linux-gnu.so": "e5d93e66caa508c2f5cf2b03a7960cdb37a9c646aa6dc9b4a93d92da561e0146",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/sparse.cpython-312-x86_64-linux-gnu.so": "a5f2a5cf25efa75904cfcecc7d0206696d9ef0bb32a19988802a4f4fb58e68fe",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/testing.cpython-312-x86_64-linux-gnu.so": "e84e7515eb604a147db36ebadbacd1403657b13d516c3d9992d5b623c631a0df",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslib.cpython-312-x86_64-linux-gnu.so": "c0376867be43a10eff1e86920efa7acd406bd84a9426999f0f602e53f0ba1ed3",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/base.cpython-312-x86_64-linux-gnu.so": "99a28c84df8ae114c0026dcda534d8ca7ded9fe0926164f6c42d53ab23f9b929",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/ccalendar.cpython-312-x86_64-linux-gnu.so": "18fa7c74218e7d869f2536e34253b08a0d629eb08b835aa9bebb1fdfbee74d13",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/conversion.cpython-312-x86_64-linux-gnu.so": "58bc5885f55f277e0dd2c2622ccb2836aa677a04414df12a762f83bd3cff9dd0",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/dtypes.cpython-312-x86_64-linux-gnu.so": "13e82a364a66866ef483cffd1a16c566863b3f3adbba54d58fdb611a5877a29f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/fields.cpython-312-x86_64-linux-gnu.so": "d5130424f994bedfdacf684eaac0c3d1b67140e29c64322920537bc2b8ac009b",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/nattype.cpython-312-x86_64-linux-gnu.so": "bc4722e9f6cf746e09f5397c93e5cc0bec52d6b101c19306862c93d8fd78a371",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/np_datetime.cpython-312-x86_64-linux-gnu.so": "28b2b606e35524d11485a9495872e14e9928aa31f0a3cc6d911acaff0294f61f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/offsets.cpython-312-x86_64-linux-gnu.so": "afabdd0b451dc75ff2b74700e0d999f5ca1e8ed9fbf00551ef9bb5bb3a0cee0f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/parsing.cpython-312-x86_64-linux-gnu.so": "f83c44ca64fa73455bab8664e4544729397c4fc06467922d6d383836ed7dea60",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/period.cpython-312-x86_64-linux-gnu.so": "a4e76588f19800fe6a5bb236931dd48a145ca59fec5acc3f0457c1393c5dd6c1",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/strptime.cpython-312-x86_64-linux-gnu.so": "fe4ed9e0bff78a8f4d21ca0c645bb823295e68b47b749e474da52957bdca001c",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/timedeltas.cpython-312-x86_64-linux-gnu.so": "db59b05a3c95f85b7c37e73273ae739dcdc662367f4fe8606f073a36d9c212a0",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/timestamps.cpython-312-x86_64-linux-gnu.so": "20917d597a48b97deb1bd47646e57d7ce51b42749078e92709a65ecf58bbcef2",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/timezones.cpython-312-x86_64-linux-gnu.so": "8876dfa5b32644a69774a82037cb763fc65db84da6b3e3b663c69580af4a8761",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/tzconversion.cpython-312-x86_64-linux-gnu.so": "88f63c829af733ae8f775162cc64268cc4713d16f9937558bb31fb39575e3d7e",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/tslibs/vectorized.cpython-312-x86_64-linux-gnu.so": "966a0292231ad738e17cec7b755c0cf3b33a72eca52f144859c75690f2dfc225",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/window/aggregations.cpython-312-x86_64-linux-gnu.so": "227aa9523e61df423b151e3a643f29b1c187257a8502efd9b91584379e634597",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/window/indexers.cpython-312-x86_64-linux-gnu.so": "e01040c7934089cb1ee2abbef51a9d8c2e81bc18fca031c46bbab5b90dac4f5b",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pandas/_libs/writers.cpython-312-x86_64-linux-gnu.so": "1fec3d156a5519843f457c731e1b671abdb308934a3ecda76831cee427cd5506",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_azurefs.cpython-312-x86_64-linux-gnu.so": "c389ba0b4a4ef31609206549a8fde71e36bfc01ac1421b6c0550f722edff1be5",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_compute.cpython-312-x86_64-linux-gnu.so": "667f2553f26496a05d1068b98ada9f34095bb13ef597e4717a5aafec64819d85",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_fs.cpython-312-x86_64-linux-gnu.so": "1431dc52fcb206918fbedf3c9956a1e9094aa859009bb8fb46294a9f13cc251b",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_gcsfs.cpython-312-x86_64-linux-gnu.so": "7086fbedaa20fa26e491032a804593c894c0da1c3098c44ae03d29035040cb4b",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_hdfs.cpython-312-x86_64-linux-gnu.so": "9711b9871dff2fc4b388918b61e2acf3beec7cfec0ab6b1e78045424aae65687",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_parquet.cpython-312-x86_64-linux-gnu.so": "aba3709f4356317ca90bdf416cf2613325b3d4c58d41537e1953fce2842c5dfd",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/_s3fs.cpython-312-x86_64-linux-gnu.so": "b11630f674c236ff7ba6f129a4c875e0a50af340ad249f41888d15654e6129b3",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/lib.cpython-312-x86_64-linux-gnu.so": "62bf46ed6658e9ecd315be20d291af37313d07e72a895fe10cd561cbf9680260",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libarrow.so.2400": "7873a82e5e4ec0c613b623265bdad17b3121f338075740472c720368e49cec1c",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libarrow_acero.so.2400": "5a0b00204e0c41509f97c2ee5b6fffe186fa4ea0ba13ffc500bed5af127e38ea",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libarrow_compute.so.2400": "6ffcb5d313ca679ae32d7320f6d2fb7671685c8ed7b8ae01577c9e0fe8440fc9",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libarrow_dataset.so.2400": "ebe7b63d70eef559a8dd827ae10a7326845fa7193703b4ac031730449b7c5358",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libarrow_python.so.2400": "61dfa9934d8fbf358db55c3aa82d01e75f679fbbd1c60f02227a5c448253a2a9",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libarrow_substrait.so.2400": "cbec5d578c974d8140371be687be9155b788510bfdbf56fcd59d567f52cd8ac8",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/pyarrow/libparquet.so.2400": "fe1157a1c4f2857568a6e63b1b017d0a885f06662a56874088b8e05eb9538328",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy.libs/libgfortran-040039e1-0352e75f.so.5.0.0": "c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy.libs/libquadmath-96973f99-934c22de.so.0.0.0": "6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-68440149.so": "3e739a2435af49d2d938749f316aa338c65f41c9ae6615406e7cf83feb662f46",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/_lib/_ccallback_c.cpython-312-x86_64-linux-gnu.so": "bb8568f6c39621514b106668deec1aeb88e4485169b4b4998f28c296f6c7604d",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_cythonized_array_utils.cpython-312-x86_64-linux-gnu.so": "7b54f264c9e5405ceeaca51151d338e5d089c9a2486f7de15b2f2935ad437115",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_decomp_lu_cython.cpython-312-x86_64-linux-gnu.so": "fb67770a0de7d7dc545929b2ea2cad410300041cf065879f7faefe28f58e5b13",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_decomp_update.cpython-312-x86_64-linux-gnu.so": "f97e14878902296dadc0496748fdd7f20bfa8d36aa6a165e82ba17015058da89",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_fblas.cpython-312-x86_64-linux-gnu.so": "3dd7cedec0c72fd7150537b57391c613f67cc68af34690dabb2ca2acd7fc6c60",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_flapack.cpython-312-x86_64-linux-gnu.so": "518c257415434092cbbe7b492e5ca963fe4ab816706ec5ee16360a4f5ef3dbc6",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_linalg_pythran.cpython-312-x86_64-linux-gnu.so": "c980dfc0fdcc1eafe009f48600ab80b3bf7e49fe34ed15c792f8619b8ab366d9",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_matfuncs_expm.cpython-312-x86_64-linux-gnu.so": "146a28d1ca573c122a7809582e3fcec41972e414be7e6687e34e5b5a841a3a29",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_matfuncs_sqrtm_triu.cpython-312-x86_64-linux-gnu.so": "d72b7ca7d61bd41f9630d1926a5a45906cdc9dc09e439cd88d2327333354d7fd",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/_solve_toeplitz.cpython-312-x86_64-linux-gnu.so": "d00eb5f351e3a9102d31f41f3e9757e2dec069e7ec05bd124aead6ba0bdc2c2b",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/cython_blas.cpython-312-x86_64-linux-gnu.so": "3f6546ec4ac15d289bdcdc04f17fcae34790e2bc940cba341aebd1e6e915cd9a",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/linalg/cython_lapack.cpython-312-x86_64-linux-gnu.so": "94dabd6fa17f43a3ec32245ee011ac2e946f00be17d19c2d051131b85e2b75a7",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/_csparsetools.cpython-312-x86_64-linux-gnu.so": "f9e456570bdf83f6a4139d476daa24c811e0ab12de3c1d7e2a9656965851987e",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/_sparsetools.cpython-312-x86_64-linux-gnu.so": "1a17c11de0ea4a5da4d4329cbb98a012f073f726e51739fcc8f7557df1a81f79",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_flow.cpython-312-x86_64-linux-gnu.so": "b8d5b2ebd0b5a2132195482eba1bbd4a7580d967b056756306cb97538df2e5da",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_matching.cpython-312-x86_64-linux-gnu.so": "17721af8d45763e607952964f63acad8255b057586f56a4c9f7c243129a87f94",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_min_spanning_tree.cpython-312-x86_64-linux-gnu.so": "3c9f38c015751757025601bdb9c948f292726e22093dfd765460db1f287d1176",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_reordering.cpython-312-x86_64-linux-gnu.so": "a6fcff25c387948897927062fb5a34d103278d3084d431b10017d40122c90541",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_shortest_path.cpython-312-x86_64-linux-gnu.so": "d0c4dfc61cb05d43975acaa0165ff6181d3b99e6ddad94d45aaed72a53f5c76c",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_tools.cpython-312-x86_64-linux-gnu.so": "13c65e7ce1acd22a9ec1bcd0ab91cb402f2c91a9fc10ac0b340e863464b89cf8",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/csgraph/_traversal.cpython-312-x86_64-linux-gnu.so": "b77b0c5025cdc773c3eb619f042992663ea599f45b621bf592fc3b0fe4a8729f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/linalg/_dsolve/_superlu.cpython-312-x86_64-linux-gnu.so": "110fa0117a967f64ea347166a21e51123eedf283515fdc86f7adac92497a5bef",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/linalg/_eigen/arpack/_arpack.cpython-312-x86_64-linux-gnu.so": "2b79a3163ae234abcd1ebbf26e54130f807b009ca499a65ab3ed9abb2090fdb2",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/linalg/_propack/_cpropack.cpython-312-x86_64-linux-gnu.so": "c317724d4fc2b82591ec07f0d134adad2aec00bff8c223233667b1dcfc31d9de",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/linalg/_propack/_dpropack.cpython-312-x86_64-linux-gnu.so": "d40fa14faab02fe44ea98ebd41ae5a9fd0699f619207be81a1d8fea4f90230d8",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/linalg/_propack/_spropack.cpython-312-x86_64-linux-gnu.so": "4e33431fe11f5c07857a3f5beb60cba0a4bba69fd99dc68611812412aed2a805",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/scipy/sparse/linalg/_propack/_zpropack.cpython-312-x86_64-linux-gnu.so": "4d2625a82628249767c7fb94521a4bd0658b5fddfdedd391790ddfd7f6c66e13",
+          "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1": "9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee",
+          "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0": "645478cbe100d1465b9d45f7047bca3965358f4d399937e544f55ac7a924d5a3",
+          "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35": "5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3"
         }
       },
       "method": "sporacast-v2-planned",
       "name": "Sporacast",
       "native_context_days": 365,
-      "point_type": "Native selected point action; projected nonnegative",
+      "point_type": "Native selected point action, projected nonnegative",
       "pretraining": "None; native fits and selection on allowed FreshRetailNet prefixes only",
-      "probability_type": "Native selected marginal deciles; sorted and projected nonnegative",
+      "probability_type": "Native deciles; declared sorting and nonnegative projection",
       "protocol": "frn-intermittent-v2",
       "protocol_sha256": "091726d636d6cec59242a9c7ff67709bb5aeb0d371a77061e4fb0d4385daf9d5",
-      "receipt": "runs/intermittent-v2__sporacast-v2-planned__hourly-24/result.json",
-      "receipt_sha256": "658b308e86e0cffb18e06139476184a008bd9073eadcc16a636664a4ffabc8e2",
+      "receipt": "runs/intermittent-sporacast030__base__hourly-24/result.json",
+      "receipt_sha256": "ab66d545b0b9e0c7ace277df19a6e83dd64b7ced85f51a5fbcb3f798e72b5b47",
       "required": 19783176,
       "runtime": {
         "basis": [
-          "caller-reported origin runtime"
+          "native fit/update and prediction wall seconds"
         ],
         "comparison_scope": "Observed local execution times under concurrent workloads",
         "components": {
-          "native_fit_seconds": 8473.51366385902,
-          "native_update_seconds": 42326.573460382,
-          "prediction_seconds": 1894.8333315921482
+          "native_fit_update_seconds": 66938.34229863582,
+          "prediction_seconds": 2469.90295241485
         },
-        "recorded_origin_seconds": 52694.92045583317,
-        "scope": "Sum of native fit or updates and separately measured prediction wall time"
+        "recorded_origin_seconds": 69408.24525105067,
+        "scope": "Sum of native fit/update and separately measured issuance; final scoring excluded"
       },
       "runtime_basis": [
-        "caller-reported origin runtime"
+        "native fit/update and prediction wall seconds"
       ],
-      "runtime_seconds": 52694.92045583317,
+      "runtime_seconds": 69408.24525105067,
       "scores": {
         "crps9": 0.04119250293776794,
         "origins": 182,
-        "rmsse": 0.7166956665739568,
+        "rmsse": 0.7166956665739573,
         "scoreable": 19768080,
         "series": 4538
       },
       "sporacast": {
-        "current_release": "https://github.com/AbishekSriramulu/sporacast/releases/tag/v0.3.0",
-        "current_release_replayed": false,
-        "current_source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
+        "repository": "https://github.com/AbishekSriramulu/sporacast",
         "current_version": "0.3.0",
+        "current_release": "https://github.com/AbishekSriramulu/sporacast/releases/tag/v0.3.0",
+        "current_source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
         "current_wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
+        "historical_archive": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/tree/0538eee0740319dd647ac4ebe1d42fb192adba63/reproduction/sporacast/2026-11-21",
         "documentation": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/blob/main/reproduction/sporacast/README.md",
-        "evaluated_source_commit": "1f321d023bc755dd5affd5149616b1033942fe7d",
-        "evaluated_version": "0.2.0.dev0",
-        "evaluated_wheel_sha256": "69b295e52156646fc3e9da7102ef1decf3126fe19850409c6e24a4d8bf33e2b7",
         "frozen_sources": [
           {
             "name": "CIProto",
@@ -176201,15 +176295,59 @@
             "revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d"
           }
         ],
-        "historical_archive": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/tree/0538eee0740319dd647ac4ebe1d42fb192adba63/reproduction/sporacast/2026-11-21",
-        "repository": "https://github.com/AbishekSriramulu/sporacast"
+        "evaluated_version": "0.3.0",
+        "evaluated_source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
+        "evaluated_wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
+        "current_release_replayed": true
       },
       "task": "hourly-24",
       "training_days": 365,
       "unsupported_requested_inputs": [
         "No residual backend supplied; native unsupported candidates remain excluded"
       ],
-      "weights_license": "Local fitted state; no model redistribution"
+      "weights_license": "Local fitted state; no model redistribution",
+      "verification_path": "./downloads/intermittent-sporacast030-hourly-base-verification.json",
+      "verification_sha256": "525802daeb5a6b97bf546973c6ad444f5044918950431d029607fe1e333c48d0",
+      "historical_results": [
+        {
+          "id": "intermittent-v2__sporacast-v2-planned__hourly-24",
+          "receipt": "runs/intermittent-v2__sporacast-v2-planned__hourly-24/result.json",
+          "receipt_sha256": "658b308e86e0cffb18e06139476184a008bd9073eadcc16a636664a4ffabc8e2",
+          "scores": {
+            "crps9": 0.04119250293776794,
+            "origins": 182,
+            "rmsse": 0.7166956665739568,
+            "scoreable": 19768080,
+            "series": 4538
+          },
+          "sporacast": {
+            "current_release": "https://github.com/AbishekSriramulu/sporacast/releases/tag/v0.3.0",
+            "current_release_replayed": false,
+            "current_source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
+            "current_version": "0.3.0",
+            "current_wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
+            "documentation": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/blob/main/reproduction/sporacast/README.md",
+            "evaluated_source_commit": "1f321d023bc755dd5affd5149616b1033942fe7d",
+            "evaluated_version": "0.2.0.dev0",
+            "evaluated_wheel_sha256": "69b295e52156646fc3e9da7102ef1decf3126fe19850409c6e24a4d8bf33e2b7",
+            "frozen_sources": [
+              {
+                "name": "CIProto",
+                "repository": "ContinuousIntelligence/ci-proto",
+                "revision": "ee3031351a151e3f6febf8c62b53e6ea1008bef6"
+              },
+              {
+                "name": "t0-gamma",
+                "repository": "theforecastingcompany/t0-gamma",
+                "revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d"
+              }
+            ],
+            "historical_archive": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/tree/0538eee0740319dd647ac4ebe1d42fb192adba63/reproduction/sporacast/2026-11-21",
+            "repository": "https://github.com/AbishekSriramulu/sporacast"
+          }
+        }
+      ],
+      "result_id": "intermittent-sporacast030__base__hourly-24"
     },
     {
       "backend": "cuda",
@@ -186472,7 +186610,7 @@
         }
       },
       "method": "toto2-multivariate",
-      "name": "Toto 2 \u00b7 historical covariates",
+      "name": "Toto 2 · historical covariates",
       "native_context_days": null,
       "point_type": "native sales-channel median",
       "pretraining": "unverified",
@@ -187836,7 +187974,7 @@
         }
       },
       "method": "toto2-multivariate",
-      "name": "Toto 2 \u00b7 historical covariates",
+      "name": "Toto 2 · historical covariates",
       "native_context_days": null,
       "point_type": "native sales-channel median",
       "pretraining": "unverified",
@@ -190695,7 +190833,7 @@
         }
       },
       "method": "auto-lgbm-direct",
-      "name": "AutoMLForecast LightGBM \u00b7 direct",
+      "name": "AutoMLForecast LightGBM · direct",
       "native_context_days": 7.0,
       "point_type": "Native selected LightGBM point action, projected nonnegative; selected objective retained in selection provenance",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -192064,7 +192202,7 @@
         }
       },
       "method": "auto-lgbm-recursive",
-      "name": "AutoMLForecast LightGBM \u00b7 recursive",
+      "name": "AutoMLForecast LightGBM · recursive",
       "native_context_days": 7.0,
       "point_type": "Native selected LightGBM point action, projected nonnegative; selected objective retained in selection provenance",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -193433,7 +193571,7 @@
         }
       },
       "method": "auto-lgbm-rectify",
-      "name": "AutoMLForecast LightGBM \u00b7 Rectify",
+      "name": "AutoMLForecast LightGBM · Rectify",
       "native_context_days": 7.0,
       "point_type": "Native selected LightGBM point action, projected nonnegative; selected objective retained in selection provenance",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
