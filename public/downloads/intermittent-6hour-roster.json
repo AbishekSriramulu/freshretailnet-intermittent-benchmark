@@ -3,8 +3,8 @@
     "family": "foundation",
     "method": "chronos2",
     "name": "Chronos-2",
-    "ranked": false,
-    "status": "unscored"
+    "ranked": true,
+    "status": "complete-verified"
   },
   {
     "family": "foundation",
