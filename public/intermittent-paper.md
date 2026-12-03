@@ -223,7 +223,7 @@ The protocol was frozen before model scoring (SHA-256 `4a44214fd4528e90fc8450fae
 
 Daily planned discount and holiday/calendar information retain their daily meaning at all four blocks. Historical daily realized weather/activity retain their last-released-day meaning and availability rather than being fabricated as six-hour measurements. Stock annotations summarize the six constituent hours. Numeric static sales-mean encodings are converted from daily to six-hour target units by dividing by four. All covariates obey the same issue-time availability rules before transformation.
 
-The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Eleven participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. Eight participants remain unscored. The public selector presents this extension separately from daily and hourly rankings.
+The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Twelve participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. Seven participants remain unscored. The public selector presents this extension separately from daily and hourly rankings.
 
 | Method | RMSSE | CRPS-9 |
 |---|---:|---:|
@@ -235,6 +235,7 @@ The same applicable 19-method roster includes both Sporacast input configuration
 | Crossformer | 0.687434 | — (point only) |
 | Chronos-2 | 0.705713 | 0.162278 |
 | TimesFM 3 | 0.766268 | 0.205692 |
+| Toto 2 · historical covariates | 0.772917 | 0.173442 |
 | AutoMFLES | 0.801958 | 0.199217 |
 | AutoNBEATSx | 0.814774 | 0.197194 |
 | AutoNHITS | 0.826801 | 0.201613 |
@@ -246,6 +247,8 @@ Crossformer supplies point forecasts and therefore receives only an RMSSE rank. 
 Chronos-2 uses zero-shot released weights, a seven-day context and the native median as its point forecast. Its [verification receipt](./downloads/intermittent-6hour-chronos2-verification.json) covers all original forecasts, labels, scales, case scores and filter groups.
 
 TimesFM 3 uses zero-shot released weights and supplies the native median as its point forecast after the declared quantile sorting and nonnegative projection. Its deciles predict six-hour totals directly. Its [verification receipt](./downloads/intermittent-6hour-timesfm3-verification.json) records supported covariates, source and model revisions, the non-commercial weight license and the complete saved-forecast replay; restricted weights are not redistributed.
+
+Toto 2 uses released zero-shot weights and a seven-day context of sales jointly with historical auxiliary variates. Its supplied API has no future-exogenous conditioning; native normalization may remove constant static channels. The point is the native sales-channel median and the deciles forecast six-hour totals directly. Its [verification receipt](./downloads/intermittent-6hour-toto2-multivariate-verification.json) binds the exact source/checkpoint revisions, input limitations and the complete saved-forecast checks.
 
 AutoMFLES fits 365 days and supplies the native StatsForecast mean for its point prediction, clipped at zero. Native two-window `conformal_distribution` interval endpoints at levels 20/40/60/80 supply the eight off-center deciles. The native mean supplies the central 0.5 value before monotone sorting and nonnegative projection; this center is not a separately estimated median. Its [verification receipt](./downloads/intermittent-6hour-automfles-verification.json) records inputs, pre-test selection, native execution provenance and the full saved-forecast checks.
 

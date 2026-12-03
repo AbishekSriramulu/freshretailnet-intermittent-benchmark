@@ -2,7 +2,7 @@
 
 [Open the leaderboard](https://abisheksriramulu.github.io/freshretailnet-intermittent-benchmark/)
 
-An evolving comparison of foundation and fitted forecasting models on recorded retail sales. The test period is January 20–July 20, 2025: 182 next-day hourly forecast origins and 26 next-week daily origins, with prefix-only eligibility within a 4,538-series core.
+An evolving comparison of foundation and fitted forecasting models on recorded retail sales. The test period is January 20–July 20, 2025: 182 next-day hourly origins, 182 six-hour task origins at the same issue times, and 26 next-week daily origins, with prefix-only eligibility within a 4,538-series core. The six-hour task predicts four consecutive totals for the next 24 hours; its quantiles are generated directly for those totals.
 
 The site reports RMSSE and finite-decile CRPS-9 separately. Intermittency and sparsity filters use only the 84 days before testing. Recorded zeros and stockout sales remain observations. The Original FreshRetailNet-LT protocol is available through the footer.
 

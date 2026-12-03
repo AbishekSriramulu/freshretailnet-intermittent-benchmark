@@ -37,11 +37,11 @@
         },
         "roster": {
           "path": "./downloads/intermittent-6hour-roster.json",
-          "sha256": "9f909a8193f0f08da649dd28db38797ee1058380a0916fe2966bbaf3aa0062e2"
+          "sha256": "ede4a3f454ef9476c9e39dd88af586d1aa099e4abbc4aeaf3176b44150cf7f03"
         },
         "scores": {
           "path": "./downloads/intermittent-6hour-scores.csv",
-          "sha256": "4a460c3d3e228ff8869f1e83f37f67f8928d627544f4a7e8e62110b52267f31e"
+          "sha256": "de13a99fd10f2c4d2edd62726c2fb586341f6b6f5e4585476b49a631eb0a7c5c"
         }
       },
       "expected_per_task": 19,
@@ -242,13 +242,6 @@
         },
         {
           "family": "foundation",
-          "method": "toto2-multivariate",
-          "name": "Toto 2 · historical covariates",
-          "ranked": false,
-          "status": "unscored"
-        },
-        {
-          "family": "foundation",
           "method": "t0-gamma",
           "name": "t0-gamma",
           "ranked": false,
@@ -278,7 +271,7 @@
         {
           "family": "ensemble",
           "method": "dwabi",
-          "name": "DWABI · all admitted foundation members",
+          "name": "DWABI \u00b7 all admitted foundation members",
           "ranked": false,
           "status": "unscored"
         },
@@ -325,9 +318,9 @@
         {
           "family": "foundation",
           "method": "toto2-multivariate",
-          "name": "Toto 2 · historical covariates",
-          "ranked": false,
-          "status": "unscored"
+          "name": "Toto 2 \u00b7 historical covariates",
+          "ranked": true,
+          "status": "complete-verified"
         },
         {
           "family": "non-foundation",
@@ -360,21 +353,21 @@
         {
           "family": "non-foundation",
           "method": "auto-lgbm-direct",
-          "name": "AutoMLForecast LightGBM · direct",
+          "name": "AutoMLForecast LightGBM \u00b7 direct",
           "ranked": true,
           "status": "complete-verified"
         },
         {
           "family": "non-foundation",
           "method": "auto-lgbm-recursive",
-          "name": "AutoMLForecast LightGBM · recursive",
+          "name": "AutoMLForecast LightGBM \u00b7 recursive",
           "ranked": true,
           "status": "complete-verified"
         },
         {
           "family": "non-foundation",
           "method": "auto-lgbm-rectify",
-          "name": "AutoMLForecast LightGBM · Rectify",
+          "name": "AutoMLForecast LightGBM \u00b7 Rectify",
           "ranked": true,
           "status": "complete-verified"
         },
@@ -416,7 +409,7 @@
         {
           "family": "ensemble",
           "method": "dwabi",
-          "name": "DWABI · all admitted foundation members",
+          "name": "DWABI \u00b7 all admitted foundation members",
           "ranked": false,
           "status": "unscored"
         },
@@ -446,7 +439,7 @@
       "selector_available": true,
       "source_clock": "source local date/hour; timezone-naive; no workstation timezone conversion",
       "task": "6hour-4",
-      "verified_results": 11
+      "verified_results": 12
     }
   },
   "foundation_admission": [
@@ -553,7 +546,7 @@
     },
     {
       "method": "toto2-multivariate",
-      "name": "Toto 2 · historical covariates"
+      "name": "Toto 2 \u00b7 historical covariates"
     },
     {
       "method": "t0-gamma",
@@ -572,7 +565,7 @@
       "name": "CIProto"
     }
   ],
-  "generated_utc": "2026-12-03T10:30:34.354578+00:00",
+  "generated_utc": "2026-12-03T17:24:03.677044+00:00",
   "participant_extension": {
     "disclosure": "Requested after some benchmark results were visible. CIProto and t0-gamma provide zero-shot point and decile predictors at each issue. Sporacast fits its native heads to actual sales. Pretraining overlap is unverified.",
     "path": "protocols/intermittent-sporacast-feature-extension-v1.json",
@@ -589,7 +582,7 @@
   "population": {
     "core_rule": "Apply January-prefix history and scale rules to those July roster members",
     "eligibility_scope": "Origin activity, scales and available features use causal prefixes conditional on the July universe",
-    "parent_universe": "Official July 14–20, 2025 evaluation roster",
+    "parent_universe": "Official July 14\u201320, 2025 evaluation roster",
     "roster_end": "2025-07-20",
     "roster_start": "2025-07-14"
   },
@@ -1339,7 +1332,7 @@
         }
       },
       "method": "auto-lgbm-direct",
-      "name": "AutoMLForecast LightGBM · direct",
+      "name": "AutoMLForecast LightGBM \u00b7 direct",
       "native_context_days": null,
       "point_type": "Native LightGBM L2 conditional mean action, projected nonnegative.",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -2702,7 +2695,7 @@
         }
       },
       "method": "auto-lgbm-direct",
-      "name": "AutoMLForecast LightGBM · direct",
+      "name": "AutoMLForecast LightGBM \u00b7 direct",
       "native_context_days": null,
       "point_type": "Native LightGBM L2 conditional mean action, projected nonnegative.",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -3285,7 +3278,7 @@
         }
       },
       "method": "auto-lgbm-rectify",
-      "name": "AutoMLForecast LightGBM · Rectify",
+      "name": "AutoMLForecast LightGBM \u00b7 Rectify",
       "native_context_days": null,
       "point_type": "Recursive L2 conditional mean action plus native LightGBM residual L2 conditional mean action, projected nonnegative.",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -4648,7 +4641,7 @@
         }
       },
       "method": "auto-lgbm-rectify",
-      "name": "AutoMLForecast LightGBM · Rectify",
+      "name": "AutoMLForecast LightGBM \u00b7 Rectify",
       "native_context_days": null,
       "point_type": "Recursive L2 conditional mean action plus native LightGBM residual L2 conditional mean action, projected nonnegative.",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -5231,7 +5224,7 @@
         }
       },
       "method": "auto-lgbm-recursive",
-      "name": "AutoMLForecast LightGBM · recursive",
+      "name": "AutoMLForecast LightGBM \u00b7 recursive",
       "native_context_days": null,
       "point_type": "Native LightGBM L2 conditional mean action, projected nonnegative.",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -6594,7 +6587,7 @@
         }
       },
       "method": "auto-lgbm-recursive",
-      "name": "AutoMLForecast LightGBM · recursive",
+      "name": "AutoMLForecast LightGBM \u00b7 recursive",
       "native_context_days": null,
       "point_type": "Native LightGBM L2 conditional mean action, projected nonnegative.",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -35182,7 +35175,7 @@
         "native_kernel_pins": {}
       },
       "method": "dwabi",
-      "name": "DWABI · all admitted foundation members",
+      "name": "DWABI \u00b7 all admitted foundation members",
       "native_context_days": null,
       "point_type": "native combined median",
       "pretraining": "Member pretraining disclosures remain unverified; no clean-overlap guarantee",
@@ -172350,7 +172343,7 @@
         "native_kernel_pins": {}
       },
       "method": "dwabi",
-      "name": "DWABI · all admitted foundation members",
+      "name": "DWABI \u00b7 all admitted foundation members",
       "native_context_days": null,
       "point_type": "native combined median",
       "pretraining": "Member pretraining disclosures remain unverified; no clean-overlap guarantee",
@@ -176126,11 +176119,50 @@
           "series": 0
         }
       },
+      "historical_results": [
+        {
+          "id": "intermittent-v2__sporacast-v2-planned__hourly-24",
+          "receipt": "runs/intermittent-v2__sporacast-v2-planned__hourly-24/result.json",
+          "receipt_sha256": "658b308e86e0cffb18e06139476184a008bd9073eadcc16a636664a4ffabc8e2",
+          "scores": {
+            "crps9": 0.04119250293776794,
+            "origins": 182,
+            "rmsse": 0.7166956665739568,
+            "scoreable": 19768080,
+            "series": 4538
+          },
+          "sporacast": {
+            "current_release": "https://github.com/AbishekSriramulu/sporacast/releases/tag/v0.3.0",
+            "current_release_replayed": false,
+            "current_source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
+            "current_version": "0.3.0",
+            "current_wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
+            "documentation": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/blob/main/reproduction/sporacast/README.md",
+            "evaluated_source_commit": "1f321d023bc755dd5affd5149616b1033942fe7d",
+            "evaluated_version": "0.2.0.dev0",
+            "evaluated_wheel_sha256": "69b295e52156646fc3e9da7102ef1decf3126fe19850409c6e24a4d8bf33e2b7",
+            "frozen_sources": [
+              {
+                "name": "CIProto",
+                "repository": "ContinuousIntelligence/ci-proto",
+                "revision": "ee3031351a151e3f6febf8c62b53e6ea1008bef6"
+              },
+              {
+                "name": "t0-gamma",
+                "repository": "theforecastingcompany/t0-gamma",
+                "revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d"
+              }
+            ],
+            "historical_archive": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/tree/0538eee0740319dd647ac4ebe1d42fb192adba63/reproduction/sporacast/2026-11-21",
+            "repository": "https://github.com/AbishekSriramulu/sporacast"
+          }
+        }
+      ],
       "id": "intermittent-v2__sporacast-v2-planned__hourly-24",
       "kernel_provenance": {
-        "level": "Published wheel and effective native CPU files pinned",
         "backend": "cpu",
         "engine": "Ordinary public Sporacast fit/update/predict",
+        "level": "Published wheel and effective native CPU files pinned",
         "native_kernel_pins": {
           "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/_polars_runtime_32/_polars_runtime.abi3.so": "e52daa18e69b4b7aed0e98221533eb7c15c33dcac1ab255e6304433d37128492",
           "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/sporacast-benchmark-030-20261202/lib/python3.12/site-packages/lightgbm/lib/lib_lightgbm.so": "6a12e1a7b13824d14c252d2a4d2e36af467383331a114eb0e7448eecbf02d7b1",
@@ -176252,6 +176284,7 @@
       "receipt": "runs/intermittent-sporacast030__base__hourly-24/result.json",
       "receipt_sha256": "ab66d545b0b9e0c7ace277df19a6e83dd64b7ced85f51a5fbcb3f798e72b5b47",
       "required": 19783176,
+      "result_id": "intermittent-sporacast030__base__hourly-24",
       "runtime": {
         "basis": [
           "native fit/update and prediction wall seconds"
@@ -176276,13 +176309,15 @@
         "series": 4538
       },
       "sporacast": {
-        "repository": "https://github.com/AbishekSriramulu/sporacast",
-        "current_version": "0.3.0",
         "current_release": "https://github.com/AbishekSriramulu/sporacast/releases/tag/v0.3.0",
+        "current_release_replayed": true,
         "current_source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
+        "current_version": "0.3.0",
         "current_wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
-        "historical_archive": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/tree/0538eee0740319dd647ac4ebe1d42fb192adba63/reproduction/sporacast/2026-11-21",
         "documentation": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/blob/main/reproduction/sporacast/README.md",
+        "evaluated_source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
+        "evaluated_version": "0.3.0",
+        "evaluated_wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
         "frozen_sources": [
           {
             "name": "CIProto",
@@ -176295,59 +176330,17 @@
             "revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d"
           }
         ],
-        "evaluated_version": "0.3.0",
-        "evaluated_source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
-        "evaluated_wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
-        "current_release_replayed": true
+        "historical_archive": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/tree/0538eee0740319dd647ac4ebe1d42fb192adba63/reproduction/sporacast/2026-11-21",
+        "repository": "https://github.com/AbishekSriramulu/sporacast"
       },
       "task": "hourly-24",
       "training_days": 365,
       "unsupported_requested_inputs": [
         "No residual backend supplied; native unsupported candidates remain excluded"
       ],
-      "weights_license": "Local fitted state; no model redistribution",
       "verification_path": "./downloads/intermittent-sporacast030-hourly-base-verification.json",
       "verification_sha256": "525802daeb5a6b97bf546973c6ad444f5044918950431d029607fe1e333c48d0",
-      "historical_results": [
-        {
-          "id": "intermittent-v2__sporacast-v2-planned__hourly-24",
-          "receipt": "runs/intermittent-v2__sporacast-v2-planned__hourly-24/result.json",
-          "receipt_sha256": "658b308e86e0cffb18e06139476184a008bd9073eadcc16a636664a4ffabc8e2",
-          "scores": {
-            "crps9": 0.04119250293776794,
-            "origins": 182,
-            "rmsse": 0.7166956665739568,
-            "scoreable": 19768080,
-            "series": 4538
-          },
-          "sporacast": {
-            "current_release": "https://github.com/AbishekSriramulu/sporacast/releases/tag/v0.3.0",
-            "current_release_replayed": false,
-            "current_source_commit": "9bc4eb7a8bb399e586d88d16c3b43cfedad866d9",
-            "current_version": "0.3.0",
-            "current_wheel_sha256": "ae0bac08ce0bf5501e0dd8dcc2eb48eb60f007972a5e1e698402556c576bb6b4",
-            "documentation": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/blob/main/reproduction/sporacast/README.md",
-            "evaluated_source_commit": "1f321d023bc755dd5affd5149616b1033942fe7d",
-            "evaluated_version": "0.2.0.dev0",
-            "evaluated_wheel_sha256": "69b295e52156646fc3e9da7102ef1decf3126fe19850409c6e24a4d8bf33e2b7",
-            "frozen_sources": [
-              {
-                "name": "CIProto",
-                "repository": "ContinuousIntelligence/ci-proto",
-                "revision": "ee3031351a151e3f6febf8c62b53e6ea1008bef6"
-              },
-              {
-                "name": "t0-gamma",
-                "repository": "theforecastingcompany/t0-gamma",
-                "revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d"
-              }
-            ],
-            "historical_archive": "https://github.com/AbishekSriramulu/freshretailnet-intermittent-benchmark/tree/0538eee0740319dd647ac4ebe1d42fb192adba63/reproduction/sporacast/2026-11-21",
-            "repository": "https://github.com/AbishekSriramulu/sporacast"
-          }
-        }
-      ],
-      "result_id": "intermittent-sporacast030__base__hourly-24"
+      "weights_license": "Local fitted state; no model redistribution"
     },
     {
       "backend": "cuda",
@@ -186610,7 +186603,7 @@
         }
       },
       "method": "toto2-multivariate",
-      "name": "Toto 2 · historical covariates",
+      "name": "Toto 2 \u00b7 historical covariates",
       "native_context_days": null,
       "point_type": "native sales-channel median",
       "pretraining": "unverified",
@@ -187974,7 +187967,7 @@
         }
       },
       "method": "toto2-multivariate",
-      "name": "Toto 2 · historical covariates",
+      "name": "Toto 2 \u00b7 historical covariates",
       "native_context_days": null,
       "point_type": "native sales-channel median",
       "pretraining": "unverified",
@@ -190833,7 +190826,7 @@
         }
       },
       "method": "auto-lgbm-direct",
-      "name": "AutoMLForecast LightGBM · direct",
+      "name": "AutoMLForecast LightGBM \u00b7 direct",
       "native_context_days": 7.0,
       "point_type": "Native selected LightGBM point action, projected nonnegative; selected objective retained in selection provenance",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -192202,7 +192195,7 @@
         }
       },
       "method": "auto-lgbm-recursive",
-      "name": "AutoMLForecast LightGBM · recursive",
+      "name": "AutoMLForecast LightGBM \u00b7 recursive",
       "native_context_days": 7.0,
       "point_type": "Native selected LightGBM point action, projected nonnegative; selected objective retained in selection provenance",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -193571,7 +193564,7 @@
         }
       },
       "method": "auto-lgbm-rectify",
-      "name": "AutoMLForecast LightGBM · Rectify",
+      "name": "AutoMLForecast LightGBM \u00b7 Rectify",
       "native_context_days": 7.0,
       "point_type": "Native selected LightGBM point action, projected nonnegative; selected objective retained in selection provenance",
       "pretraining": "none; native tree fits use the frozen pre-test selection and permitted historical prefixes",
@@ -203844,6 +203837,1367 @@
       "verification_sha256": "7e3fd2618c0d4a1a6207f76d926804f86f45c31cb2424815c6eae31fa614f82f",
       "verification_status": "verified",
       "weights_license": null
+    },
+    {
+      "backend": "cuda",
+      "by_origin": [
+        {
+          "crps9": 0.1220342261395611,
+          "origin": "2025-01-20 00:00:00",
+          "rmsse": 0.505688220299459
+        },
+        {
+          "crps9": 0.11803690501881416,
+          "origin": "2025-01-21 00:00:00",
+          "rmsse": 0.4983520275169288
+        },
+        {
+          "crps9": 0.11509963935967156,
+          "origin": "2025-01-22 00:00:00",
+          "rmsse": 0.48925450401034043
+        },
+        {
+          "crps9": 0.11272372743124975,
+          "origin": "2025-01-23 00:00:00",
+          "rmsse": 0.48008479365228657
+        },
+        {
+          "crps9": 0.11295536743837184,
+          "origin": "2025-01-24 00:00:00",
+          "rmsse": 0.48698798408096367
+        },
+        {
+          "crps9": 0.12899160432095022,
+          "origin": "2025-01-25 00:00:00",
+          "rmsse": 0.5683721549888393
+        },
+        {
+          "crps9": 0.1412599943123747,
+          "origin": "2025-01-26 00:00:00",
+          "rmsse": 0.6222918722847931
+        },
+        {
+          "crps9": 0.14533283759180557,
+          "origin": "2025-01-27 00:00:00",
+          "rmsse": 0.6290912576035171
+        },
+        {
+          "crps9": 0.14473400004422798,
+          "origin": "2025-01-28 00:00:00",
+          "rmsse": 0.5946422767648912
+        },
+        {
+          "crps9": 0.101746125366729,
+          "origin": "2025-01-29 00:00:00",
+          "rmsse": 0.387688716925174
+        },
+        {
+          "crps9": 0.08312281244697416,
+          "origin": "2025-01-30 00:00:00",
+          "rmsse": 0.3332003666672696
+        },
+        {
+          "crps9": 0.1021310897795323,
+          "origin": "2025-01-31 00:00:00",
+          "rmsse": 0.45397007746036433
+        },
+        {
+          "crps9": 0.11143461439001723,
+          "origin": "2025-02-01 00:00:00",
+          "rmsse": 0.49598892349820856
+        },
+        {
+          "crps9": 0.13149604519407096,
+          "origin": "2025-02-02 00:00:00",
+          "rmsse": 0.597101762578555
+        },
+        {
+          "crps9": 0.16814565758809671,
+          "origin": "2025-02-03 00:00:00",
+          "rmsse": 0.7299717296312986
+        },
+        {
+          "crps9": 0.19484951138020337,
+          "origin": "2025-02-04 00:00:00",
+          "rmsse": 0.8216403580781415
+        },
+        {
+          "crps9": 0.16154614292885464,
+          "origin": "2025-02-05 00:00:00",
+          "rmsse": 0.6826362916217088
+        },
+        {
+          "crps9": 0.1530870316003167,
+          "origin": "2025-02-06 00:00:00",
+          "rmsse": 0.671167009519865
+        },
+        {
+          "crps9": 0.16960775333870357,
+          "origin": "2025-02-07 00:00:00",
+          "rmsse": 0.7688364959426347
+        },
+        {
+          "crps9": 0.18995793303772932,
+          "origin": "2025-02-08 00:00:00",
+          "rmsse": 0.8145949564808213
+        },
+        {
+          "crps9": 0.22232418600013437,
+          "origin": "2025-02-09 00:00:00",
+          "rmsse": 0.9562454453011863
+        },
+        {
+          "crps9": 0.15385759552810618,
+          "origin": "2025-02-10 00:00:00",
+          "rmsse": 0.657745863544373
+        },
+        {
+          "crps9": 0.16250889629317694,
+          "origin": "2025-02-11 00:00:00",
+          "rmsse": 0.7113282053289928
+        },
+        {
+          "crps9": 0.16482069736582558,
+          "origin": "2025-02-12 00:00:00",
+          "rmsse": 0.7041941250077532
+        },
+        {
+          "crps9": 0.13393481399392648,
+          "origin": "2025-02-13 00:00:00",
+          "rmsse": 0.5558348024462721
+        },
+        {
+          "crps9": 0.14696551068484007,
+          "origin": "2025-02-14 00:00:00",
+          "rmsse": 0.6439046166284942
+        },
+        {
+          "crps9": 0.21124109591554258,
+          "origin": "2025-02-15 00:00:00",
+          "rmsse": 0.9137897170783604
+        },
+        {
+          "crps9": 0.17428196165098428,
+          "origin": "2025-02-16 00:00:00",
+          "rmsse": 0.7453589488956253
+        },
+        {
+          "crps9": 0.14560514757844806,
+          "origin": "2025-02-17 00:00:00",
+          "rmsse": 0.6148047543083812
+        },
+        {
+          "crps9": 0.14223237446908746,
+          "origin": "2025-02-18 00:00:00",
+          "rmsse": 0.6006217381296945
+        },
+        {
+          "crps9": 0.13842054529392242,
+          "origin": "2025-02-19 00:00:00",
+          "rmsse": 0.5989854713361568
+        },
+        {
+          "crps9": 0.14150616887033587,
+          "origin": "2025-02-20 00:00:00",
+          "rmsse": 0.6260201449683893
+        },
+        {
+          "crps9": 0.14288789342387254,
+          "origin": "2025-02-21 00:00:00",
+          "rmsse": 0.6228932772476976
+        },
+        {
+          "crps9": 0.20629167143803778,
+          "origin": "2025-02-22 00:00:00",
+          "rmsse": 0.914749415818493
+        },
+        {
+          "crps9": 0.20476065878806687,
+          "origin": "2025-02-23 00:00:00",
+          "rmsse": 0.8848333587358321
+        },
+        {
+          "crps9": 0.14599744726096947,
+          "origin": "2025-02-24 00:00:00",
+          "rmsse": 0.6092448463057698
+        },
+        {
+          "crps9": 0.14193839588334717,
+          "origin": "2025-02-25 00:00:00",
+          "rmsse": 0.6188244846563682
+        },
+        {
+          "crps9": 0.13375458535856347,
+          "origin": "2025-02-26 00:00:00",
+          "rmsse": 0.5693325510471365
+        },
+        {
+          "crps9": 0.13188617359970753,
+          "origin": "2025-02-27 00:00:00",
+          "rmsse": 0.5649655401030744
+        },
+        {
+          "crps9": 0.12965718847218094,
+          "origin": "2025-02-28 00:00:00",
+          "rmsse": 0.5563664945555504
+        },
+        {
+          "crps9": 0.17499287897177043,
+          "origin": "2025-03-01 00:00:00",
+          "rmsse": 0.7681012184851704
+        },
+        {
+          "crps9": 0.180880412446547,
+          "origin": "2025-03-02 00:00:00",
+          "rmsse": 0.7848498028387808
+        },
+        {
+          "crps9": 0.16034969948521544,
+          "origin": "2025-03-03 00:00:00",
+          "rmsse": 0.7067753195613793
+        },
+        {
+          "crps9": 0.15069066352479507,
+          "origin": "2025-03-04 00:00:00",
+          "rmsse": 0.6552796846421525
+        },
+        {
+          "crps9": 0.13976802793208795,
+          "origin": "2025-03-05 00:00:00",
+          "rmsse": 0.6063866967169238
+        },
+        {
+          "crps9": 0.13313076461443307,
+          "origin": "2025-03-06 00:00:00",
+          "rmsse": 0.578137702113137
+        },
+        {
+          "crps9": 0.14145632333108313,
+          "origin": "2025-03-07 00:00:00",
+          "rmsse": 0.6193238114815511
+        },
+        {
+          "crps9": 0.18225164316065817,
+          "origin": "2025-03-08 00:00:00",
+          "rmsse": 0.7989286609688554
+        },
+        {
+          "crps9": 0.18494801671945182,
+          "origin": "2025-03-09 00:00:00",
+          "rmsse": 0.821068168965783
+        },
+        {
+          "crps9": 0.14666317881125282,
+          "origin": "2025-03-10 00:00:00",
+          "rmsse": 0.6280084638825822
+        },
+        {
+          "crps9": 0.13900654042310692,
+          "origin": "2025-03-11 00:00:00",
+          "rmsse": 0.5988672507826457
+        },
+        {
+          "crps9": 0.1455594805443655,
+          "origin": "2025-03-12 00:00:00",
+          "rmsse": 0.6443677555218306
+        },
+        {
+          "crps9": 0.14323583203632695,
+          "origin": "2025-03-13 00:00:00",
+          "rmsse": 0.6159903084972727
+        },
+        {
+          "crps9": 0.1467990586325142,
+          "origin": "2025-03-14 00:00:00",
+          "rmsse": 0.6531378113293356
+        },
+        {
+          "crps9": 0.22910661988031036,
+          "origin": "2025-03-15 00:00:00",
+          "rmsse": 1.0226629575299127
+        },
+        {
+          "crps9": 0.19616650106228517,
+          "origin": "2025-03-16 00:00:00",
+          "rmsse": 0.8653952837777092
+        },
+        {
+          "crps9": 0.1483812932973497,
+          "origin": "2025-03-17 00:00:00",
+          "rmsse": 0.631384728688237
+        },
+        {
+          "crps9": 0.14314574616797834,
+          "origin": "2025-03-18 00:00:00",
+          "rmsse": 0.6248103536902091
+        },
+        {
+          "crps9": 0.13774701227653074,
+          "origin": "2025-03-19 00:00:00",
+          "rmsse": 0.6021684823423831
+        },
+        {
+          "crps9": 0.13148890717894965,
+          "origin": "2025-03-20 00:00:00",
+          "rmsse": 0.5708861640186884
+        },
+        {
+          "crps9": 0.13535762917975375,
+          "origin": "2025-03-21 00:00:00",
+          "rmsse": 0.6023026110228141
+        },
+        {
+          "crps9": 0.1846240379298579,
+          "origin": "2025-03-22 00:00:00",
+          "rmsse": 0.8372782777721426
+        },
+        {
+          "crps9": 0.19131764132078813,
+          "origin": "2025-03-23 00:00:00",
+          "rmsse": 0.8450855932464701
+        },
+        {
+          "crps9": 0.1448691484747175,
+          "origin": "2025-03-24 00:00:00",
+          "rmsse": 0.6325518229597286
+        },
+        {
+          "crps9": 0.13898494799481256,
+          "origin": "2025-03-25 00:00:00",
+          "rmsse": 0.6133471767147548
+        },
+        {
+          "crps9": 0.13420783514407525,
+          "origin": "2025-03-26 00:00:00",
+          "rmsse": 0.5873794195108313
+        },
+        {
+          "crps9": 0.15812893596411215,
+          "origin": "2025-03-27 00:00:00",
+          "rmsse": 0.7088983641744083
+        },
+        {
+          "crps9": 0.153323158964964,
+          "origin": "2025-03-28 00:00:00",
+          "rmsse": 0.686740209785662
+        },
+        {
+          "crps9": 0.20853968448064727,
+          "origin": "2025-03-29 00:00:00",
+          "rmsse": 0.942645340104275
+        },
+        {
+          "crps9": 0.19106826520043635,
+          "origin": "2025-03-30 00:00:00",
+          "rmsse": 0.8611075425209713
+        },
+        {
+          "crps9": 0.1530036358831619,
+          "origin": "2025-03-31 00:00:00",
+          "rmsse": 0.6600599304968616
+        },
+        {
+          "crps9": 0.14225304911670153,
+          "origin": "2025-04-01 00:00:00",
+          "rmsse": 0.617577368606147
+        },
+        {
+          "crps9": 0.1299977911626746,
+          "origin": "2025-04-02 00:00:00",
+          "rmsse": 0.5681897068164082
+        },
+        {
+          "crps9": 0.1306071447320865,
+          "origin": "2025-04-03 00:00:00",
+          "rmsse": 0.5763602667410825
+        },
+        {
+          "crps9": 0.1905874204902454,
+          "origin": "2025-04-04 00:00:00",
+          "rmsse": 0.8581180727641934
+        },
+        {
+          "crps9": 0.1637139262226047,
+          "origin": "2025-04-05 00:00:00",
+          "rmsse": 0.7311353812822291
+        },
+        {
+          "crps9": 0.17591331153797327,
+          "origin": "2025-04-06 00:00:00",
+          "rmsse": 0.798759661258919
+        },
+        {
+          "crps9": 0.15358991905988126,
+          "origin": "2025-04-07 00:00:00",
+          "rmsse": 0.6788231205449943
+        },
+        {
+          "crps9": 0.14846436127284338,
+          "origin": "2025-04-08 00:00:00",
+          "rmsse": 0.6620542674253722
+        },
+        {
+          "crps9": 0.13910738244209303,
+          "origin": "2025-04-09 00:00:00",
+          "rmsse": 0.6093974814314532
+        },
+        {
+          "crps9": 0.137530769755619,
+          "origin": "2025-04-10 00:00:00",
+          "rmsse": 0.5983006729182669
+        },
+        {
+          "crps9": 0.16104672811712817,
+          "origin": "2025-04-11 00:00:00",
+          "rmsse": 0.7192123706471278
+        },
+        {
+          "crps9": 0.27316900855215287,
+          "origin": "2025-04-12 00:00:00",
+          "rmsse": 1.2128062591372293
+        },
+        {
+          "crps9": 0.19550182339875338,
+          "origin": "2025-04-13 00:00:00",
+          "rmsse": 0.8768642147584593
+        },
+        {
+          "crps9": 0.15636502842617642,
+          "origin": "2025-04-14 00:00:00",
+          "rmsse": 0.6859760694592886
+        },
+        {
+          "crps9": 0.14939750480365416,
+          "origin": "2025-04-15 00:00:00",
+          "rmsse": 0.6568869671133406
+        },
+        {
+          "crps9": 0.14202241420831802,
+          "origin": "2025-04-16 00:00:00",
+          "rmsse": 0.6230213313046558
+        },
+        {
+          "crps9": 0.14013774024751946,
+          "origin": "2025-04-17 00:00:00",
+          "rmsse": 0.6211103658060824
+        },
+        {
+          "crps9": 0.1412139515513653,
+          "origin": "2025-04-18 00:00:00",
+          "rmsse": 0.6252532313243383
+        },
+        {
+          "crps9": 0.21623919049751766,
+          "origin": "2025-04-19 00:00:00",
+          "rmsse": 0.9841452823807516
+        },
+        {
+          "crps9": 0.2021737491710751,
+          "origin": "2025-04-20 00:00:00",
+          "rmsse": 0.912185732525682
+        },
+        {
+          "crps9": 0.16305694038062368,
+          "origin": "2025-04-21 00:00:00",
+          "rmsse": 0.7356176310291164
+        },
+        {
+          "crps9": 0.15041916489892238,
+          "origin": "2025-04-22 00:00:00",
+          "rmsse": 0.66715834089223
+        },
+        {
+          "crps9": 0.14113855399227634,
+          "origin": "2025-04-23 00:00:00",
+          "rmsse": 0.6348206930374101
+        },
+        {
+          "crps9": 0.1418055972501385,
+          "origin": "2025-04-24 00:00:00",
+          "rmsse": 0.6434734030109647
+        },
+        {
+          "crps9": 0.14394775544970845,
+          "origin": "2025-04-25 00:00:00",
+          "rmsse": 0.6474392675287884
+        },
+        {
+          "crps9": 0.20538676924094587,
+          "origin": "2025-04-26 00:00:00",
+          "rmsse": 0.9426559503297497
+        },
+        {
+          "crps9": 0.15185450858135033,
+          "origin": "2025-04-27 00:00:00",
+          "rmsse": 0.6770608097199485
+        },
+        {
+          "crps9": 0.14222071065477424,
+          "origin": "2025-04-28 00:00:00",
+          "rmsse": 0.6220049567111666
+        },
+        {
+          "crps9": 0.13977253683577898,
+          "origin": "2025-04-29 00:00:00",
+          "rmsse": 0.6245840269022379
+        },
+        {
+          "crps9": 0.13107195223336057,
+          "origin": "2025-04-30 00:00:00",
+          "rmsse": 0.5802407897242391
+        },
+        {
+          "crps9": 0.17817409653009764,
+          "origin": "2025-05-01 00:00:00",
+          "rmsse": 0.8078803435036401
+        },
+        {
+          "crps9": 0.14818594156232964,
+          "origin": "2025-05-02 00:00:00",
+          "rmsse": 0.6586472770258436
+        },
+        {
+          "crps9": 0.14897592760716122,
+          "origin": "2025-05-03 00:00:00",
+          "rmsse": 0.6772936244721657
+        },
+        {
+          "crps9": 0.1680280938354783,
+          "origin": "2025-05-04 00:00:00",
+          "rmsse": 0.7752539468913204
+        },
+        {
+          "crps9": 0.2654581521295393,
+          "origin": "2025-05-05 00:00:00",
+          "rmsse": 1.2206945874939759
+        },
+        {
+          "crps9": 0.17376363296430566,
+          "origin": "2025-05-06 00:00:00",
+          "rmsse": 0.776249271147797
+        },
+        {
+          "crps9": 0.15201768881110872,
+          "origin": "2025-05-07 00:00:00",
+          "rmsse": 0.6637787971618135
+        },
+        {
+          "crps9": 0.163754706256321,
+          "origin": "2025-05-08 00:00:00",
+          "rmsse": 0.7509816783523967
+        },
+        {
+          "crps9": 0.16650389432190627,
+          "origin": "2025-05-09 00:00:00",
+          "rmsse": 0.7495492040230832
+        },
+        {
+          "crps9": 0.21023156760465242,
+          "origin": "2025-05-10 00:00:00",
+          "rmsse": 0.9727548214099656
+        },
+        {
+          "crps9": 0.19428219305889788,
+          "origin": "2025-05-11 00:00:00",
+          "rmsse": 0.8794640841286531
+        },
+        {
+          "crps9": 0.1554832976775691,
+          "origin": "2025-05-12 00:00:00",
+          "rmsse": 0.6693835088587242
+        },
+        {
+          "crps9": 0.1572254675331138,
+          "origin": "2025-05-13 00:00:00",
+          "rmsse": 0.6857923580414205
+        },
+        {
+          "crps9": 0.14655256512826148,
+          "origin": "2025-05-14 00:00:00",
+          "rmsse": 0.6464006787656377
+        },
+        {
+          "crps9": 0.15249488832819597,
+          "origin": "2025-05-15 00:00:00",
+          "rmsse": 0.6855695975155431
+        },
+        {
+          "crps9": 0.16316200220780036,
+          "origin": "2025-05-16 00:00:00",
+          "rmsse": 0.7447436978020571
+        },
+        {
+          "crps9": 0.22253096856747964,
+          "origin": "2025-05-17 00:00:00",
+          "rmsse": 1.0266313612350833
+        },
+        {
+          "crps9": 0.2220322484905852,
+          "origin": "2025-05-18 00:00:00",
+          "rmsse": 1.0208731050437754
+        },
+        {
+          "crps9": 0.16482605900286182,
+          "origin": "2025-05-19 00:00:00",
+          "rmsse": 0.7206717779763194
+        },
+        {
+          "crps9": 0.16442033463578729,
+          "origin": "2025-05-20 00:00:00",
+          "rmsse": 0.739284231631133
+        },
+        {
+          "crps9": 0.16587041329840682,
+          "origin": "2025-05-21 00:00:00",
+          "rmsse": 0.749572171014749
+        },
+        {
+          "crps9": 0.15294319224898542,
+          "origin": "2025-05-22 00:00:00",
+          "rmsse": 0.676365058608387
+        },
+        {
+          "crps9": 0.18913907497159288,
+          "origin": "2025-05-23 00:00:00",
+          "rmsse": 0.8753477293631884
+        },
+        {
+          "crps9": 0.22208900403399942,
+          "origin": "2025-05-24 00:00:00",
+          "rmsse": 1.0176368023664661
+        },
+        {
+          "crps9": 0.21103465195628535,
+          "origin": "2025-05-25 00:00:00",
+          "rmsse": 0.9591476913531262
+        },
+        {
+          "crps9": 0.16344401972965128,
+          "origin": "2025-05-26 00:00:00",
+          "rmsse": 0.7303251849778711
+        },
+        {
+          "crps9": 0.1665863461885534,
+          "origin": "2025-05-27 00:00:00",
+          "rmsse": 0.7190321491782968
+        },
+        {
+          "crps9": 0.15382066984005463,
+          "origin": "2025-05-28 00:00:00",
+          "rmsse": 0.6723073340406284
+        },
+        {
+          "crps9": 0.14854159339847686,
+          "origin": "2025-05-29 00:00:00",
+          "rmsse": 0.6519920100863106
+        },
+        {
+          "crps9": 0.1632941018688276,
+          "origin": "2025-05-30 00:00:00",
+          "rmsse": 0.6957332230440088
+        },
+        {
+          "crps9": 0.2485731817821777,
+          "origin": "2025-05-31 00:00:00",
+          "rmsse": 1.0937263620739632
+        },
+        {
+          "crps9": 0.26484621631995586,
+          "origin": "2025-06-01 00:00:00",
+          "rmsse": 1.2216010701861622
+        },
+        {
+          "crps9": 0.24595899592528686,
+          "origin": "2025-06-02 00:00:00",
+          "rmsse": 1.1512202367274185
+        },
+        {
+          "crps9": 0.19210470469999824,
+          "origin": "2025-06-03 00:00:00",
+          "rmsse": 0.8584467055501641
+        },
+        {
+          "crps9": 0.1901601130006978,
+          "origin": "2025-06-04 00:00:00",
+          "rmsse": 0.8107841454589745
+        },
+        {
+          "crps9": 0.17926385866575423,
+          "origin": "2025-06-05 00:00:00",
+          "rmsse": 0.7692412866949477
+        },
+        {
+          "crps9": 0.18953528327927266,
+          "origin": "2025-06-06 00:00:00",
+          "rmsse": 0.827401134027877
+        },
+        {
+          "crps9": 0.304265355452367,
+          "origin": "2025-06-07 00:00:00",
+          "rmsse": 1.4291038073392917
+        },
+        {
+          "crps9": 0.30111600577377484,
+          "origin": "2025-06-08 00:00:00",
+          "rmsse": 1.4158624462444902
+        },
+        {
+          "crps9": 0.19276088208706008,
+          "origin": "2025-06-09 00:00:00",
+          "rmsse": 0.852974499374946
+        },
+        {
+          "crps9": 0.19521381121374143,
+          "origin": "2025-06-10 00:00:00",
+          "rmsse": 0.8879114613796807
+        },
+        {
+          "crps9": 0.19622653738247467,
+          "origin": "2025-06-11 00:00:00",
+          "rmsse": 0.867984575919564
+        },
+        {
+          "crps9": 0.17539127359082116,
+          "origin": "2025-06-12 00:00:00",
+          "rmsse": 0.7624637648186294
+        },
+        {
+          "crps9": 0.19234254386588753,
+          "origin": "2025-06-13 00:00:00",
+          "rmsse": 0.8491718862245
+        },
+        {
+          "crps9": 0.25944722694183137,
+          "origin": "2025-06-14 00:00:00",
+          "rmsse": 1.2064207077090165
+        },
+        {
+          "crps9": 0.29244849042947474,
+          "origin": "2025-06-15 00:00:00",
+          "rmsse": 1.3591856742293533
+        },
+        {
+          "crps9": 0.18490554046490756,
+          "origin": "2025-06-16 00:00:00",
+          "rmsse": 0.7893597571543431
+        },
+        {
+          "crps9": 0.19309898711327467,
+          "origin": "2025-06-17 00:00:00",
+          "rmsse": 0.8548703446703051
+        },
+        {
+          "crps9": 0.187042636103551,
+          "origin": "2025-06-18 00:00:00",
+          "rmsse": 0.8173682174798946
+        },
+        {
+          "crps9": 0.1827130565580591,
+          "origin": "2025-06-19 00:00:00",
+          "rmsse": 0.8041425416047849
+        },
+        {
+          "crps9": 0.18283544219366019,
+          "origin": "2025-06-20 00:00:00",
+          "rmsse": 0.8335005116615145
+        },
+        {
+          "crps9": 0.2891472519245067,
+          "origin": "2025-06-21 00:00:00",
+          "rmsse": 1.3582715028998178
+        },
+        {
+          "crps9": 0.3009954836505071,
+          "origin": "2025-06-22 00:00:00",
+          "rmsse": 1.4263763508605956
+        },
+        {
+          "crps9": 0.2027609176400009,
+          "origin": "2025-06-23 00:00:00",
+          "rmsse": 0.895762344402411
+        },
+        {
+          "crps9": 0.1799087661538472,
+          "origin": "2025-06-24 00:00:00",
+          "rmsse": 0.8026805311718505
+        },
+        {
+          "crps9": 0.16895364709938337,
+          "origin": "2025-06-25 00:00:00",
+          "rmsse": 0.7434219435488547
+        },
+        {
+          "crps9": 0.167947396937921,
+          "origin": "2025-06-26 00:00:00",
+          "rmsse": 0.7578966419094953
+        },
+        {
+          "crps9": 0.17232257829453404,
+          "origin": "2025-06-27 00:00:00",
+          "rmsse": 0.7848016383412822
+        },
+        {
+          "crps9": 0.24343087872034666,
+          "origin": "2025-06-28 00:00:00",
+          "rmsse": 1.1350379072726595
+        },
+        {
+          "crps9": 0.23297007441642661,
+          "origin": "2025-06-29 00:00:00",
+          "rmsse": 1.1000307924064943
+        },
+        {
+          "crps9": 0.17672161152321972,
+          "origin": "2025-06-30 00:00:00",
+          "rmsse": 0.785062500669914
+        },
+        {
+          "crps9": 0.18030997561517262,
+          "origin": "2025-07-01 00:00:00",
+          "rmsse": 0.814166924074186
+        },
+        {
+          "crps9": 0.17649791290857472,
+          "origin": "2025-07-02 00:00:00",
+          "rmsse": 0.8067653030759848
+        },
+        {
+          "crps9": 0.17579388696931247,
+          "origin": "2025-07-03 00:00:00",
+          "rmsse": 0.8072813700358855
+        },
+        {
+          "crps9": 0.18259303127060722,
+          "origin": "2025-07-04 00:00:00",
+          "rmsse": 0.8440399307009042
+        },
+        {
+          "crps9": 0.25933236496821993,
+          "origin": "2025-07-05 00:00:00",
+          "rmsse": 1.211578027225024
+        },
+        {
+          "crps9": 0.2385384701111774,
+          "origin": "2025-07-06 00:00:00",
+          "rmsse": 1.1297036219857144
+        },
+        {
+          "crps9": 0.1888410091878189,
+          "origin": "2025-07-07 00:00:00",
+          "rmsse": 0.8625333566330454
+        },
+        {
+          "crps9": 0.19193768175757092,
+          "origin": "2025-07-08 00:00:00",
+          "rmsse": 0.8770882908260856
+        },
+        {
+          "crps9": 0.17853583297968822,
+          "origin": "2025-07-09 00:00:00",
+          "rmsse": 0.8129903211005892
+        },
+        {
+          "crps9": 0.17989149137944285,
+          "origin": "2025-07-10 00:00:00",
+          "rmsse": 0.8207928007562509
+        },
+        {
+          "crps9": 0.18725982719559253,
+          "origin": "2025-07-11 00:00:00",
+          "rmsse": 0.8512216854925296
+        },
+        {
+          "crps9": 0.24216287696171235,
+          "origin": "2025-07-12 00:00:00",
+          "rmsse": 1.1350392663657547
+        },
+        {
+          "crps9": 0.22866853057833772,
+          "origin": "2025-07-13 00:00:00",
+          "rmsse": 1.0530371864802202
+        },
+        {
+          "crps9": 0.18311416945740222,
+          "origin": "2025-07-14 00:00:00",
+          "rmsse": 0.8169042790839295
+        },
+        {
+          "crps9": 0.187084295348906,
+          "origin": "2025-07-15 00:00:00",
+          "rmsse": 0.8534453155371345
+        },
+        {
+          "crps9": 0.1734360920513883,
+          "origin": "2025-07-16 00:00:00",
+          "rmsse": 0.7757179360635629
+        },
+        {
+          "crps9": 0.17875554500765373,
+          "origin": "2025-07-17 00:00:00",
+          "rmsse": 0.802670962371533
+        },
+        {
+          "crps9": 0.1797893455371542,
+          "origin": "2025-07-18 00:00:00",
+          "rmsse": 0.8247391834518512
+        },
+        {
+          "crps9": 0.24563232966713933,
+          "origin": "2025-07-19 00:00:00",
+          "rmsse": 1.1428058621164097
+        },
+        {
+          "crps9": 0.23586853922991668,
+          "origin": "2025-07-20 00:00:00",
+          "rmsse": 1.090170430218183
+        }
+      ],
+      "campaign": "intermittent-six-hour-extension-v1",
+      "code_license": "Apache-2.0",
+      "consumed_inputs": "native sales and historical joint auxiliary variates",
+      "context_days": 7,
+      "family": "foundation",
+      "groups": {
+        "all-zero|0-25": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all-zero|100": {
+          "crps9": 0.1486209080557841,
+          "origins": 182,
+          "rmsse": 0.4902621496663937,
+          "scoreable": 6416,
+          "series": 9
+        },
+        "all-zero|25-50": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all-zero|50-75": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all-zero|75-100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all-zero|all": {
+          "crps9": 0.1486209080557841,
+          "origins": 182,
+          "rmsse": 0.4902621496663937,
+          "scoreable": 6416,
+          "series": 9
+        },
+        "all-zero|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all-zero|zero": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all|0-25": {
+          "crps9": 0.22430048545803707,
+          "origins": 182,
+          "rmsse": 0.6973444850233006,
+          "scoreable": 982308,
+          "series": 1350
+        },
+        "all|100": {
+          "crps9": 0.1486209080557841,
+          "origins": 182,
+          "rmsse": 0.4902621496663937,
+          "scoreable": 6416,
+          "series": 9
+        },
+        "all|25-50": {
+          "crps9": 0.15664218690429468,
+          "origins": 182,
+          "rmsse": 0.8057494033830858,
+          "scoreable": 2019208,
+          "series": 2783
+        },
+        "all|50-75": {
+          "crps9": 0.11986323426590169,
+          "origins": 182,
+          "rmsse": 0.8064911674745796,
+          "scoreable": 241612,
+          "series": 334
+        },
+        "all|75-100": {
+          "crps9": 0.09865094711050126,
+          "origins": 182,
+          "rmsse": 0.8070735746586992,
+          "scoreable": 44408,
+          "series": 61
+        },
+        "all|all": {
+          "crps9": 0.17344167584105347,
+          "origins": 182,
+          "rmsse": 0.7729170265848699,
+          "scoreable": 3294680,
+          "series": 4538
+        },
+        "all|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "all|zero": {
+          "crps9": 0.6464632455565408,
+          "origins": 182,
+          "rmsse": 0.5953545192470088,
+          "scoreable": 728,
+          "series": 1
+        },
+        "erratic|0-25": {
+          "crps9": 0.23876864618257584,
+          "origins": 182,
+          "rmsse": 0.6904102295602469,
+          "scoreable": 641024,
+          "series": 881
+        },
+        "erratic|100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "erratic|25-50": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "erratic|50-75": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "erratic|75-100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "erratic|all": {
+          "crps9": 0.23923114205260468,
+          "origins": 182,
+          "rmsse": 0.6903024362048619,
+          "scoreable": 641752,
+          "series": 882
+        },
+        "erratic|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "erratic|zero": {
+          "crps9": 0.6464632455565408,
+          "origins": 182,
+          "rmsse": 0.5953545192470088,
+          "scoreable": 728,
+          "series": 1
+        },
+        "intermittent|0-25": {
+          "crps9": 0.17014444633941708,
+          "origins": 182,
+          "rmsse": 0.7309401962643928,
+          "scoreable": 36400,
+          "series": 50
+        },
+        "intermittent|100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "intermittent|25-50": {
+          "crps9": 0.14933819210781357,
+          "origins": 182,
+          "rmsse": 0.8318128676465235,
+          "scoreable": 1014312,
+          "series": 1397
+        },
+        "intermittent|50-75": {
+          "crps9": 0.10880650573379712,
+          "origins": 182,
+          "rmsse": 0.8255998101609867,
+          "scoreable": 182352,
+          "series": 252
+        },
+        "intermittent|75-100": {
+          "crps9": 0.0890429400271474,
+          "origins": 182,
+          "rmsse": 0.7941653897486004,
+          "scoreable": 37128,
+          "series": 51
+        },
+        "intermittent|all": {
+          "crps9": 0.14236067529699994,
+          "origins": 182,
+          "rmsse": 0.8269955747227075,
+          "scoreable": 1270192,
+          "series": 1750
+        },
+        "intermittent|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "intermittent|zero": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "lumpy|0-25": {
+          "crps9": 0.1814443899107251,
+          "origins": 182,
+          "rmsse": 0.7183448308527661,
+          "scoreable": 65520,
+          "series": 90
+        },
+        "lumpy|100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "lumpy|25-50": {
+          "crps9": 0.16402704945193475,
+          "origins": 182,
+          "rmsse": 0.7795221395688878,
+          "scoreable": 1004896,
+          "series": 1386
+        },
+        "lumpy|50-75": {
+          "crps9": 0.15390080380581522,
+          "origins": 182,
+          "rmsse": 0.7480560483237125,
+          "scoreable": 59260,
+          "series": 82
+        },
+        "lumpy|75-100": {
+          "crps9": 0.14765178323560593,
+          "origins": 182,
+          "rmsse": 0.8729053177002019,
+          "scoreable": 7280,
+          "series": 10
+        },
+        "lumpy|all": {
+          "crps9": 0.16440466596783615,
+          "origins": 182,
+          "rmsse": 0.7749908759996841,
+          "scoreable": 1136956,
+          "series": 1568
+        },
+        "lumpy|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "lumpy|zero": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "smooth|0-25": {
+          "crps9": 0.2055200333590659,
+          "origins": 182,
+          "rmsse": 0.7050575460105539,
+          "scoreable": 239364,
+          "series": 329
+        },
+        "smooth|100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "smooth|25-50": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "smooth|50-75": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "smooth|75-100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "smooth|all": {
+          "crps9": 0.2055200333590659,
+          "origins": 182,
+          "rmsse": 0.7050575460105539,
+          "scoreable": 239364,
+          "series": 329
+        },
+        "smooth|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "smooth|zero": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|0-25": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|25-50": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|50-75": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|75-100": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|all": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|unobserved": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        },
+        "unobserved|zero": {
+          "crps9": null,
+          "origins": 0,
+          "rmsse": null,
+          "scoreable": 0,
+          "series": 0
+        }
+      },
+      "id": "intermittent-6hour-v1__toto2-multivariate",
+      "kernel_provenance": {
+        "engine": "Saved native six-hour recipe",
+        "level": "Recorded native source, program, data and effective library hashes verified",
+        "native_kernel_pins": {
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so": "90fc84350d2de15ca167734eb63b20b3a1a4ea2721d498b66e3e65174c0cff9f",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/lib/libc10_cuda.so": "644ababdead4dd25a1564e360feeb6966ac5629f48b47843484e32f2499efbae",
+          "/mnt/g/freelance/FreshRetailNet-LT/local-development-folder/environments/chronos-copy/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so": "c4769210434140703db15073cc72fb7c3f4e62e5ba78fd00df74b6dd62fa5fe8"
+        }
+      },
+      "method": "toto2-multivariate",
+      "name": "Toto 2 \u00b7 historical covariates",
+      "native_context_days": 7,
+      "point_type": "native sales-channel median",
+      "pretraining": "unverified",
+      "probability_type": "Native six-hour total deciles; declared monotone/nonnegative projection",
+      "protocol": "frn-intermittent-6hour-v1",
+      "protocol_sha256": "4a44214fd4528e90fc8450fae0411dd668057638ae991aa5b5312af435d568e9",
+      "receipt": "runs/intermittent-6hour-native__toto2-multivariate__v1/result.json",
+      "receipt_sha256": "b8764738847947bf4ce7c0da94972d1f7861e54c17907adc51ca15ad4199a7cc",
+      "required": 3297196,
+      "result_id": "intermittent-6hour-native__toto2-multivariate__v1",
+      "runtime": {
+        "basis": [
+          "Original owner intervals between committed origins"
+        ],
+        "components": {},
+        "recorded_origin_seconds": 36043.809656716185,
+        "scope": "Saved owner intervals include preparation and scoring; setup and failed/replayed work are not separately attributed"
+      },
+      "scores": {
+        "crps9": 0.17344167584105347,
+        "origins": 182,
+        "rmsse": 0.7729170265848699,
+        "scoreable": 3294680,
+        "series": 4538
+      },
+      "task": "6hour-4",
+      "training_days": null,
+      "unsupported_requested_inputs": [
+        "No supplied future-exogenous conditioning API; sales channel 0 only",
+        "Native normalization may remove constant static channels"
+      ],
+      "verification_path": "./downloads/intermittent-6hour-toto2-multivariate-verification.json",
+      "verification_sha256": "13e065a3804496f34af58a9bf5dd3cda89236694945712f6c17e1c31033b1d55",
+      "verification_status": "verified",
+      "weights_license": "Apache-2.0; verify checkpoint license on download"
     }
   ],
   "target_support": {

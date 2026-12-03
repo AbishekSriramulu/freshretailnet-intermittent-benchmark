@@ -24,8 +24,8 @@
     "family": "foundation",
     "method": "toto2-multivariate",
     "name": "Toto 2 \u00b7 historical covariates",
-    "ranked": false,
-    "status": "unscored"
+    "ranked": true,
+    "status": "complete-verified"
   },
   {
     "family": "non-foundation",
