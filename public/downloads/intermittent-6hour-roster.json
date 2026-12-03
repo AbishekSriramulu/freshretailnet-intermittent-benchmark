@@ -80,8 +80,8 @@
     "family": "non-foundation",
     "method": "automfles",
     "name": "AutoMFLES",
-    "ranked": false,
-    "status": "unscored"
+    "ranked": true,
+    "status": "complete-verified"
   },
   {
     "family": "foundation",
