@@ -223,7 +223,7 @@ The protocol was frozen before model scoring (SHA-256 `4a44214fd4528e90fc8450fae
 
 Daily planned discount and holiday/calendar information retain their daily meaning at all four blocks. Historical daily realized weather/activity retain their last-released-day meaning and availability rather than being fabricated as six-hour measurements. Stock annotations summarize the six constituent hours. Numeric static sales-mean encodings are converted from daily to six-hour target units by dividing by four. All covariates obey the same issue-time availability rules before transformation.
 
-The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Nine participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. Ten participants remain unscored. The public selector presents this extension separately from daily and hourly rankings.
+The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Ten participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. Nine participants remain unscored. The public selector presents this extension separately from daily and hourly rankings.
 
 | Method | RMSSE | CRPS-9 |
 |---|---:|---:|
@@ -234,6 +234,7 @@ The same applicable 19-method roster includes both Sporacast input configuration
 | AutoMLForecast LightGBM · direct | 0.652290 | 0.147570 |
 | Crossformer | 0.687434 | — (point only) |
 | Chronos-2 | 0.705713 | 0.162278 |
+| TimesFM 3 | 0.766268 | 0.205692 |
 | AutoNBEATSx | 0.814774 | 0.197194 |
 | AutoNHITS | 0.826801 | 0.201613 |
 
@@ -242,6 +243,8 @@ AutoNBEATSx, AutoNHITS and AutoTFT use fixed native Auto recipes selected before
 Crossformer supplies point forecasts and therefore receives only an RMSSE rank. Its [verification receipt](./downloads/intermittent-6hour-crossformer-verification.json) records the complete native run and independent saved-forecast checks.
 
 Chronos-2 uses zero-shot released weights, a seven-day context and the native median as its point forecast. Its [verification receipt](./downloads/intermittent-6hour-chronos2-verification.json) covers all original forecasts, labels, scales, case scores and filter groups.
+
+TimesFM 3 uses zero-shot released weights and supplies the native median as its point forecast after the declared quantile sorting and nonnegative projection. Its deciles predict six-hour totals directly. Its [verification receipt](./downloads/intermittent-6hour-timesfm3-verification.json) records supported covariates, source and model revisions, the non-commercial weight license and the complete saved-forecast replay; restricted weights are not redistributed.
 
 These results use the full test calendar and an incomplete participant roster. Sporacast uses the same published 0.3.0 wheel as its independently replayed daily configurations. The three LightGBM strategies use 365 days for fitting and seven days of prediction context. No score combines frequencies. [Six-hour protocol](./downloads/intermittent-6hour-protocol.json), [adapter rules](./downloads/intermittent-6hour-adapter-rules.json) and [score export](./downloads/intermittent-6hour-scores.csv) accompany the result receipts. This post-results extension preserves the existing daily/hourly results.
 

@@ -17,8 +17,8 @@
     "family": "foundation",
     "method": "timesfm3",
     "name": "TimesFM 3",
-    "ranked": false,
-    "status": "unscored"
+    "ranked": true,
+    "status": "complete-verified"
   },
   {
     "family": "foundation",
