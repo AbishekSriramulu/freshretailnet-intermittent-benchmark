@@ -45,8 +45,8 @@
     "family": "non-foundation",
     "method": "auto-tft",
     "name": "AutoTFT",
-    "ranked": false,
-    "status": "unscored"
+    "ranked": true,
+    "status": "complete-verified"
   },
   {
     "family": "non-foundation",

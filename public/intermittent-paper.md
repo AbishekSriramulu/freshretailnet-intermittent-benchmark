@@ -223,10 +223,11 @@ The protocol was frozen before model scoring (SHA-256 `4a44214fd4528e90fc8450fae
 
 Daily planned discount and holiday/calendar information retain their daily meaning at all four blocks. Historical daily realized weather/activity retain their last-released-day meaning and availability rather than being fabricated as six-hour measurements. Stock annotations summarize the six constituent hours. Numeric static sales-mean encodings are converted from daily to six-hour target units by dividing by four. All covariates obey the same issue-time availability rules before transformation.
 
-The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Eight participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. Eleven participants remain unscored. The public selector presents this extension separately from daily and hourly rankings.
+The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Nine participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. Ten participants remain unscored. The public selector presents this extension separately from daily and hourly rankings.
 
 | Method | RMSSE | CRPS-9 |
 |---|---:|---:|
+| AutoTFT | 0.632944 | 0.145817 |
 | Sporacast | 0.634135 | 0.143952 |
 | AutoMLForecast LightGBM · recursive | 0.643244 | 0.144835 |
 | AutoMLForecast LightGBM · Rectify | 0.644926 | 0.146144 |
@@ -236,7 +237,7 @@ The same applicable 19-method roster includes both Sporacast input configuration
 | AutoNBEATSx | 0.814774 | 0.197194 |
 | AutoNHITS | 0.826801 | 0.201613 |
 
-AutoNBEATSx and AutoNHITS use fixed native Auto recipes selected before testing. Their point output is the native 0.5 quantile after the declared monotone rearrangement and nonnegative projection. Their [AutoNBEATSx verification](./downloads/intermittent-6hour-auto-nbeatsx-verification.json) and [AutoNHITS verification](./downloads/intermittent-6hour-auto-nhits-verification.json) record training budgets, inputs and the full saved-forecast checks.
+AutoNBEATSx, AutoNHITS and AutoTFT use fixed native Auto recipes selected before testing. Their point output is the native 0.5 quantile after the declared monotone rearrangement and nonnegative projection. The [AutoNBEATSx verification](./downloads/intermittent-6hour-auto-nbeatsx-verification.json), [AutoNHITS verification](./downloads/intermittent-6hour-auto-nhits-verification.json) and [AutoTFT verification](./downloads/intermittent-6hour-auto-tft-verification.json) record training budgets, inputs and the full saved-forecast checks.
 
 Crossformer supplies point forecasts and therefore receives only an RMSSE rank. Its [verification receipt](./downloads/intermittent-6hour-crossformer-verification.json) records the complete native run and independent saved-forecast checks.
 
