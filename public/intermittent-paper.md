@@ -4,7 +4,7 @@ Protocol **frn-intermittent-v2** · Local research draft · November 25, 2026
 
 ## Abstract
 
-We define a reproducible benchmark of recorded retail sales using FreshRetailNet-LT. The comparison covers eight released foundation models, fitted neural and statistical methods, three quantile LightGBM strategies, supplied Sporacast, and the requested DWABI combination. It measures next-day hourly and next-week daily forecasts on a continuous six-month test period. A mature training cohort and a year of fitting history at both resolutions give trained comparators a substantial historical prefix. RMSSE and a finite-decile approximation to CRPS measure different aspects of accuracy. Training-only intermittency and zero-proportion filters expose differences across sales patterns without choosing features or recipes from test performance. This version documents the frozen design, preparation audit and verification. Revised-protocol model results are added only after complete forecast and independent score replay. The task concerns recorded sales and does not identify latent demand lost during stockouts.
+We define a reproducible benchmark of recorded retail sales using FreshRetailNet-LT. The comparison covers eight released foundation models, fitted neural and statistical methods, three quantile LightGBM strategies, supplied Sporacast, and the requested DWABI combination. It measures next-day hourly forecasts, four consecutive six-hour totals over the same next-day horizon, and next-week daily forecasts on a continuous six-month test period. A mature training cohort and a year of fitting history at each resolution give trained comparators a substantial historical prefix. RMSSE and a finite-decile approximation to CRPS measure different aspects of accuracy. Training-only intermittency and zero-proportion filters expose differences across sales patterns without choosing features or recipes from test performance. This version documents the frozen design, preparation audit and verification. Revised-protocol model results are added only after complete forecast and independent score replay. The task concerns recorded sales and does not identify latent demand lost during stockouts.
 
 ## 1. Scope and scientific position
 
@@ -223,7 +223,7 @@ The protocol was frozen before model scoring (SHA-256 `4a44214fd4528e90fc8450fae
 
 Daily planned discount and holiday/calendar information retain their daily meaning at all four blocks. Historical daily realized weather/activity retain their last-released-day meaning and availability rather than being fabricated as six-hour measurements. Stock annotations summarize the six constituent hours. Numeric static sales-mean encodings are converted from daily to six-hour target units by dividing by four. All covariates obey the same issue-time availability rules before transformation.
 
-The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Fifteen participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. Four participants remain unscored. The public selector presents this extension separately from daily and hourly rankings.
+The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Sixteen participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. Three participants remain unscored. The public selector presents this extension separately from daily and hourly rankings.
 
 | Method | RMSSE | CRPS-9 |
 |---|---:|---:|
@@ -234,6 +234,7 @@ The same applicable 19-method roster includes both Sporacast input configuration
 | AutoMLForecast LightGBM · direct | 0.652290 | 0.147570 |
 | Crossformer | 0.687434 | — (point only) |
 | Chronos-2 | 0.705713 | 0.162278 |
+| CIProto | 0.713917 | 0.165648 |
 | t0-beta | 0.716515 | 0.167586 |
 | t0-gamma | 0.731929 | 0.168929 |
 | Timestral-209M | 0.735249 | 0.171306 |
@@ -258,6 +259,10 @@ t0-gamma uses released zero-shot weights with a seven-day (28-tick) context. Its
 t0-beta uses its separately pinned released checkpoint with the same TFC interface, seven-day context, native median and direct-decile recipe described for t0-gamma. Its [verification receipt](./downloads/intermittent-6hour-t0-beta-verification.json) records the checkpoint and complete saved-forecast checks. Pretraining overlap remains unverified.
 
 Timestral-209M uses the pinned `timestral==1.0.0` interface with seven days (28 ticks) of context. Its native past/known-covariate roles receive calendar features, assumed-known discounts, permitted historical realized covariates and numeric hierarchy encodings. The point is its native median, and nine deciles predict six-hour totals directly under the declared monotone/nonnegative projection. Its [verification receipt](./downloads/intermittent-6hour-timestral-209m-verification.json) records the code/checkpoint pins and complete saved-forecast checks. Incomplete pretraining disclosure leaves overlap unverified.
+
+CIProto forecasts the four six-hour totals directly from 28 six-hour context steps (seven days). The frozen complete cohort is supplied to the released cohort/static-group preprocessing, with the released tta.json settings and bfloat16 CUDA execution. The point forecast is the native median; the probability forecasts are native marginal deciles. The [independent saved-forecast verification](./downloads/intermittent-6hour-ciproto-verification.json) covers all 182 test origins and their original forecasts, case hashes, target support, scales, losses and filter groups.
+
+During the CIProto six-hour run, byte-identical read-only RAM views of existing torch, NVIDIA, Triton, TileLang and static CUDA compiler package files were activated after full source-content and qualified-pin verification. The unmodified checker subsequently verified all 6,601 original runtime pins. Existing integrity checks remained enabled; inputs, native settings and model source were unchanged. Original host files were retained. Timings span different filesystem-cache conditions on a shared workstation and are not controlled model-latency comparisons.
 
 AutoMFLES fits 365 days and supplies the native StatsForecast mean for its point prediction, clipped at zero. Native two-window `conformal_distribution` interval endpoints at levels 20/40/60/80 supply the eight off-center deciles. The native mean supplies the central 0.5 value before monotone sorting and nonnegative projection; this center is not a separately estimated median. Its [verification receipt](./downloads/intermittent-6hour-automfles-verification.json) records inputs, pre-test selection, native execution provenance and the full saved-forecast checks.
 

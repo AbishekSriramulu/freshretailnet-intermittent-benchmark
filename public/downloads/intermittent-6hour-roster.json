@@ -108,8 +108,8 @@
     "family": "foundation",
     "method": "ciproto",
     "name": "CIProto",
-    "ranked": false,
-    "status": "unscored"
+    "ranked": true,
+    "status": "complete-verified"
   },
   {
     "family": "ensemble",
