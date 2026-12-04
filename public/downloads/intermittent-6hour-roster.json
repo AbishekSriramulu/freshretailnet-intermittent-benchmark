@@ -94,8 +94,8 @@
     "family": "foundation",
     "method": "t0-beta",
     "name": "t0-beta",
-    "ranked": false,
-    "status": "unscored"
+    "ranked": true,
+    "status": "complete-verified"
   },
   {
     "family": "foundation",

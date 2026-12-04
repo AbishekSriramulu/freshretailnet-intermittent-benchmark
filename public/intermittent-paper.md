@@ -223,7 +223,7 @@ The protocol was frozen before model scoring (SHA-256 `4a44214fd4528e90fc8450fae
 
 Daily planned discount and holiday/calendar information retain their daily meaning at all four blocks. Historical daily realized weather/activity retain their last-released-day meaning and availability rather than being fabricated as six-hour measurements. Stock annotations summarize the six constituent hours. Numeric static sales-mean encodings are converted from daily to six-hour target units by dividing by four. All covariates obey the same issue-time availability rules before transformation.
 
-The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Thirteen participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. Six participants remain unscored. The public selector presents this extension separately from daily and hourly rankings.
+The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Fourteen participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. Five participants remain unscored. The public selector presents this extension separately from daily and hourly rankings.
 
 | Method | RMSSE | CRPS-9 |
 |---|---:|---:|
@@ -234,6 +234,7 @@ The same applicable 19-method roster includes both Sporacast input configuration
 | AutoMLForecast LightGBM · direct | 0.652290 | 0.147570 |
 | Crossformer | 0.687434 | — (point only) |
 | Chronos-2 | 0.705713 | 0.162278 |
+| t0-beta | 0.716515 | 0.167586 |
 | t0-gamma | 0.731929 | 0.168929 |
 | TimesFM 3 | 0.766268 | 0.205692 |
 | Toto 2 · historical covariates | 0.772917 | 0.173442 |
@@ -252,6 +253,8 @@ TimesFM 3 uses zero-shot released weights and supplies the native median as its 
 Toto 2 uses released zero-shot weights and a seven-day context of sales jointly with historical auxiliary variates. Its supplied API has no future-exogenous conditioning; native normalization may remove constant static channels. The point is the native sales-channel median and the deciles forecast six-hour totals directly. Its [verification receipt](./downloads/intermittent-6hour-toto2-multivariate-verification.json) binds the exact source/checkpoint revisions, input limitations and the complete saved-forecast checks.
 
 t0-gamma uses released zero-shot weights with a seven-day (28-tick) context. Its native interface receives sales, calendar features, permitted past covariates, assumed-known future discounts and numeric hierarchy encodings fitted before the issue. Native preprocessing can drop constant covariates. The point is the native median, and deciles are predicted directly for six-hour totals under the declared nonnegative projection. Its [verification receipt](./downloads/intermittent-6hour-t0-gamma-verification.json) records the pinned model recipe, input support and saved-forecast score checks. Pretraining overlap remains unverified.
+
+t0-beta uses its separately pinned released checkpoint with the same TFC interface, seven-day context, native median and direct-decile recipe described for t0-gamma. Its [verification receipt](./downloads/intermittent-6hour-t0-beta-verification.json) records the checkpoint and complete saved-forecast checks. Pretraining overlap remains unverified.
 
 AutoMFLES fits 365 days and supplies the native StatsForecast mean for its point prediction, clipped at zero. Native two-window `conformal_distribution` interval endpoints at levels 20/40/60/80 supply the eight off-center deciles. The native mean supplies the central 0.5 value before monotone sorting and nonnegative projection; this center is not a separately estimated median. Its [verification receipt](./downloads/intermittent-6hour-automfles-verification.json) records inputs, pre-test selection, native execution provenance and the full saved-forecast checks.
 
