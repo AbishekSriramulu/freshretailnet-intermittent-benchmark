@@ -101,8 +101,8 @@
     "family": "foundation",
     "method": "timestral-209m",
     "name": "Timestral-209M",
-    "ranked": false,
-    "status": "unscored"
+    "ranked": true,
+    "status": "complete-verified"
   },
   {
     "family": "foundation",
