@@ -115,8 +115,8 @@
     "family": "ensemble",
     "method": "dwabi",
     "name": "DWABI \u00b7 all admitted foundation members",
-    "ranked": false,
-    "status": "unscored"
+    "ranked": true,
+    "status": "complete-verified"
   },
   {
     "family": "non-foundation",

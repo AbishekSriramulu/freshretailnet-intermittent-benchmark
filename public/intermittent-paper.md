@@ -223,7 +223,7 @@ The protocol was frozen before model scoring (SHA-256 `4a44214fd4528e90fc8450fae
 
 Daily planned discount and holiday/calendar information retain their daily meaning at all four blocks. Historical daily realized weather/activity retain their last-released-day meaning and availability rather than being fabricated as six-hour measurements. Stock annotations summarize the six constituent hours. Numeric static sales-mean encodings are converted from daily to six-hour target units by dividing by four. All covariates obey the same issue-time availability rules before transformation.
 
-The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Seventeen participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. Two participants remain unscored. The public selector presents this extension separately from daily and hourly rankings.
+The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Eighteen participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. One participant remains unscored. The public selector presents this extension separately from daily and hourly rankings.
 
 | Method | RMSSE | CRPS-9 |
 |---|---:|---:|
@@ -233,6 +233,7 @@ The same applicable 19-method roster includes both Sporacast input configuration
 | AutoMLForecast LightGBM · Rectify | 0.644926 | 0.146144 |
 | AutoMLForecast LightGBM · direct | 0.652290 | 0.147570 |
 | Crossformer | 0.687434 | — (point only) |
+| DWABI · all admitted foundation members | 0.696235 | 0.161296 |
 | Chronos-2 | 0.705713 | 0.162278 |
 | CIProto | 0.713917 | 0.165648 |
 | t0-beta | 0.716515 | 0.167586 |
@@ -270,6 +271,12 @@ TiRex 2 forecasts the four six-hour recorded-sales totals directly from 28 six-h
 Admission to the ranked table requires the [independent saved-forecast verification](./downloads/intermittent-6hour-tirex2-verification.json) of the completed 182-origin run, including original forecasts, case hashes, target support, training scales, losses and filter groups. Pretraining exposure remains unverified.
 
 The run resumed its retained forecasts after a WSL restart. Recorded wall time includes saved-prefix validation, and library filesystem caches changed during execution. These timings describe the recorded run; they are not controlled comparisons of model inference latency. Model sources, inputs, numerical settings and full content checks were preserved.
+
+DWABI uses the released `dwabi==0.1.2` `WalkForwardBlend` with all eight admitted foundation participants supplied as members. Its fixed native recipe uses joint pinball selection, weighting and all matured earlier windows. At each midnight, the preceding issue's four six-hour outcomes become available before the new issue; current and future outcomes cannot update that issue's weights. The native insufficient-history fallback is retained without additional pre-test warm-up or tuning.
+
+The point forecast is the native combined median. Its marginal deciles combine the members' directly forecast six-hour-total deciles; they are not sums of hourly marginal quantiles or joint sample paths. The [independent verification](./downloads/intermittent-6hour-dwabi-verification.json) binds the original member artifacts, complete 182-origin forecast grid, canonical labels and training scales, original case hashes, independent losses, support and filter groups. Pretraining exposure remains unverified for the admitted members.
+
+Recorded DWABI wall time includes repeated artifact validation, native full-history estimation, preparation and scoring on a shared workstation. It does not isolate model-only latency or establish a controlled efficiency comparison.
 
 AutoMFLES fits 365 days and supplies the native StatsForecast mean for its point prediction, clipped at zero. Native two-window `conformal_distribution` interval endpoints at levels 20/40/60/80 supply the eight off-center deciles. The native mean supplies the central 0.5 value before monotone sorting and nonnegative projection; this center is not a separately estimated median. Its [verification receipt](./downloads/intermittent-6hour-automfles-verification.json) records inputs, pre-test selection, native execution provenance and the full saved-forecast checks.
 
