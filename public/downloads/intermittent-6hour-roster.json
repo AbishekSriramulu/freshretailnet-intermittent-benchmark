@@ -10,8 +10,8 @@
     "family": "foundation",
     "method": "tirex2",
     "name": "TiRex 2",
-    "ranked": false,
-    "status": "unscored"
+    "ranked": true,
+    "status": "complete-verified"
   },
   {
     "family": "foundation",

@@ -223,7 +223,7 @@ The protocol was frozen before model scoring (SHA-256 `4a44214fd4528e90fc8450fae
 
 Daily planned discount and holiday/calendar information retain their daily meaning at all four blocks. Historical daily realized weather/activity retain their last-released-day meaning and availability rather than being fabricated as six-hour measurements. Stock annotations summarize the six constituent hours. Numeric static sales-mean encodings are converted from daily to six-hour target units by dividing by four. All covariates obey the same issue-time availability rules before transformation.
 
-The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Sixteen participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. Three participants remain unscored. The public selector presents this extension separately from daily and hourly rankings.
+The same applicable 19-method roster includes both Sporacast input configurations from one ordinary package wheel. Probabilistic participants issue predictive quantiles directly for six-hour totals; hourly marginal deciles cannot be added. Seventeen participants have completed independently verified evaluations on all 182 origins, requiring 3,297,196 forecasts and scoring 3,294,680 observed targets. Two participants remain unscored. The public selector presents this extension separately from daily and hourly rankings.
 
 | Method | RMSSE | CRPS-9 |
 |---|---:|---:|
@@ -240,6 +240,7 @@ The same applicable 19-method roster includes both Sporacast input configuration
 | Timestral-209M | 0.735249 | 0.171306 |
 | TimesFM 3 | 0.766268 | 0.205692 |
 | Toto 2 · historical covariates | 0.772917 | 0.173442 |
+| TiRex 2 | 0.781271 | 0.182758 |
 | AutoMFLES | 0.801958 | 0.199217 |
 | AutoNBEATSx | 0.814774 | 0.197194 |
 | AutoNHITS | 0.826801 | 0.201613 |
@@ -263,6 +264,12 @@ Timestral-209M uses the pinned `timestral==1.0.0` interface with seven days (28 
 CIProto forecasts the four six-hour totals directly from 28 six-hour context steps (seven days). The frozen complete cohort is supplied to the released cohort/static-group preprocessing, with the released tta.json settings and bfloat16 CUDA execution. The point forecast is the native median; the probability forecasts are native marginal deciles. The [independent saved-forecast verification](./downloads/intermittent-6hour-ciproto-verification.json) covers all 182 test origins and their original forecasts, case hashes, target support, scales, losses and filter groups.
 
 During the CIProto six-hour run, byte-identical read-only RAM views of existing torch, NVIDIA, Triton, TileLang and static CUDA compiler package files were activated after full source-content and qualified-pin verification. The unmodified checker subsequently verified all 6,601 original runtime pins. Existing integrity checks remained enabled; inputs, native settings and model source were unchanged. Original host files were retained. Timings span different filesystem-cache conditions on a shared workstation and are not controlled model-latency comparisons.
+
+TiRex 2 forecasts the four six-hour recorded-sales totals directly from 28 six-hour context steps (seven days). Its native API receives past-only weather, activity, stock and observation-availability covariates, known-future calendar and holiday features, the assumed retailer-known discount schedule, and frozen hierarchy encodings. The retained `tirex-2==0.3.0` recipe uses float32 CUDA execution, native batch size 32, and the reference path with compilation and flex attention disabled. The point estimate is the native median after the declared monotone/nonnegative postprocessing; probability forecasts are native six-hour-total deciles.
+
+Admission to the ranked table requires the [independent saved-forecast verification](./downloads/intermittent-6hour-tirex2-verification.json) of the completed 182-origin run, including original forecasts, case hashes, target support, training scales, losses and filter groups. Pretraining exposure remains unverified.
+
+The run resumed its retained forecasts after a WSL restart. Recorded wall time includes saved-prefix validation, and library filesystem caches changed during execution. These timings describe the recorded run; they are not controlled comparisons of model inference latency. Model sources, inputs, numerical settings and full content checks were preserved.
 
 AutoMFLES fits 365 days and supplies the native StatsForecast mean for its point prediction, clipped at zero. Native two-window `conformal_distribution` interval endpoints at levels 20/40/60/80 supply the eight off-center deciles. The native mean supplies the central 0.5 value before monotone sorting and nonnegative projection; this center is not a separately estimated median. Its [verification receipt](./downloads/intermittent-6hour-automfles-verification.json) records inputs, pre-test selection, native execution provenance and the full saved-forecast checks.
 
